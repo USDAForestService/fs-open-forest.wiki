@@ -1,5 +1,3 @@
-# Introduction
-
 To maintain open communication as we gather additional user feedback, **18F** and the **Technology Transformation Team** that is working on the ePermit project would like to share the work we’ve done so far, both in narrative form and as a visual timeline. Our organization’s dedication to agile and user-centered design includes keeping our stakeholders up to date on our progress throughout each engagement; accordingly, we want every level of the Forest Service staff to be aware of what we’re working on and how that relates back to what we heard from you and the public. 
 
 Before presenting the update on our work to date, we’d like to provide a refresher of the four principles that guide our work:
