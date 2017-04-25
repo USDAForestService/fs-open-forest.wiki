@@ -7,11 +7,10 @@
 
 In September, we laid a lot of the groundwork necessary to begin our project. 
 - We developed a discovery plan covering special uses (outfitters and guides and non-commercial group use) and Christmas trees. 
-  - This discovery plan included a user research plan with a detailed schedule, research questions for further investigation, and our methodology. 
-    - Our goals of the discovery phase are below: 
-     - Discovery research will help us test our assumptions about how ePermitting systems will help users and help us craft more specific requests for the Agile BPA buys. 
-     - The special use and Christmas tree permitting discovery phase may be slightly different. For special use permits, we’d like to construct a prototype noncommercial-group-use application form, show it to both forest users and frontliners, and gather their thoughts. 
-     - For Christmas tree permits, we’d like to observe end users participating in the permitting process and, perhaps, construct a rough prototype that shows an end-to-end permitting user experience and experiment with possible payment systems.
+  - This discovery plan included a user research plan with a detailed schedule, research questions for further investigation, and our methodology. Our goals of the discovery phase are below: 
+    - Discovery research will help us test our assumptions about how ePermitting systems will help users and help us craft more specific requests for the Agile BPA buys. 
+    - The special use and Christmas tree permitting discovery phase may be slightly different. For special use permits, we’d like to construct a prototype noncommercial-group-use application form, show it to both forest users and frontliners, and gather their thoughts. 
+    - For Christmas tree permits, we’d like to observe end users participating in the permitting process and, perhaps, construct a rough prototype that shows an end-to-end permitting user experience and experiment with possible payment systems.
  - In conjunction with this, we also began discussing with our contracting officers an acquisition approach for this project and how that would affect their workload. 
 
 **November**
