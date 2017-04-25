@@ -4,6 +4,7 @@
 - With a signed IAA, our project began and we held a project kickoff meeting and determined when the workshops for both special uses and Christmas trees would be held. 
 
 **September**
+
 In September, we laid a lot of the groundwork necessary to begin our project. 
 - We developed a discovery plan covering special uses (outfitters and guides and non-commercial group use) and Christmas trees. 
   - This discovery plan included a user research plan with a detailed schedule, research questions for further investigation, and our methodology. 
