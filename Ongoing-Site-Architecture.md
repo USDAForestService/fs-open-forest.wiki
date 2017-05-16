@@ -1,6 +1,6 @@
 # Forest Service Permit Architecture
-## Public Facing Site
-The public facing platform is a combination of an Angular Js frontend and a Node.Js back end server. This will be served on cloud.gov. The initial platform will be built to collect incoming applications for special use permits, we are calling this the Special Use intake module.
+## Public-facing Site
+The public-facing platform is a combination of an Angular Js frontend and a Node.Js back end server. This will be served on cloud.gov. The initial platform will be built to collect incoming applications for special use permits. We are calling this the Special Use intake module.
 
 ### Authentication
 The frontend site will leverage two kinds of SAML authentication. It will use RESTful interfaces to connect to login.gov for public authentication and USDA eAuth for authentication for Forest Service Employees. 
@@ -17,7 +17,7 @@ At this  point in time, the intake module will support noncommericial group use 
 
 It will not support payment for permit fees.
 
-### Christmas Tree Module (Forthcoming)
+### Christmas tree module (Forthcoming)
 This will be an additional module within the public facing site. It will allow users to purchase and print a Christmas Tree tag. It will leverage a connection with the USTreasury Pay.gov to process the payment. It will not handle processing or payment disbursement directly.
 
 ## Connection to NRM SUDS
