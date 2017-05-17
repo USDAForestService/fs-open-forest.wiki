@@ -9,6 +9,15 @@ In these situations, 18F conducts a brief study of our users’ behavior to find
 # Method
 Drawing from the participants in our earlier discovery studies, we will recruit 10 to 15 people from our audiences in various stages of applying for permits. 
 
+## Participants
+We'll aim to recruit two types of participants:
+- Members of the general public who might apply for Christmas tree permits or non-commercial group use permits
+- Outfitters/guides (who participated in our previous research)
+
+We will intercept members of the public in Boston, and contact outfitters/guides who have previously expressed interest in participating in our research.
+
+## Procedure
+
 We’ll set up calls and ask them to share their screen with us. Then we’ll ask them to show us how they’d complete the following tasks:
 - For outfitters and guides: Show us, where would you go to find out about operating a business that does something in [nearby National Forest*]?
 - For outfitters and guides: Show us, where would you go to find out about hosting a large event in [nearby National Forest*]?
@@ -17,3 +26,4 @@ We’ll set up calls and ask them to share their screen with us. Then we’ll as
 We’ll observe what they do, ask follow-up questions and affinity map our observations at the end.
 
 The primary output of this project will be a prioritized list of places and ways to integrate ePermit into the FS web presence.
+
