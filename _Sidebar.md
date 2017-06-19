@@ -1,7 +1,8 @@
 **Background**
 - [Introduction](https://github.com/18F/fs-online-permitting/wiki/Introduction)
-- [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
 - [Project principles](https://github.com/18F/fs-online-permitting/wiki/Project-principles)
+- [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
+
 
 **Ongoing updates**
 - [Parallel permit efforts](https://github.com/18F/fs-online-permitting/wiki/Parallel-permit-efforts)
