@@ -26,9 +26,29 @@ We observed what they did, asked follow-up questions and affinity mapped our obs
 
 ## Findings
 
-- Both outfitters/guides and Christmas tree permittees expect try to find permit applications via a combination of Google and the Forest Service website. Their use falls into three scenarios:
- - They search for both the forest/district and the permit type. Example: "Mt. Baker snoqualmie special use permits." In this situation, users expect to find a page related to their permit type for the specific forest.
- - They search for just the forest/district name and then navigate the Forest Service web page for that service. Example: They search "Mt. Baker snoqualmie" and then click on passes/permits
- - They search for just the permit type. Example "Forest service special use permits"
-- One participant described searching the Forest Service interactive map when he didn't know where to go.
-- Christmas tree permittees became substantially less frustrated when they had to navigate the FS website to find information (after a search) than special use applicants.
+1. **Christmas tree and special use applicants rely on search engines to find permitting information.** Even repeat outfitters and guides don't navigate directly to the Forest Service website; instead, they Google related terms to minimize traversing the Forest Service navigation hierarchy and get directly to the form.
+2. **There are three ways in which applicants use search engines to find permit applications**:
+  - They search for the forest's name, find the forest's website and then navigate within the forest website to find an application form.
+  - They search for both the forest and permit type's name and attempt to find the application form without navigating the Forest Service website.
+  - They search for the permit type's name (without the forest's name) and the attempt to find forest-specific information with a national permit page.
+3. **Participants try to minimize the amount they navigate the forest services' navigation hierarchy**. All the participants we observed tried to get to find a permit application in as few clicks as possible. They weren't "browsers" as much as "targeted fishers."
+4. **Forest Service permit-related pages rank highly in Google searches**. In all of the above scenarios, applicants easily located Forest Service pages and didn't confuse Forest Service pages withothers. With a .gov URL and accessible website, Forest Service pages are relatively discoverable.
+5. **A few participants used the interactive map, mostly to find activity focused information**. A few participants navigated to the Forest Service's interactive map to find information about Christmas tree sales. No outfitters and guides relied on the map. Participants noted that they would use the interactive map if they were looking for locations to do a particular activity.
+
+# Reccomendations
+1. **We should focus on making ePermit discoverable from search engines, not just the Forest Service website.** As so many applicants search directly for permit applicants (not just forest websites), we should make ePermit easily findable directly from search engine results as well as via links from the forest webpages.
+2. **ePermit should continue to follow basic (search engine optimization)[https://moz.com/beginners-guide-to-seo] strategies including:**
+  - Offering pages with rich textual descriptions of ePermit (not just the forms) that search engines can crawl and register. The words 'permit', 'application' or 'proposal' should appear in the title tag, header and body of the ePermit description page.
+  - Ensure that ePermit URLs continue to be canonical and descriptive. We should ensure that they include both the word 'permit', the name of the forest and permit type. A single URL should correspond to each forest-permit type combination and that URL shouldn't change after the system goes into production.
+  - Providing structured data for search engine results. For example, use the '<meta>' description tags to provide a quick description to search engine users. Even better: use (PageMap and Microformats)[https://developers.google.com/custom-search/docs/structured_data#pagemaps] to provide search engine readers more readable information about ePermit offerings.
+  - Linking to relevant Forest Service pages related to permitting. These links are not only helpful for users, but to signal the ePermit system's relationship with a well-ranked website like fs.fed.us.
+3. **The Forest Service should include links to ePermit that enhance its search enginge visibility and aid user navigation.** Multiple links from Forest Service pages to ePermit system will enhance its search engine rankings. In particular, the Forest Service could offer links from the following pages:
+  - "Passes and Permits" pages on forest websites (https://www.fs.usda.gov/main/mbs/passes-permits)
+  - "Event and Commercial Use" pages on forest websites for special use permits (https://www.fs.usda.gov/main/mbs/passes-permits)
+  - "Recreation Passes" and "Other Permits" pages on forest service websites for Christmas tree permits (https://www.fs.usda.gov/main/mbs/passes-permits)
+  - Christmas tree permitting-specific pages on forest websites (https://www.fs.usda.gov/detail/mbs/passes-permits/forestproducts/?cid=fseprd500154)
+  - National passes and permits page (https://www.fs.fed.us/visit/passes-permits)
+  - 
+4. **It's important that we only add links to forest pages in relevant places.** The Forest Service website is already dense with links. "Over linking" will drive down ePermit's search engine rankings and contribute to a "sign pollution" problem. Instead, we want to add well placed links (described above) that aid users.
+5. **Explore adding activity-focused ePermit links to the interactive map.**A few applicants used the interactive map to discover what forest to find Christmas tree permits within. We could add links between the interactive map and ePermit from particular activities displayed on a map. For example, if the map notes that Christmas tree cutting is possible in that area, the subsequent pop-up should ink to Christmas tree ePermits. 
+6. **Continue to monitor and measure the findability of ePermit within search engines.**The Forest Service and ePermit team can use the Digital Analytics Program to measure how much traffic is coming from search engine and Forest Service links. Increasing traffic from search engines generally indicates people are finding ePermit faster. 
