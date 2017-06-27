@@ -10,4 +10,4 @@
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
 
 **User research**
-- [Entry points to ePermit](https://github.com/18F/fs-online-permitting/wiki/Entry-mini-research-plan)
+- [Entry points to ePermit (June 2017)](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
