@@ -47,11 +47,11 @@ We observed what they did, asked follow-up questions and affinity mapped our obs
 # Reccomendations
 1. **We should focus on making ePermit discoverable from search engines, not just the Forest Service website.** As so many applicants search directly for permit applicants (not just forest websites), we should make ePermit easily findable directly from search engine results as well as via links from the forest webpages.
 
-
-2. **ePermit should continue to follow basic (search engine optimization)[https://moz.com/beginners-guide-to-seo] strategies including:**
+[link](url)
+2. **ePermit should continue to follow basic [search engine optimization](https://moz.com/beginners-guide-to-seo) strategies including:**
   - Offering pages with rich textual descriptions of ePermit (not just the forms) that search engines can crawl and register. The words 'permit', 'application' or 'proposal' should appear in the title tag, header and body of the ePermit description page.
   - Ensure that ePermit URLs continue to be canonical and descriptive. We should ensure that they include both the word 'permit', the name of the forest and permit type. A single URL should correspond to each forest-permit type combination and that URL shouldn't change after the system goes into production.
-  - Providing structured data for search engine results. For example, use the '<meta>' description tags to provide a quick description to search engine users. Even better: use (PageMap and Microformats)[https://developers.google.com/custom-search/docs/structured_data#pagemaps] to provide search engine readers more readable information about ePermit offerings.
+  - Providing structured data for search engine results. For example, use the '<meta>' description tags to provide a quick description to search engine users. Even better: use [PageMap and Microformats](https://developers.google.com/custom-search/docs/structured_data#pagemaps) to provide search engine readers more readable information about ePermit offerings.
   - Linking to relevant Forest Service pages related to permitting. These links are not only helpful for users, but to signal the ePermit system's relationship with a well-ranked website like fs.fed.us.
 
 
