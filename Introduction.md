@@ -20,7 +20,7 @@ Existing administrative systems *restrict, rather than facilitate,* responsible 
 
 We welcome you to explore, make suggestions, and contribute to our code.
 
- - [Project principles, timelines and key documents](https://github.com/18F/fs-online-permitting/wiki): these pages describe the work done so far with links to key documents.
+ - [Project principles](https://github.com/18F/fs-online-permitting/wiki/Project-principles): this page describes the values that guide our work.
 
 - [Development site](https://fs-intake-staging.app.cloud.gov/#/): a live version of our vendors' latest work
 
