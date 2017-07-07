@@ -3,7 +3,7 @@
 **August**
 
 We held a two-day workshop in Everett, WA with the Mt. Baker-Snoqualmie Forest and regional forest staff to get a better understanding of their process and current pain points. 
-  - The [workshop readout](https://github.com/18F/forest-service-prototype/blob/develop/docs/special-uses-read-out.pdf) details what we did, what we learned, and our next steps.
+  - The [workshop readout](https://github.com/18F/fs-online-permitting/blob/master/docs/special-uses-read-out.pdf) details what we did, what we learned, and our next steps.
 
 **September**
  - After a busy August full of workshops with Forest Service staff, we consolidated the feedback we received to create shareable documents for project stakeholders. 
