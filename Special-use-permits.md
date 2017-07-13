@@ -60,3 +60,13 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
  - Laura prioritized the three main tasks for NCI to focus on in their final two weeks of work before the end of their period of performance.
  - Colin conducted a review of Flexion’s design deliverables. 
  - Colin provided Flexion with a list of questions to create a “wizard” for the beginning of the permitting experience.  
+
+**June**
+  - Wrapped up work with NCI on the [logic layer API](https://github.com/18F/fs-middlelayer-api) and implemented token-based authentication with NRM SUDS API
+  - Recruited additional outfitters and guides for user research
+  - Held discussions with NRM to integrate with Cloud.gov services
+  - Flexion is still working on the [intake module](https://fs-intake-staging.app.cloud.gov/#/)
+     - Their code can be found [here](https://github.com/18F/fs-intake-module)
+     - They’ve added the temporary outfitters and guide form
+     - Updated the question wizard
+     - Made design changes based on user research
