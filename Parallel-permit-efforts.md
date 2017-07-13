@@ -60,3 +60,11 @@ In September, we laid a lot of the groundwork necessary to begin our project.
  - We worked with a visual designer to make this wiki 508 compliant so we could make it public 
  - We centralized research documentation into the project wiki. 
  - Laura had meetings with USDA ICAM about to better understand how to implement eAuth  single sign on authentication for the online permit platform.
+
+**June**
+
+  - Launched our second blog post about [why discovery research matters for modular procurement](https://18f.gsa.gov/2017/06/22/why-discovery-research-matters-for-modular-procurement/)
+  - Interviewed Aaron Burk for a day in the life of an 18F product owner interview 
+  - FS and cloud.gov worked towards finding security common ground
+  - Colin conducted a discovery sprint to figure out how to link the Forest Service homepage to the ePermit system. [Read the results](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
+  - Conducted a gap analysis of the Cloud.gov customer responsibility matrix and proposed designs to meet the FISMA moderate controls left to the customer for cloud.gov.
