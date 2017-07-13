@@ -41,3 +41,9 @@ We then developed a proposed strategy of how to conduct a pilot Christmas Tree P
  - Colin held a law enforcement input session to discuss what the riskiest parts of Christmas tree permitting are, from their perspectives. 
  - We met with Daniel Cha to discuss the next steps for integrating  pay.gov.
  - Colin summarized the results of the multiple input sessions he held. 
+
+**June** 
+  - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
+  - Colin conducted a discovery sprint to determine if Christmas trees could be sold under FLREA authorities. [Read 
+the results](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+
