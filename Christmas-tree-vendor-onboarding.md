@@ -20,8 +20,13 @@ A note about these "user stories." Some would call these user stories epics beca
 ## ePermit development practices
 - [Our minimum definition of done for stories](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
 - [Project architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture), including where the Christmas tree module will be
-- [Current site architecture](https://github.com/18F/fs-intake-module)
+- [Repository](https://github.com/18F/fs-intake-module). This repository contains the code base for the current intake module as well as the forthcoming Christmas tree module.
 - [Project Gitflow](https://github.com/18F/fs-online-permitting/wiki/Project-Gitflow) (especially important because two teams are working on forks of the same repo)
+
+## ePermit agile development practices
+
+## TTS design and research expectations
+
 
 # Roles
 ## USDA Forest Service
@@ -50,27 +55,12 @@ Amber Sprinkle
 
 ### Product lead
 Rebecca Refoy-Sidibe
-- Facilitate communication between the vendor, our Forest service contacts and the broader set of Forest service project stakeholders
-- Advocate for agile best practice
-- Attends standup and sprint ceremonies
 
 ### Technical lead and Contracting officer's representative (COR)
 Laura Gerhardt
-- Makes architectural decisions for project
-- Consults with vendors on key technical decisions
-- Reviews vendor code each sprint
-- Ensures delivered code meets TTS best practices
-- Coordinates integration with Pay.gov and other vendor team
-- Orchestrates DevOps for ePermit
-- As COR, inspects and evaluates vendor's performance each sprint
 
 ### Design lead
 Colin MacArthur
-- Consults with vendors on key interaction, visual and content design decisions
-- Reviews design assets and implemented stories each sprint
-- Ensures ongoing design and research meets TTS best practices
-- Helps identify users to participate in ongoing design research
-- Is coaching Forest Service staff on key human-centered design principles on other, related projects (including special forest projects modernization)
 
 ## GSA Assisted Acquisition Services - National Capital Region
 ### Contracting specialist
