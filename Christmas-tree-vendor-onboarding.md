@@ -13,7 +13,7 @@ A note about these "user stories." Some would call these user stories epics beca
 ### Background
 - [Timeline of work on Christmas tree permitting up to this point](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
   - [The output of initial workshop](https://github.com/18F/forest-service-prototype/blob/develop/docs/christmas-tree-read-out.pdf)
-  - [User research behind the stories](https://github.com/18F/fs-online-permitting/blob/xmas-tree-discovery/docs/christmas-tree-permitting-options.pdf) (Pages 3-5, to understand the user research behind the PWS user stories; page 11 for rejected options; other pages are no longer applicable.)
+  - [User research behind the user stories in the PWS](https://github.com/18F/fs-online-permitting/blob/xmas-tree-discovery/docs/christmas-tree-permitting-options.pdf) (Pages 3-5, to understand the user research; page 11 for rejected options; other pages are no longer applicable.)
 - TODO: FLREA and business process from Colin
 
 ## ePermit development practices
