@@ -1,6 +1,7 @@
 # Important documents to review
 
 ## ePermit project background
+> *Overall opportunity statement* Existing administrative systems restrict, rather than facilitate, responsible use of the forest, and reduce the time spent on stewardship-oriented business and engaging Forest users. These processes and systems result in sub-optimal customer satisfaction, less business, and less of a connection between people and their environment. We believe that by digitizing these processes for the public, we will allow Forest Service staff to focus on their primary job, and help correct the current overemphasis on restriction rather than facilitation. And, we believe that this will lead to better customer satisfaction and more permits.
 - [Overall introduction to ePermit project](https://github.com/18F/fs-online-permitting/wiki/Introduction)
 - [General project principles](https://github.com/18F/fs-online-permitting/wiki/Project-principles)
 
@@ -25,7 +26,7 @@ A note about these "user stories." Some would call these user stories epics beca
 ## ePermit agile development practices
 
 ## TTS design and research expectations
-- TODO: Colin will add
+- [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
 
 
 
