@@ -10,4 +10,8 @@ To create a standard across modules of gitFlow for the project to ensure continu
 
 * Any submitted code will be merged into `18F/dev`.
 
-* Vendor code will not be considered accepted or **Done** unless successfully upstream changes are successfully merged, all tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-intake-module), and received acceptance from the Government team upon demo.
+* Vendor code will not be considered accepted or **Done** unless:
+    * upstream changes from `18f/master` are successfully merged into the the vendor fork,
+    * all tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-intake-module),
+    * merged into `18f/dev` successfully,
+    * and received acceptance from the Government team upon demo.
