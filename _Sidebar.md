@@ -9,10 +9,8 @@
 - [Parallel permit efforts](https://github.com/18F/fs-online-permitting/wiki/Parallel-permit-efforts)
 - [Special use permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits)
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
+  - [Christmas tree vendor onboarding](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-vendor-onboarding)
 
 **User research**
 - [Entry points to ePermit (June 2017)](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
 - [FLREA discovery sprint (July 2017)](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
-
-**Christmas Tree**
-- [Christmas tree vendor onboarding](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-vendor-onboarding)
