@@ -3,6 +3,7 @@
 - [Project principles](https://github.com/18F/fs-online-permitting/wiki/Project-principles)
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
 - [Project gitflow](https://github.com/18F/fs-online-permitting/wiki/Project-Gitflow)
+- [Agile practices](https://github.com/18F/fs-online-permitting/wiki/Agile-principles)
 
 
 **Ongoing updates**
