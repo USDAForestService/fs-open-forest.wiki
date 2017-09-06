@@ -3,7 +3,7 @@
 - The team will maintain an open project board of in progress, completed and backlog user stories.
 - The team will work with the Product Owner to groom and break down user stories as the project permits.
 - The vendor team will provide a scrum master for the agile ceremonies.
-- The team will have an agenda for sprint ceremonies
-- The sprint review will show working software and discuss which planned stories were completed and not
+- The team will have an agenda for sprint ceremonies.
+- The sprint review will show working software and discuss which planned stories were completed and not.
 - The TTS team, FS product ownership and vendor will participate in retros together.
-- The team will engage in story estimation to ensure that sprint commitments are in line with estimated team velocity.
+- The team will engage in story estimation to ensure that sprint commitments are in line with estimated team velocity which will be reported during sprint review.
