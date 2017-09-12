@@ -19,7 +19,7 @@ Christmas tree permit sales will be an additional module within the public-facin
 ### Authentication
 The public-facing site will leverage two kinds single sign on authentication. The authentication is handled on the server using passport.js.
 
-####USDA eAuth
+#### USDA eAuth
 For Forest Service employees, the application will allow users to use USDA's implementation of CA 12.5.2 Siteminder: eAuth.
 
 #### Login.gov
