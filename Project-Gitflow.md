@@ -14,4 +14,5 @@ To create a standard across modules of gitFlow for the project to ensure continu
     * upstream changes from `18f/master` are successfully merged into the the vendor fork,
     * all tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-intake-module),
     * merged into `18f/dev` successfully,
-    * and received acceptance from the Government team upon demo.
+    * and received acceptance from the Government team upon demo,
+    * the Docker installation has been successfully updated.
