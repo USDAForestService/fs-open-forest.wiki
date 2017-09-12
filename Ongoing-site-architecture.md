@@ -16,8 +16,14 @@ It will not support payment for permit fees.
 ### Christmas tree module (forthcoming)
 Christmas tree permit sales will be an additional module within the public-facing site. It will allow users to purchase and print a Christmas Tree tag. It will leverage a connection with the  Pay.gov to process the payment. It will not handle processing or payment disbursement directly.
 
-### Authentication (forthcoming)
-The public-facing site will leverage two kinds of SAML authentication. It will use RESTful interfaces to connect to login.gov for public authentication and USDA eAuth for authentication for Forest Service employees.
+### Authentication
+The public-facing site will leverage two kinds single sign on authentication. The authentication is handled on the server using passport.js.
+
+####USDA eAuth
+For Forest Service employees, the application will allow users to use USDA's implementation of CA 12.5.2 Siteminder: eAuth.
+
+#### Login.gov
+For end users that are members of the public, the application leverages the OpenID Connect Implementation of Login.gov.
 
 ### Payment processing (forthcoming)
 The public-facing site will connect to the U.S. Treasury Department's Pay.gov through an XML-based RESTful post request. This request will direct users to a payment form. Upon payment form submission, users will be redirected back to the public-facing site.
