@@ -58,21 +58,21 @@ Amber Sprinkle
 
 ### Product lead
 Rebecca Refoy-Sidibe
--Manages the product vision with the product owner
--Advises the PO on backlog grooming
--Works with vendor Agile coach to ensure agile best practices
+- Manages the product vision with the product owner
+- Advises the PO on backlog grooming
+- Works with vendor Agile coach to ensure agile best practices
 
 ### Technical lead and Contracting officer's representative (COR)
 Laura Gerhardt
--As COR, inspects and evaluates vendor's performance each sprint
--Advises PO on technical decisions
--Reviews code each sprint
+- As COR, inspects and evaluates vendor's performance each sprint
+- Advises PO on technical decisions
+- Reviews code each sprint
 
 ### Design lead
 Colin MacArthur
--Advises PO on design decisions
--Advises vendor team on usability testing best practices
--Reviews design deliverables each sprint 
+- Advises PO on design decisions
+- Advises vendor team on usability testing best practices
+- Reviews design deliverables each sprint 
 
 ## GSA Assisted Acquisition Services - National Capital Region
 ### Contracting specialist
