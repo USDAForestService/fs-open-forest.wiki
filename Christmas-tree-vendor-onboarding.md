@@ -29,6 +29,7 @@ A note about these "user stories." Some would call these user stories epics beca
 - [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
 - [Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
 - [Standards for how various UI components are used](https://standards.usa.gov/components/)
+- [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
 
 
 # Roles
