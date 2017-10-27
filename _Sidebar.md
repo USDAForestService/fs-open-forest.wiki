@@ -4,6 +4,7 @@
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
 - [Project gitflow](https://github.com/18F/fs-online-permitting/wiki/Project-Gitflow)
 - [Agile practices](https://github.com/18F/fs-online-permitting/wiki/Agile-principles)
+- [Design lead tickler](https://github.com/18F/fs-online-permitting/blob/master/docs/design-lead-tickler.pdf)
 
 
 **Ongoing updates**
