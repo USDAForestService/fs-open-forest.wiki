@@ -1,7 +1,7 @@
 # Forest Service Permit Architecture
 ## System Diagram
 
-![An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.](https://github.com/18F/fs-online-permitting/blob/master/imgs/ePermit%20ongoing%20site%20architecture%20-%20dec%202017.png)
+![An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.](https://github.com/18F/fs-online-permitting/blob/master/imgs/ePermit%20ongoing%20site%20architecture%20-%20dec%202017-email.png)
 
 ## Public-facing Site
 The public-facing platform is comprised of two applications: an AngularJS user interface and a Node.js backend server. These applications are hosted on cloud.gov.
@@ -34,6 +34,9 @@ Pay.gov will pass along payment information to the USFS POSS Central Office appl
 
 ### Storage
 The public-facing site's server leverages a PostgreSQL database provisioned through Amazon Web Services Relational Database Service (RDS) and cloud.gov and a Simple Storage Service (s3) bucket for file storage of application files prior to acceptance to SUDS.
+
+### Email Services
+The public-facing server uses an SMTP relay service to send system emails.
 
 ## Connection to NRM SUDS
 The public-facing site connects to NRM SUDS through RESTful API services. For special use permit applications, the public-facing site directly interfaces with the Middlelayer API to simplify requests and store fields and files not currently held by SUDS. In the future, these services will be migrated to connect to a RESTful API service maintained by the redesigned NRM SUDS.
