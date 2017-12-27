@@ -38,7 +38,7 @@ We held a two-day workshop in Everett, WA with the Mt. Baker-Snoqualmie Forest a
  - At the beginning of March, we began evaluating written proposals from vendors and held oral interviews for the intake module. 
  
 **April**
- - We awarded the [intake module](https://github.com/18F/fs-intake-module) task order in the first week of April.
+ - We awarded the [intake module](https://github.com/18F/fs-permit-platform) task order in the first week of April.
 On April 5th, we awarded the intake module to Flexion, and we held the task order kickoff on 4/17. Flexion has started delivering code on the [application intake module](https://github.com/flexion/fs-intake-module). 
  
  - Our user researcher introduced the Flexion team to the research participants we’d recruited, and shortly afterward the Flexion team started conducting [user research](https://github.com/flexion/fs-intake-module/wiki) on the beta.You can see the work that Flexion has done so far [here](https://fs-intake-staging.app.cloud.gov/#/) and the beta it’s staged on at cloud.gov.
@@ -66,7 +66,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
   - Recruited additional outfitters and guides for user research
   - Held discussions with NRM to integrate with Cloud.gov services
   - Flexion is still working on the [intake module](https://fs-intake-staging.app.cloud.gov/#/)
-     - Their code can be found [here](https://github.com/18F/fs-intake-module)
+     - Their code can be found [here](https://github.com/18F/fs-permit-platform)
      - They’ve added the temporary outfitters and guide form
      - Updated the question wizard
      - Made design changes based on user research
