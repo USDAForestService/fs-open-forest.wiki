@@ -45,6 +45,7 @@ Melissa Braxton
 - Advises PO on design decisions
 - Advises vendor team on usability testing best practices
 - Reviews design deliverables each sprint 
+- [View Design Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/design-lead-tasks.pdf)
 
 ### Procurement Advisor
 Randy Hart
