@@ -1,6 +1,6 @@
 **Background**
 - [Introduction](https://github.com/18F/fs-online-permitting/wiki/Introduction)
-- [How We Work](https://github.com/18F/fs-online-permitting/wiki/Project-principles)
+- [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
 - [Project gitflow](https://github.com/18F/fs-online-permitting/wiki/Project-Gitflow)
 - [Design lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/design-lead-tasks.pdf)
