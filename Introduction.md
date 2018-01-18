@@ -6,15 +6,72 @@
 
 ## Welcome!
 
-The U.S. Forest Service is engaged in an ongoing effort to modernize and simplify their permitting processes. One facet of this effort is to make them available to obtain and purchase online. GSA's Technology Transformation Service's Office of Acquisitions is working with the Forest Service to plan and build out this platform.
+This repo contains documentation describing the United States Forest Service (USFS) ePermits project. It is intended to be a place where project participants can keep track of the overall project goals, the decision framework, progress to date and learnings as we work. It is also intended to be a project 'homepage' where members can access important and up-to-date project information that exists somewhere else.
 
-We hope that you find these updates useful; our intent is to highlight how our processes prioritize our users’ needs. We welcome your feedback on how future communication can be [improved.](https://docs.google.com/forms/d/e/1FAIpQLScFtoV9hSpmzCJGEpyOLov7CcxC9aW00SY_bprfnTmaxl5vpQ/viewform?usp=sf_link) 
+## Vision
 
-## Opportunity statement
+As the first two-way interaction-focused Forest Service online application, ePermits will strengthen the connection between the public and the National Forests. The application will broaden and increase the public’s responsible access to public lands through online availability; a predictable, responsive and friendly experience; and reduced administrative burden. These enhancements will drive increased customer satisfaction and quality of public engagement.
 
-#### The opportunity statement = the problem we are trying to solve with the ePermitting project
+The Forest Service will use agile development methods and modular procurements to develop the application, ensuring an adaptive process that responds to emergent user needs and changing requirements.
 
-Existing administrative systems *restrict, rather than facilitate,* responsible use of the forest, and reduce the time spent on stewardship-oriented business and engaging Forest users. These processes and systems result in *sub-optimal customer satisfaction, less business, and less of a connection* between people and their environment. We believe that by *digitizing these processes for the public,* we will allow Forest Service staff to focus on their primary job, and help correct the current overemphasis on restriction rather than facilitation. And, we believe that this will lead to *better customer satisfaction and more permits.*
+## The Problem We're Solving
+
+Existing administrative systems restrict, rather than facilitate, responsible use of the forest, and reduce the time spent on stewardship-oriented business and engaging Forest users. These processes and systems result in sub-optimal customer satisfaction, less business, and less of a connection between people and their environment. 
+We aim to help build an agency culture that welcomes the public consistently (across units, despite being decentralized), focuses on customer service that connects people to the land (over trying to protect the land from them), and is open to change.
+
+## Our Hypothesis
+
+From a product perspective, we believe that by digitizing the permitting processes for the public, we will allow Forest Service staff to focus on their primary job, and help correct the current overemphasis on restriction rather than facilitation. And, we believe that this will lead to better customer satisfaction and more permits being issued.
+
+In terms of process, we want to move to a modular approach to procurement, emphasizing user centered design, agile product development, and modern devOps practices. This approach will allow us to make incremental improvements, ensure value is being delivered every step of the way, more easily adapt to changing requirements, and ensure long-term success by building a flexible and maintainable product.
+
+## Goals
+
+### Project goals:
+* Demonstrate effectiveness of and build capacity for modular contracting within the Forest Service
+* Build product ownership within the FS 
+* Build capacity to manage modern digital service projects with internal or contracted resources 
+
+### Product goals:
+* Provide the public with more flexible and online options for obtaining permits to use their public lands
+* Provide faster, more usable service to the public
+* Eliminate doubt and uncertainty during the permitting process
+* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
+* Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
+* Drive related business process improvements
+
+## Key Stakeholders and User Groups
+
+Broadly speaking, the key stakeholder groups are:
+* USFS leadership / USFS CIO/ USFS CFO/ USFS Natural Resource Manager operations 
+* USDA stakeholders
+* Outfitter and Guides community (e.g  https://www.nols.edu)
+
+Note: Congress has expressed interest in increased recreational activities on public land
+
+Specific user groups are identified on a per-module basis:
+
+![Key user groups / Special uses / Outside the Forest Service: School groups and higher education organizations; Outfitters and guides; Non-profits; Other interested parties](https://user-images.githubusercontent.com/8389648/35126108-ffead562-fc60-11e7-8747-43d81040a5ef.png)
+
+![Key user groups / Special uses / Inside the Forest Service: Special use administrators; Decision makers involved in approving permits](https://user-images.githubusercontent.com/8389648/35126111-013f3aa2-fc61-11e7-9cf7-e0717c9c0b17.png)
+
+![Key user groups / Christmas trees: Front office staff: front liners, collection officers; Back office staff: program coordinators, resource specialists, timber management; Vendors: Ace Hardware, local chambers of commerce, etc.; General Public: families who celebrate Christmas, groups (church groups, etc), outdoor enthusiasts](https://user-images.githubusercontent.com/8389648/35126113-02835aba-fc61-11e7-8526-f9abea689f13.png)
+
+## Short-Term Roadmap
+
+![Completed and In-Progress Milestones: 1) Middle Layer API that handles communication between the development site and Forest Service backend systems - complete; 2) Intake module for Special Use permits - design and development for single-forest pilot complete, ATO pending; 3) Christmas Tree module - development and design for four-forest pilot in progress, ATO pending](https://user-images.githubusercontent.com/8389648/35126331-cfbbe376-fc61-11e7-87d8-da0c565d10c7.png)
+
+![Planned Milestones: 4) Special Use scale-up - build out infrastructure to support onboarding of more forests to the Special Use module; 5) Put Special Use permits module into production with cohort of early adopter Forests; pending ATO; 6) Put Christmas Tree permits module into production with cohort of early adopter Forests; 2018-19 Christmas Tree cutting season](https://user-images.githubusercontent.com/8389648/35126330-cf9f5ad0-fc61-11e7-9d40-6745e51a5147.png)
+
+This Modules deck includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
+
+![Dimensions of Scaling: More features modules; More forests; More permit types](https://user-images.githubusercontent.com/8389648/35126530-ac890b12-fc62-11e7-9015-c03758d25197.png)
+
+Dimensions of Scaling in action:
+* The Christmas Trees module is an example of prioritizing the "More permit types" dimension 
+* The Special Use Scale-up is an example of prioritizing the "More forests" dimension
+* The Modules deck primarily focuses on the “More features” dimension (and a bit of “More permit types”)
+
 
 ## Project code repositories and sites
 
