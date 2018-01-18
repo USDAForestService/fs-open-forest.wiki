@@ -15,7 +15,7 @@ We’ve divided our summary into three main sections — parallel permit efforts
 
 We hope that you find these updates useful; our intent is to highlight how our processes prioritize our users’ needs. We welcome your feedback on how future communication can be [improved.](https://goo.gl/forms/UUNoefP71rJkh3Vr2)  
 
-# Agile Principles
+# Agile Practices
 
 - The team will use sprint planning to commit to a set of stories achievable within a sprint.
 - The team will work to create and abide to a shared definition of done.
