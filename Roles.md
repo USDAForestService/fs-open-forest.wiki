@@ -1,0 +1,61 @@
+# Roles
+## USDA Forest Service
+### Executive sponsor
+Brian Schwind
+- Overall executive oversight of the project
+- Presents project progress to Forest Service leadership
+- Primarily communicates directly with TTS
+
+### Project owner
+Aaron Burk
+- Day to day coordination of the ePermit project as a whole
+- Interfaces with other portions of the Forest Service involved in this effort
+- Works with TTS and vendors to ensure delivery and prioritize project objectives
+- Sometimes attends standup and sprint ceremonies
+
+### Christmas Trees Module Product owner
+Amber Sprinkle
+- Serves as the official product owner role for this buy, because of her subject matter expertise
+- Works at a Forest that does Christmas tree sales
+- Works with both TTS and vendors to ensure delivery of Christmas tree module and prioritize user stories
+- Attends standup and sprint ceremonies
+
+
+## GSA Technology Transformation Service, Office of Acquisitions
+
+### Engagement Lead
+Rebecca Refoy-Sidibe
+- Manages partner agreement
+- Advises Project Manager on project decisions
+
+### Product lead
+Hannah Kane
+- Manages the product vision with the product owner
+- Advises the PO on backlog grooming
+- Works with vendor Agile coach to ensure agile best practices
+
+### Technical lead and Contracting officer's representative (COR)
+Laura Gerhardt
+- As COR, inspects and evaluates vendor's performance each sprint
+- Advises PO on technical decisions
+- Reviews code each sprint
+
+### Design lead
+Melissa Braxton
+- Advises PO on design decisions
+- Advises vendor team on usability testing best practices
+- Reviews design deliverables each sprint 
+
+### Procurement Advisor
+Randy Hart
+- Provides guidance on modular procurement strategy
+
+### Design Lead (former)
+Colin MacArthur
+
+## GSA Assisted Acquisition Services - National Capital Region
+### Contracting specialist
+Jasmine Mitchell
+### Contracting officer
+Al Muñoz
+
