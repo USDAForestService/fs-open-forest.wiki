@@ -1,3 +1,4 @@
+# Project principles
 To maintain open communication as we gather additional user feedback, **18F** and the **Technology Transformation Service Team** that is working on the ePermit project would like to share the work we’ve done so far, both in narrative form and as a visual timeline. Our organization’s dedication to agile and user-centered design includes keeping our stakeholders up to date on our progress throughout each engagement; accordingly, we want every level of the Forest Service staff to be aware of what we’re working on and how that relates back to what we heard from you and the public. 
 
 As a reminder, these are four principles that guide our work:
@@ -13,3 +14,15 @@ As a reminder, these are four principles that guide our work:
 We’ve divided our summary into three main sections — parallel permit efforts, special-use permits, and Christmas tree permits — to provide a clearer, high-level view of the work we completed for each thread.
 
 We hope that you find these updates useful; our intent is to highlight how our processes prioritize our users’ needs. We welcome your feedback on how future communication can be [improved.](https://goo.gl/forms/UUNoefP71rJkh3Vr2)  
+
+# Agile Principles
+
+- The team will use sprint planning to commit to a set of stories achievable within a sprint.
+- The team will work to create and abide to a shared definition of done.
+- The team will maintain an open project board of in progress, completed and backlog user stories.
+- The team will work with the Product Owner to groom and break down user stories as the project permits.
+- The vendor team will provide a scrum master for the agile ceremonies.
+- The team will have an agenda for sprint ceremonies.
+- The sprint review will show working software and discuss which planned stories were completed and not.
+- The TTS team, FS product ownership and vendor will participate in retros together.
+- The team will engage in story estimation to ensure that sprint commitments are in line with estimated team velocity which will be reported during sprint review.
