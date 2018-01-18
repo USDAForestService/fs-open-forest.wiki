@@ -27,12 +27,14 @@ Amber Sprinkle
 Rebecca Refoy-Sidibe
 - Manages partner agreement
 - Advises Project Manager on project decisions
+- [View Engagement Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/FS%20engagement%20manager%20guide.pdf)
 
 ### Product lead
 Hannah Kane
 - Manages the product vision with the product owner
 - Advises the PO on backlog grooming
 - Works with vendor Agile coach to ensure agile best practices
+- [View Product Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/FS%20Product%20lead%20guide.pdf)
 
 ### Technical lead and Contracting officer's representative (COR)
 Laura Gerhardt
