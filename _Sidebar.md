@@ -1,6 +1,6 @@
 **Background**
 - [Introduction](https://github.com/18F/fs-online-permitting/wiki/Introduction)
-- [Short Term Roadmap](https://github.com/18F/fs-online-permitting/wiki/Roadmap)
+- [Short Term Roadmap](https://github.com/18F/fs-online-permitting/wiki/Short-term-roadmap)
 - [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/Roles)
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
