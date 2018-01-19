@@ -55,6 +55,19 @@ Specific user groups are identified on a per-module basis:
 
 ![Key user groups / Christmas trees: Front office staff: front liners, collection officers; Back office staff: program coordinators, resource specialists, timber management; Vendors: Ace Hardware, local chambers of commerce, etc.; General Public: families who celebrate Christmas, groups (church groups, etc), outdoor enthusiasts](https://user-images.githubusercontent.com/8389648/35126113-02835aba-fc61-11e7-8526-f9abea689f13.png)
 
+## Project Risks
+
+| Risks | Mitigation |
+| ----- | ---------- |
+| Lack of standard business practices across forests | Using a pilot model to onboard forests in small cohorts |
+| The depth of the vendor pool available that understands agile delivery and can do modular procurement might be limited | Use of Agile BPA; developing new ways to quickly assess agile delivery knowledge of potential vendors |
+| Lack of cloud hosting options within USDA | Using cloud.gov |
+| Combining multiple incomplete authentication systems | Building our own lightweight interim auth system, with expectation that a more sustainable option will emerge |
+| Limited number of FS staff dedicated to the project ||
+| Lack of an ATO means we are not yet in production and are not able to iterate based on feedback from active users | Sprintly usability testing on in-development module |
+| Modular approach means previously developed modules are not actively maintained | Rotating between modules - i.e. Special Use, then Christmas trees, then back to Special Use, then back to Christmas trees |
+| There are parallel permitting projects happening in other areas of NRM and BLM (this is both a risk and an opportunity) | Setting up demos and conversations with project teams 
+
 ## Project code repositories and sites
 
 We welcome you to explore, make suggestions, and contribute to our code.
