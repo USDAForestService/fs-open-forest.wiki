@@ -2,8 +2,6 @@
 
 [![FS ePermits Badge](https://img.shields.io/badge/-ePermit-006227.svg?colorA=FFC526&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAMAAAAolt3jAAACFlBMVEUAAAD%2F%2FyXsvSW8qiXLsCXjuSXyvyX7wiX2wSXqvCXUsyXBrCXvviX%2F%2FyX8yCWUmyVliSV%2FkyV7kSWIlyV0jiWZnSX9yCXNsSXRsiXWtCVWgyVYhCXZtiX%2FyCV8kiV%2BkiX%2FyiX%2FzCWIliWElSX%2FzSX2wiVniSV3kCX2wiXUtCU5eCVujCXWtCW%2FqyXDrSWtpCWwpSWmoiWypiXeuCWJlyWPmSXiuiX%2F1CXsvSXFriW4qSWrpCWElCVdhiWSmiW3qCXCrSXQsiXyvyX%2F1CX%2F%2FyP%2F5yX%2F0iX%2FxCXrvCX%2FxiX%2F0iX%2F5yUcbCU6eCVAeiUfbiVEfCVEfCVZhCVEfCUzdSUtcyVAeyVNfyVZhCVGfSVEfCUqciUSaSUIZCUYayWPmSUUaiUCYiUVaiU1diVjiCUjcCVNfyVFfCXnuyU%2FeiUqciVliSVPgCWQmSUlcCVQgSV7kSX%2FxiWHliVPgCWPmSUtcyWLlyUibyVXgyWzpyX%2FxyXJryUXayVahCWIliWOmCU4eCV2jyXBrCXcuCXMsSVbhSUYaiV1jyU4eCVOgCVujCU6eCUudCWAkyUlcCVEfCVehiVYhCU%2FeiVvjSUSaSUAYiUAYiU1diWAlCUxdSUAYSUBYiUTaSVvjSVqiyVGfSUcbCUQaCUPaCUNZyULZiURaSUYayU6eCVehiVehiV1jyVmiSVOgCVRgSVSgSV2jyVxjSVvjSVMulUvAAAATHRSTlMAAGrao3NYUFdvndVtADfb%2Ffn2%2BP3cOMHAl%2F39lT7v7jsx6eozTPT2UoT%2B%2F4%2FGz%2FL46ut68%2FJ4B1Kau9Pu%2F%2BzQt5NMBgAKGUikQxYIJokgEwAAAFtJREFUCNdjZGBEBiwMvIy2jIcZGRkZrRiPMTIyiFsiJPcxMkgyOsJ4OxhZGFgYOeE6SeMyMuhGI0yew8LAxI3gMqFxGRmMGUthvBZGRgZzFEczMDC4QJlbGRgA3KAIv74V5FUAAAAASUVORK5CYII%3D)](README.md)
 
-### A collection of documents and links related to the 18F/TTS Forest Service ePermitting project
-
 ## Welcome!
 
 This repo contains documentation describing the United States Forest Service (USFS) ePermits project. It is intended to be a place where project participants can keep track of the overall project goals, the decision framework, progress to date and learnings as we work. It is also intended to be a project 'homepage' where members can access important and up-to-date project information that exists somewhere else.
@@ -56,22 +54,6 @@ Specific user groups are identified on a per-module basis:
 ![Key user groups / Special uses / Inside the Forest Service: Special use administrators; Decision makers involved in approving permits](https://user-images.githubusercontent.com/8389648/35126111-013f3aa2-fc61-11e7-9cf7-e0717c9c0b17.png)
 
 ![Key user groups / Christmas trees: Front office staff: front liners, collection officers; Back office staff: program coordinators, resource specialists, timber management; Vendors: Ace Hardware, local chambers of commerce, etc.; General Public: families who celebrate Christmas, groups (church groups, etc), outdoor enthusiasts](https://user-images.githubusercontent.com/8389648/35126113-02835aba-fc61-11e7-8526-f9abea689f13.png)
-
-## Short-Term Roadmap
-
-![Completed and In-Progress Milestones: 1) Middle Layer API that handles communication between the development site and Forest Service backend systems - complete; 2) Intake module for Special Use permits - design and development for single-forest pilot complete, ATO pending; 3) Christmas Tree module - development and design for four-forest pilot in progress, ATO pending](https://user-images.githubusercontent.com/8389648/35126331-cfbbe376-fc61-11e7-87d8-da0c565d10c7.png)
-
-![Planned Milestones: 4) Special Use scale-up - build out infrastructure to support onboarding of more forests to the Special Use module; 5) Put Special Use permits module into production with cohort of early adopter Forests; pending ATO; 6) Put Christmas Tree permits module into production with cohort of early adopter Forests; 2018-19 Christmas Tree cutting season](https://user-images.githubusercontent.com/8389648/35126330-cf9f5ad0-fc61-11e7-9d40-6745e51a5147.png)
-
-This Modules deck includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
-
-![Dimensions of Scaling: More features modules; More forests; More permit types](https://user-images.githubusercontent.com/8389648/35126530-ac890b12-fc62-11e7-9015-c03758d25197.png)
-
-Dimensions of Scaling in action:
-* The Christmas Trees module is an example of prioritizing the "More permit types" dimension 
-* The Special Use Scale-up is an example of prioritizing the "More forests" dimension
-* The Modules deck primarily focuses on the “More features” dimension (and a bit of “More permit types”)
-
 
 ## Project code repositories and sites
 
