@@ -3,13 +3,13 @@ To maintain open communication as we gather additional user feedback, **18F** an
 
 As a reminder, these are four principles that guide our work:
 
-**Human-centered design:** Our projects are by the people, for the people. We design everything with the end user in mind. We start with user needs and then address stakeholders’ and management’s. Read more in our design method cards.
+* **Human-centered design:** Our projects are by the people, for the people. We design everything with the end user in mind. We start with user needs and then address stakeholders’ and management’s. Read more in our design method cards.
 
-**Agile:** We’re iterative, experimental, and failure tolerant. We don't plan two years of development before we start. As we work, we pay careful attention to what succeeds — and what doesn't. We quantify our work with metrics and feedback, which, in turn, informs our thinking and our next round of building. Read more in our agile guide. 
+* **Agile:** We’re iterative, experimental, and failure tolerant. We don't plan two years of development before we start. As we work, we pay careful attention to what succeeds — and what doesn't. We quantify our work with metrics and feedback, which, in turn, informs our thinking and our next round of building. Read more in our agile guide. 
 
-**Open:** Our projects are designed and built in the open. That means open source, open data, and open APIs. Working transparently helps us develop faster, make better decisions, gather meaningful feedback, provide code for many others to reuse, and keep costs low.
+* **Open:** Our projects are designed and built in the open. That means open source, open data, and open APIs. Working transparently helps us develop faster, make better decisions, gather meaningful feedback, provide code for many others to reuse, and keep costs low.
 
-**Modular contracting:** Modular contracting reduces vendor lock-in, the risk of failure, and the consequences of failure, while enabling continuous competition and allowing your end users to benefit from new software in weeks — not years. It does this by breaking up a massive software project into smaller pieces and issuing multiple smaller, faster, lower-risk solicitations.
+* **Modular contracting:** Modular contracting reduces vendor lock-in, the risk of failure, and the consequences of failure, while enabling continuous competition and allowing your end users to benefit from new software in weeks — not years. It does this by breaking up a massive software project into smaller pieces and issuing multiple smaller, faster, lower-risk solicitations.
 
 We’ve divided our summary into three main sections — parallel permit efforts, special-use permits, and Christmas tree permits — to provide a clearer, high-level view of the work we completed for each thread.
 
@@ -26,3 +26,21 @@ We hope that you find these updates useful; our intent is to highlight how our p
 - The sprint review will show working software and discuss which planned stories were completed and not.
 - The TTS team, FS product ownership and vendor will participate in retros together.
 - The team will engage in story estimation to ensure that sprint commitments are in line with estimated team velocity which will be reported during sprint review.
+
+# Project Gitflow
+
+* The main repository will be the [18F/fs-permit-platform](https://github.com/18f/fs-permit-platform).
+
+* The main deployment branch will be `18f/master`.
+
+* Vendor's will each maintain their own fork of this repository.
+
+* Any submitted code will be merged into `18F/dev`.
+
+* Vendor code will not be considered accepted or **Done** unless:
+    * upstream changes from `18f/master` are successfully merged into the the vendor fork,
+    * all tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-permit-platform),
+    * merged into `18f/dev` successfully,
+    * the Docker installation has been successfully updated,
+    * and received acceptance from the Government team upon demo.
+
