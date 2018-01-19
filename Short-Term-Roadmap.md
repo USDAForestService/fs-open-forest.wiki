@@ -1,6 +1,6 @@
 ## A Modular Roadmap
 
-Breaking the system into modules allows the Forest Service to see results quickly, reduces risk on each module, and delivers a service that meets the needs of users. 
+Breaking the system into modules (described as Milestones in the graphics below) allows the Forest Service to see results quickly, reduces risk on each module, and delivers a service that meets the needs of users. 
 
 ![Completed and In-Progress Milestones: 1) Middle Layer API that handles communication between the development site and Forest Service backend systems - complete; 2) Intake module for Special Use permits - design and development for single-forest pilot complete, ATO pending; 3) Christmas Tree module - development and design for four-forest pilot in progress, ATO pending](https://user-images.githubusercontent.com/8389648/35126331-cfbbe376-fc61-11e7-87d8-da0c565d10c7.png)
 
