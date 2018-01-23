@@ -4,6 +4,7 @@
 - [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/Roles)
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
+- [Getting access to the site](https://github.com/18F/fs-online-permitting/wiki/Getting-access-to-our-staging-or-our-master-site.)
 
 **Ongoing updates**
 - [Parallel permit efforts](https://github.com/18F/fs-online-permitting/wiki/Parallel-permit-efforts)
