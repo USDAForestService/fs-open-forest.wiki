@@ -1,5 +1,5 @@
 **Background**
-- [Introduction](https://github.com/18F/fs-online-permitting/wiki)
+- [Executive Summary](https://github.com/18F/fs-online-permitting/wiki)
 - [Short Term Roadmap](https://github.com/18F/fs-online-permitting/wiki/Short-term-roadmap)
 - [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/Roles)
