@@ -1,46 +1,81 @@
 ![](https://github.com/18F/fs-online-permitting/blob/master/imgs/christmas-tree-timeline.png) 
 
-**August**
+**December 2017**
+* Completed recruiter set up for usability tests 
+* Implemented:
+  * Initial design for the print-at-home permit
+  * The complete user workflow for printing the permit, including requiring user to agree to forest rules
+  * Sad-path payment scenarios
+* Conducted research on the print-at-home Christmas Tree permits with LEOs
+* Improved our testing infrastructure
 
-After project kickoff, we hosted a two-day workshop in Ft. Collins, CO with the pilot forests: Shoshone National Forest, Mount Hood National Forest, Flathead National Forest, and Arapaho & Roosevelt National Forests. 
+**November 2017**
+* Began research on the integration points for pay.gov
 
-   - This was to get a better understanding of the process in these forests and to listen to staff who are working directly with the public, which the [workshop readout](https://github.com/18F/forest-service-prototype/blob/develop/docs/christmas-tree-read-out.pdf) details further.
+**October 2017**
+* Kickoff and Sprint 1 
 
-**October-November**
- - We conducted interviews in pilot forests to inform our hypotheses and acquisition strategy. In particular, we wanted to understand the current challenges of Christmas tree permitting (for the public and Forest Service staff). We learned that the reconciliation process is really difficult for Forest Service staff, but also that we needed to learn more.
- - We also began to speak with Daniel Cha (FS) about how to integrate credit card payments to the system.
+**September 2017**
+* Onboarded Amber Sprinkle as the Christmas tree product owner
+  * Held two sessions of agile training
+  * Debriefed on the sprint ceremonies
+  * Held a strategy session
+  * Held design and technical download sessions
+* Awarded the Christmas tree module
+* Completed the work to set up the environments for NCI
 
-**December**
- - The team observed the permitting process at Mt. Hood and Fort Collins. Specifically, the team observed a hosted event in Ft. Collins at the Araphoe-Roosevelt and the administrative reconciliation of the permits on the Mt Hood. 
- - After our interviews and observations, we proposed Christmas Tree options to FS stakeholders. 
+**August 2017**
+* Developed materials for the vendor in preparation for the kickoff of the Christmas tree module
 
-**January**
- - From our observations, we determined that an initial pilot would likely be more successful without introducing the complexity of integrating the public-facing website with the Timber Information Management System (TIM). 
-We then developed a proposed strategy of how to conduct a pilot Christmas Tree Permitting system and what that would look like without integrating with TIM. 
- - We reached out to partners in forest product management to ascertain whether a lightweight reconciliation application could be built using existing reports to minimize the workload of forest-level financial staff. 
-   - We determined that the reconciliation process didn’t warrant this application. 
+**May 2017**
+ - In order to make our solicitation documents plain language, our team took advantage of the 18F writing lab and had them review the various documents for the Christmas tree acquisition package.
+ - Colin held a law enforcement input session to discuss what the riskiest parts of Christmas tree permitting are, from their perspectives. 
+ - We met with Daniel Cha to discuss the next steps for integrating  pay.gov.
+ - Colin summarized the results of the multiple input sessions he held. 
 
-**February**
- - We submitted a draft application to FS partners to create a pay.gov account for payment processing of permit sales through the ePermit platform.
-
-**March**
- - The team completed a first draft of the Statement of Objectives for the Christmas Tree Module. 
- - We’re gathering feedback from forests, finance, law enforcement, and the program office to ensure that we get feedback from everyone involved.
-
-**April**
-
+**April 2017**
  - Our team finalized the RFQ package and sent it to our contracting officers on May 2nd so they could begin work. 
  
  - We held input meetings with the pilot forests in order to provide the Forest Service stakeholder with input on the order in which to build and test the stories. We suggest revising stories based on user research and starting with the stories that might be higher risk. We also wanted to start conversations with project stakeholders that we will return to as we continue to build out ePermit. 
  
  - In addition to the accomplishments described above, we also worked to determine next steps for integrating pay.gov, POSS, and FMMI, and drafted recommendations for policy changes that could ease the burden of Christmas tree permitting on front-end personnel. 
 
+**March 2017**
+ - The team completed a first draft of the Statement of Objectives for the Christmas Tree Module. 
+ - We’re gathering feedback from forests, finance, law enforcement, and the program office to ensure that we get feedback from everyone involved.
 
-**May**
- - In order to make our solicitation documents plain language, our team took advantage of the 18F writing lab and had them review the various documents for the Christmas tree acquisition package.
- - Colin held a law enforcement input session to discuss what the riskiest parts of Christmas tree permitting are, from their perspectives. 
- - We met with Daniel Cha to discuss the next steps for integrating  pay.gov.
- - Colin summarized the results of the multiple input sessions he held. 
+**February 2017**
+ - We submitted a draft application to FS partners to create a pay.gov account for payment processing of permit sales through the ePermit platform.
+
+**January 2017**
+ - From our observations, we determined that an initial pilot would likely be more successful without introducing the complexity of integrating the public-facing website with the Timber Information Management System (TIM). 
+We then developed a proposed strategy of how to conduct a pilot Christmas Tree Permitting system and what that would look like without integrating with TIM. 
+ - We reached out to partners in forest product management to ascertain whether a lightweight reconciliation application could be built using existing reports to minimize the workload of forest-level financial staff. 
+   - We determined that the reconciliation process didn’t warrant this application. 
+
+**December 2016**
+ - The team observed the permitting process at Mt. Hood and Fort Collins. Specifically, the team observed a hosted event in Ft. Collins at the Araphoe-Roosevelt and the administrative reconciliation of the permits on the Mt Hood. 
+ - After our interviews and observations, we proposed Christmas Tree options to FS stakeholders. 
+
+**October-November 2016**
+ - We conducted interviews in pilot forests to inform our hypotheses and acquisition strategy. In particular, we wanted to understand the current challenges of Christmas tree permitting (for the public and Forest Service staff). We learned that the reconciliation process is really difficult for Forest Service staff, but also that we needed to learn more.
+ - We also began to speak with Daniel Cha (FS) about how to integrate credit card payments to the system.
+
+**August 2016**
+After project kickoff, we hosted a two-day workshop in Ft. Collins, CO with the pilot forests: Shoshone National Forest, Mount Hood National Forest, Flathead National Forest, and Arapaho & Roosevelt National Forests. 
+
+   - This was to get a better understanding of the process in these forests and to listen to staff who are working directly with the public, which the [workshop readout](https://github.com/18F/forest-service-prototype/blob/develop/docs/christmas-tree-read-out.pdf) details further.
+
+
+
+
+
+
+
+
+
+
+
 
 **June** 
   - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
