@@ -1,0 +1,3 @@
+We love authentication over here, especially before we obtain our Authority to Test. 
+
+You will need basic authentication credentials, login.gov credentials, and must be granted an `admin` role on an USDA eAuth account in order to access all parts of either the staging or master development site. Please ask permission for the document which explains this from the GSA 18F Acquisition team to view the document on how to obtain these credentials and roles.
