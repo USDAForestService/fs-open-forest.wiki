@@ -74,15 +74,15 @@ We welcome you to explore, make suggestions, and contribute to our code.
 
 - [Christmas Trees module](https://forest-service-trees-staging.app.cloud.gov/christmas-trees/forests): a live version of our vendors' latest work on the Christmas Trees module
     - [Code repository](https://github.com/nciinc/fs-permit-platform)
-    - [User stories and other requirements](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/RFQ.md)
+    - [RFQ](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/RFQ.md)
 
 - [Special Use module](https://fs-intake-staging.app.cloud.gov/#/): a live version of our vendors' latest work
 
     - [Code repository](https://github.com/18F/fs-intake-module) 
-    - [User stories and other requirements](https://github.com/18F/bpa-fs-epermit-intake) 
+    - [RFQ](https://github.com/18F/bpa-fs-epermit-intake) 
 
 - [Logic layer API](https://fs-middlelayer-api.app.cloud.gov/): the layer that handles communication between the development site (above) and Forest Service backend systems
     - [Code repository](https://github.com/18F/fs-middlelayer-api) 
-    - [User stories and other requirements](https://github.com/18F/bpa-fs-epermit-api) 
+    - [RFQ](https://github.com/18F/bpa-fs-epermit-api) 
     - [Schemas describing how ePermitting fields match SUDS fields](https://github.com/18F/fs-permit-api-schemas)
 
