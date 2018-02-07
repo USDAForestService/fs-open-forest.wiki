@@ -68,7 +68,7 @@ Specific user groups are identified on a per-module basis:
 | Modular approach means previously developed modules are not actively maintained | Rotating between modules - i.e. Special Use, then Christmas trees, then back to Special Use, then back to Christmas trees |
 | There are parallel permitting projects happening in other areas of NRM and BLM (this is both a risk and an opportunity) | Setting up demos and conversations with project teams 
 
-## Project code repositories and sites
+## Project code repositories, sites, and RFQs
 
 We welcome you to explore, make suggestions, and contribute to our code.
 
