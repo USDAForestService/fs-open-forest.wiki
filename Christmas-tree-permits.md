@@ -1,5 +1,3 @@
-![](https://github.com/18F/fs-online-permitting/blob/master/imgs/christmas-tree-timeline.png) 
-
 **December 2017**
 * Completed recruiter set up for usability tests 
 * Implemented:
