@@ -27,6 +27,11 @@
 **August 2017**
 * Developed materials for the vendor in preparation for the kickoff of the Christmas tree module
 
+**June 2017** 
+  - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
+  - Colin conducted a discovery sprint to determine if Christmas trees could be sold under FLREA authorities. [Read 
+the results](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+
 **May 2017**
  - In order to make our solicitation documents plain language, our team took advantage of the 18F writing lab and had them review the various documents for the Christmas tree acquisition package.
  - Colin held a law enforcement input session to discuss what the riskiest parts of Christmas tree permitting are, from their perspectives. 
@@ -75,10 +80,4 @@ After project kickoff, we hosted a two-day workshop in Ft. Collins, CO with the 
 
 
 
-
-
-**June** 
-  - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
-  - Colin conducted a discovery sprint to determine if Christmas trees could be sold under FLREA authorities. [Read 
-the results](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
 
