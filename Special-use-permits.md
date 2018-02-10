@@ -1,4 +1,3 @@
-![](https://github.com/18F/fs-online-permitting/blob/master/imgs/special-use-timeline.png)
 
 **December 2017**
 * Updated the intake module with suggestions from 18F’s writing lab
