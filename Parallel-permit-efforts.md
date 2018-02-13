@@ -2,7 +2,7 @@
 
 ![](https://github.com/18F/fs-online-permitting/blob/master/imgs/timeline-nov-2017.png)
 
-## All of the events and tasks described in this section benefited the entire project rather than an individual permitting process such as Christmas trees or non-commercial group use.
+## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
 **January 2018**
 * Conducted a demo for BLM 
