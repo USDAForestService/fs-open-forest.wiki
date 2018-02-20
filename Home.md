@@ -69,9 +69,12 @@ Specific user groups are identified on a per-module basis:
 | There are parallel permitting projects happening in other areas of NRM and BLM (this is both a risk and an opportunity) | Setting up demos and conversations with project teams ||
 Without updates to the POSS, the transfer of funds to individual forests will have to be manual and would therefore create risk of inaccurate or non-timely reimbursement | Work with USFS CFO's office to make necessary updates
 
-## Project code repositories, sites, and RFQs
+## Project code repositories, sites, RFQs, and RFIs
 
 We welcome you to explore, make suggestions, and contribute to our code.
+
+- Scale-up: the next phase of the project is to scale up the Special Use module to include more forests
+   - [RFI](https://github.com/18F/its70-fs-epermit-scale-up) 
 
 - [Christmas Trees module](https://forest-service-trees-staging.app.cloud.gov/christmas-trees/forests): a live version of our vendors' latest work on the Christmas Trees module
     - [Code repository](https://github.com/nciinc/fs-permit-platform)
