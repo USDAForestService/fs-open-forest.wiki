@@ -11,6 +11,7 @@
 - [Special use permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits)
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
   - [Christmas tree vendor onboarding](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-vendor-onboarding)
+- [Special use scale-up](https://github.com/18F/fs-online-permitting/wiki/Special-Use-Scale-Up)
 
 **User research**
 - [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
