@@ -2,7 +2,7 @@
 * [Main codebase](https://github.com/18F/fs-permit-platform)
 * [ePermit Middlelayer API](https://github.com/18f/fs-middlelayer-api)
 * [US Forest Service Fork of the Web Design Standards](https://github.com/18F/fs-fork-uswds)
-* [Private:FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
+* [Private: FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
 * [Archived: API schemas](https://github.com/18F/fs-permit-api-schemas)
 * [Archived: Original ePermits Prototype](https://github.com/18F/forest-service-prototype)
 
