@@ -1,0 +1,1 @@
+This is where we'll put the summary of the naming activity.
