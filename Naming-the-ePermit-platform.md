@@ -1,1 +1,3 @@
-This is where we'll put the summary of the naming activity.
+In winter 2018, we undertook a series of activities to come up with a permanent name for the ePermits platform. The purpose of this activity was multifold: to distinguish this work from other online permitting efforts within the USDA and to provide the application's users with a name that is easy to say and use and invokes the uniqueness of the Forest Service's business need. 
+
+You can read the full summary of the ePermits naming activity here. 
