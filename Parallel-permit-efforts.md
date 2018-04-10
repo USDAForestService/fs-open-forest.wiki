@@ -1,6 +1,6 @@
  ## Overarching Timeline
 
-![](https://github.com/18F/fs-online-permitting/blob/master/imgs/timeline-nov-2017.png)
+![](https://github.com/18F/fs-online-permitting/blob/master/imgs/timeline-apr-2018.png)
 
 ## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
