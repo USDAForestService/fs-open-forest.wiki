@@ -1,0 +1,8 @@
+- [ ] Ensure QASP compliance
+- [ ] Have issues that need still need to be open transferred for the 18F repository
+- [ ] Remove vendors from Cloud.gov orgs (if they have access)
+- [ ] Disable CI deployers from cloud.gov
+- [ ] Shift CD to 18F repos for staging instance
+- [ ] Remove from Slack
+- [ ] Accept final invoice
+- [ ] CPARS
