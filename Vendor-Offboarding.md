@@ -13,3 +13,4 @@
 ## Continuous improvement activities
 - [ ] Conduct post-mortem with just vendor
 - [ ] Conduct post-mortem with whole team (including agency partner)
+- [ ] Document suggested changes to a following contract
