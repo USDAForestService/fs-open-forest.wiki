@@ -6,3 +6,5 @@
 - [ ] Remove from Slack
 - [ ] Accept final invoice
 - [ ] CPARS
+- [ ] Conduct post-mortem with just vendor
+- [ ] Conduct post-mortem with whole team (including agency partner)
