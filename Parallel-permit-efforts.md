@@ -4,9 +4,19 @@
 
 ## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
+**April**
+*Received ATT
+
+**March 2018**
+* Drafted production-readiness checklists
+* Finalized security and compliance documents
+* Ongoing discussions of program staffing strategies
+
 **February 2018**
 * Conducted additional research on naming options, and compiled a set of final options
-* Published an [RFI](https://github.com/18F/its70-fs-epermit-scale-up)for the Special Uses Scale-Up module
+* Published an [RFI](https://github.com/18F/its70-fs-epermit-scale-up) for the Special Uses Scale-Up module
+* Published [demo video](https://youtu.be/dDVN2pL9xFs)
+* Recommended long-term program staffing strategies
 
 **January 2018**
 * Conducted a demo for BLM 
