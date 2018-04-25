@@ -41,16 +41,12 @@ Laura Gerhardt
 - Advises PO on technical decisions
 - Reviews code each sprint
 
-### Design lead
-Melissa Braxton
-- Advises PO on design decisions
-- Advises vendor team on usability testing best practices
-- Reviews design deliverables each sprint 
-- [View Design Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/design-lead-tasks.pdf)
-
 ### Procurement Advisor
 Randy Hart
 - Provides guidance on modular procurement strategy
+
+### Design lead (former)
+Melissa Braxton
 
 ### Design Lead (former)
 Colin MacArthur
