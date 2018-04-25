@@ -4,12 +4,15 @@
 
 ## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
+**February 2018**
+* Conducted additional research on naming options, and compiled a set of final options
+* Published an [RFI](https://github.com/18F/its70-fs-epermit-scale-up)for the Special Uses Scale-Up module
+
 **January 2018**
 * Conducted a demo for BLM 
 * Drafted an acquisition plan for our next procurement
 * Prepared a high-level product backlog for the next procurement
 * Facilitated a product naming brainstorm with stakeholders
-* Conducted additional research on naming options, and compiled a set of final options
 
 **December 2017**
 * Conducted follow-on visioning session and determined our priorities are:
