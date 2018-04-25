@@ -4,8 +4,8 @@
 
 ## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
-**April**
-*Received ATT
+**April 2018**
+* Received ATT
 
 **March 2018**
 * Drafted production-readiness checklists
