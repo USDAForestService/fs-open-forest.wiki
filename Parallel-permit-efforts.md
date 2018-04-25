@@ -9,6 +9,7 @@
 * Drafted an acquisition plan for our next procurement
 * Prepared a high-level product backlog for the next procurement
 * Facilitated a product naming brainstorm with stakeholders
+* Conducted additional research on naming options, and compiled a set of final options
 
 **December 2017**
 * Conducted follow-on visioning session and determined our priorities are:
