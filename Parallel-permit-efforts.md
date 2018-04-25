@@ -17,6 +17,7 @@
 * Published an [RFI](https://github.com/18F/its70-fs-epermit-scale-up) for the Special Uses Scale-Up module
 * Published [demo video](https://youtu.be/dDVN2pL9xFs)
 * Recommended long-term program staffing strategies
+* Forked the US Web Design System and adapted for ePermit standards
 
 **January 2018**
 * Conducted a demo for BLM 
