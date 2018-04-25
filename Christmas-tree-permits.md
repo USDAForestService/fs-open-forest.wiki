@@ -1,3 +1,22 @@
+**April 2018**
+* Formally wrapped up Christmas tree module
+
+**March 2018**
+* Completed accessibility audit
+* Finalized documentation
+* Completed additional demos for Forest staff members and addressed their feedback
+
+**February 2018**
+
+* Addressed content editing needs by restructuring parts of the site to allow for someone who is not an engineer to more easily make content changes, creating a workflow for Forest staff to request content changes, and making cutting season dates directly editable by authorized staff through a web form.
+
+**January 2018**
+* Mid-point project check-in 
+* Implemented reporting functionality for admin users
+* Made content updates based on user research
+* Got pay.gov activated, allowing us to test the entire workflow including payment
+* Conducted site reviews with SMEs from pilot forests
+
 **December 2017**
 * Completed recruiter set up for usability tests 
 * Implemented:
