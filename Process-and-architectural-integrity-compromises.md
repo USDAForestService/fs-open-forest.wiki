@@ -1,5 +1,7 @@
 Throughout the building of the ePermit project we have sacrificed a few best practices for time, feasibility and cost. This list is meant to highlight where processes or architectural choices may increase technical debt or lessen the ideal project outcomes.
 
+The items with <s>strikethrough</s> have been resolved.
+
 # BASIC API (API from SUDS to middlelayer api)
 * **Having 2 APIs to broker the requests from ePermits to SUDS**: One API would be better, but the API provided directly off of NRM would have provided a poor developer experience, so we decided to leverage a middelayer broker to simplify the developer experience, in an effort to use the strangler pattern. 
 
@@ -21,15 +23,15 @@ Throughout the building of the ePermit project we have sacrificed a few best pra
 * Not fundamentally changing business process (deferring to another FS group)
 
 # Finances/ Pay.gov
-* Reconciliation with POSS Back Office
-* Disbursement back to forest
-* Single static IP - for pay.gov purposes
+* <s>Reconciliation with POSS Back Office</s>
+* <s>Disbursement back to forest</s>
+* <s>Single static IP - for pay.gov purposes</s>
 
 VDC (If we host there)
-* Build logs not available to contractors outside FS vpn
-* NITC hardware
-* Authentication with reverse proxy might not be portable to other environments
+* <s>Build logs not available to contractors outside FS vpn</s>
+* <s>NITC hardware</s>
+* <s>Authentication with reverse proxy might not be portable to other environments</s>
 
 
 # General
-Authentication with reverse proxy might not be api friendly
+<s>Authentication with reverse proxy might not be api friendly</s>
