@@ -7,7 +7,7 @@ The items with <s>strikethrough</s> have been resolved.
 
 * **Basic API without automated tests**: The API build in the NRM SUDS Legacy environment to receive ePermits Legacy requests does not have tests. NRM coding practices have led to a reliance on manual testing as well as code both getting lost with updates to the development environment. (NRM periodically copies the production environment back to dev).
 
-* **Multiple requests to create an application**: To leverage the Basic API to create an application it requires 4 separate POST requests.
+* **Multiple requests to create an application**: To leverage the Basic API to create an application it requires 4 separate POST requests. Can be resolved with SUDS redesign, but requires coordination.
 
 * **Middlelayer Schema configuration**: The middlelayer leverages 2 separate schemas to handle and process requests. One schema governs the fields and expected values in the interaction between the middlelayer and the ePermit Server, and one to handle the interaction between the middlelayer and the NRM SUDS Legacy Basic API.
 
