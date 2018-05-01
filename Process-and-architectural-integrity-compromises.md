@@ -11,7 +11,7 @@ The items with <s>strikethrough</s> have been resolved.
 
 * **Middlelayer Schema configuration**: The middlelayer leverages 2 separate schemas to handle and process requests. One schema governs the fields and expected values in the interaction between the middlelayer and the ePermit Server, and one to handle the interaction between the middlelayer and the NRM SUDS Legacy Basic API.
 
-* **Performance hits by routing through controlled networks**: While we're not totally sure if we are routing our requests directly through a DMZ/ESB, we have to exit both the NRM network as well as the NITC UTN network for the connection from the middlelayer and the cloud.gov environment. 
+* **Performance hits by routing through controlled networks**: We have to exit both the NRM network as well as the NITC UTN network for the connection from the middlelayer in the cloud.gov environment. 
 
 # Middlelayer 
 * **File Storage**: Both the middlelayer and the ePermits server leverage an AWS s3 bucket for Temporary Outfitter required and optional files needed as part of the application. The system currently will send the application files when an application is sent to SUDS, storing it in the middlelayer, as SUDS legacy does not support file submissions. This feature is intended to prepare for the SUDS redesign which will support file submissions via API.
