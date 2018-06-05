@@ -46,7 +46,7 @@ In terms of process, we want to move to a modular approach to procurement, empha
 ## Key Stakeholders and User Groups
 
 Broadly speaking, the key stakeholder groups are:
-* USFS leadership / USFS CIO/ USFS CFO/ USFS Natural Resource Manager operations
+* USFS leadership / USFS CIO/ USFS CFO / USFS Natural Resource Manager operations
 * USDA stakeholders
 * Outfitter and Guides community (e.g  https://www.nols.edu)
 
