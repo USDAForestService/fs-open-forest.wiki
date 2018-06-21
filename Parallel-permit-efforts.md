@@ -44,7 +44,7 @@
 * Began onboarding Melissa Braxton to serve as Design Lead
 
 **August 2017**
-* Migrated ePermits to our new cloud.gov organization
+* Migrated Open Forest to our new cloud.gov organization
 * With FS, held executive briefings for key FS leadership
   * We strategized on how to take our “Journey to the Cloud” to FS and USDA leadership
   * Conducted product visioning and roadmap workshop
@@ -76,8 +76,8 @@
 
 **March 2017**
  - We explored alternative hosting options including that in the Virutal Data Center (VDC) at the Forest Service Office of the Chief Information Officer (OCIO) . 
- - Laura began investigating the technical requirements necessary for implementing USDA eAuth in the ePermits system. We developed a summary of opportunities for providing modern digital services in the Forest Service. 
- - We also worked with Forest Service OCIO and Natural Resource Manger (NRM) staff to determine a technical solution to allow ePermits to access SUDS, while maintaining appropriate security controls on the information being passed through the system. We communicated with the Forest Service’s Office of Communication staff on how to integrate functionality and design assets of the main FS website and the ePermit platform. 
+ - Laura began investigating the technical requirements necessary for implementing USDA eAuth in the Open Forest system. We developed a summary of opportunities for providing modern digital services in the Forest Service. 
+ - We also worked with Forest Service OCIO and Natural Resource Manger (NRM) staff to determine a technical solution to allow Open Forest to access SUDS, while maintaining appropriate security controls on the information being passed through the system. We communicated with the Forest Service’s Office of Communication staff on how to integrate functionality and design assets of the main FS website and the ePermit platform. 
  - We also connected our FS partners with the Deputy CIO of the Federal Election Committee to discuss how to implement broader cultural change within an agency.
  - After drafting a blog post, we received the necessary approvals from the Forest Service, BLM, and GSA. We published the [post](https://18f.gsa.gov/2017/03/15/one-agencys-investments-open-source-mean-others-benefit/) ton March 15th.
 

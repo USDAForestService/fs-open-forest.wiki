@@ -6,7 +6,7 @@ There are two legal authorities under which the Forest Service issues permits fo
 
 # ePermit authority
 
-ePermits will be sold exclusively under FLREA authority. No forest, up to this point, has sold Christmas tree permits exclusively under FLREA. (They use either a hybrid of special forest products and FLREA or just special forest products.) Our project will be breaking new ground!
+Open Forest will be sold exclusively under FLREA authority. No forest, up to this point, has sold Christmas tree permits exclusively under FLREA. (They use either a hybrid of special forest products and FLREA or just special forest products.) Our project will be breaking new ground!
 
 # Existing business process
 
@@ -20,7 +20,7 @@ At the moment, recreation fees are paid in Forest Service offices with this proc
 
 # Christmas tree ePermit process
 
-In general, Christmas tree ePermits will follow this, similar process:
+In general, Christmas tree Open Forest will follow this, similar process:
 
 1. Customer goes online and pays for a Christmas tree ePermit.
 2. Customer prints a Christmas tree permit tag (on their printer).

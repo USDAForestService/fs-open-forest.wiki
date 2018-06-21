@@ -3,9 +3,9 @@ Throughout the building of the ePermit project we have sacrificed a few best pra
 The items with <s>strikethrough</s> have been resolved.
 
 # BASIC API (API from SUDS to middlelayer api)
-* **Having 2 APIs to broker the requests from ePermits to SUDS**: One API would be better, but the API provided directly off of NRM would have provided a poor developer experience, so we decided to leverage a middelayer broker to simplify the developer experience, in an effort to use the strangler pattern. 
+* **Having 2 APIs to broker the requests from Open Forest to SUDS**: One API would be better, but the API provided directly off of NRM would have provided a poor developer experience, so we decided to leverage a middelayer broker to simplify the developer experience, in an effort to use the strangler pattern. 
 
-* **Basic API without automated tests**: The API build in the NRM SUDS Legacy environment to receive ePermits Legacy requests does not have tests. NRM coding practices have led to a reliance on manual testing as well as code both getting lost with updates to the development environment. (NRM periodically copies the production environment back to dev).
+* **Basic API without automated tests**: The API build in the NRM SUDS Legacy environment to receive Open Forest Legacy requests does not have tests. NRM coding practices have led to a reliance on manual testing as well as code both getting lost with updates to the development environment. (NRM periodically copies the production environment back to dev).
 
 * **Multiple requests to create an application**: To leverage the Basic API to create an application it requires 4 separate POST requests. Can be resolved with SUDS redesign, but requires coordination.
 
@@ -14,7 +14,7 @@ The items with <s>strikethrough</s> have been resolved.
 * **Performance hits by routing through controlled networks**: We have to exit both the NRM network as well as the NITC UTN network for the connection from the middlelayer in the cloud.gov environment. 
 
 # Middlelayer 
-* **File Storage**: Both the middlelayer and the ePermits server leverage an AWS s3 bucket for Temporary Outfitter required and optional files needed as part of the application. The system currently will send the application files when an application is sent to SUDS, storing it in the middlelayer, as SUDS legacy does not support file submissions. This feature is intended to prepare for the SUDS redesign which will support file submissions via API.
+* **File Storage**: Both the middlelayer and the Open Forest server leverage an AWS s3 bucket for Temporary Outfitter required and optional files needed as part of the application. The system currently will send the application files when an application is sent to SUDS, storing it in the middlelayer, as SUDS legacy does not support file submissions. This feature is intended to prepare for the SUDS redesign which will support file submissions via API.
 
 * **Lack of build support during intake development**
 

@@ -27,9 +27,9 @@ In the initial RFQ, we proposed allowing permittees to select a date or range of
 ### Why?
 This isn't a great limitation for users, but was the only way we could figure for limiting the life of the law enforcement verification code printed on each permit. If permits are valid any time, you have to print a code on them that's valid any time. That code wouldn't change often and would be easy for unscrupulous people to copy.
 
-## 4. Selling Christmas tree ePermits under FLREA instead of as special forest products.
+## 4. Selling Christmas tree Open Forest under FLREA instead of as special forest products.
 Instead of selling Christmas tree permits like we do other special forest products, we plan to sell them as "recreation experience fees." 
 
 ### Why?
-If we sell Christmas tree ePermits as special forest products, we'd have to enter each sale in TIM. Policy and technical limitations make that a manual, somewhat laborious process. ePermit's executive sponsors decided to sell Christmas tree permits under 
+If we sell Christmas tree Open Forest as special forest products, we'd have to enter each sale in TIM. Policy and technical limitations make that a manual, somewhat laborious process. ePermit's executive sponsors decided to sell Christmas tree permits under 
 

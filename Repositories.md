@@ -4,7 +4,7 @@
 * [US Forest Service Fork of the Web Design Standards](https://github.com/18F/fs-fork-uswds)
 * [FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
 * [Archived: API schemas](https://github.com/18F/fs-permit-api-schemas)
-* [Archived: Original ePermits Prototype](https://github.com/18F/forest-service-prototype)
+* [Archived: Original Open Forest Prototype](https://github.com/18F/forest-service-prototype)
 
 ## Acquisitions
 * [1. Middlelayer API - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-api)

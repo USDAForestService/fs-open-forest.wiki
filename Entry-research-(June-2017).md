@@ -65,7 +65,7 @@ We observed what they did, asked follow-up questions and affinity mapped our obs
 4. **It's important that we only add links to forest pages in relevant places.** The Forest Service website is already dense with links. "Over linking" will drive down ePermit's search engine rankings and contribute to a "sign pollution" problem. Instead, we want to add well placed links (described above) that aid users.
 
 
-5. **Explore adding activity-focused ePermit links to the interactive map.** A few applicants used the interactive map to discover what forest to find Christmas tree permits within. We could add links between the interactive map and ePermit from particular activities displayed on a map. For example, if the map notes that Christmas tree cutting is possible in that area, the subsequent pop-up should ink to Christmas tree ePermits. 
+5. **Explore adding activity-focused ePermit links to the interactive map.** A few applicants used the interactive map to discover what forest to find Christmas tree permits within. We could add links between the interactive map and ePermit from particular activities displayed on a map. For example, if the map notes that Christmas tree cutting is possible in that area, the subsequent pop-up should ink to Christmas tree Open Forest. 
 
 
 6. **Continue to monitor and measure the findability of ePermit within search engines.** The Forest Service and ePermit team can use the Digital Analytics Program to measure how much traffic is coming from search engines and Forest Service links. Increasing traffic from search engines generally indicates people are finding ePermit faster. 
