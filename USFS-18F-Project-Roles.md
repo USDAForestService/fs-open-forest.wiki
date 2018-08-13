@@ -12,6 +12,12 @@ Aaron Burk
 - Works with TTS and vendors to ensure delivery and prioritize project objectives
 - Sometimes attends standup and sprint ceremonies
 
+### Special Uses Module Product owner
+Marcus Sadak
+- Serves as the official product owner role for the Special Use module
+- Coordinates with forests and other USDA stakeholders, along with TTS, to ensure successful product rollout
+- Attends standup and sprint ceremonies
+
 ### Christmas Trees Module Product owner
 Amber Sprinkle
 - Serves as the official product owner role for this buy, because of her subject matter expertise
