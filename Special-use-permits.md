@@ -1,4 +1,7 @@
 
+**June - August 2018**
+* 18F engineering team members complete production-readiness sprints in preparation for beta with Mt. Baker-Snoqualmie Forest
+
 **December 2017**
 * Updated the intake module with suggestions from 18F’s writing lab
 
