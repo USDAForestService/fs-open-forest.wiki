@@ -2,6 +2,9 @@
 **June - August 2018**
 * 18F engineering team members complete production-readiness sprints in preparation for beta with Mt. Baker-Snoqualmie Forest
 
+**July 10-13 2018**
+* Meetings in Salt Lake City for medium- and long-term planning. Discussed transitioning 18F team members off the project and identifying new resources from around NRM, as well as immediate next steps related to customer service, pilot program evaluation, and coordinating across forests.
+
 **December 2017**
 * Updated the intake module with suggestions from 18F’s writing lab
 
