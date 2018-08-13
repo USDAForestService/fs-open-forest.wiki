@@ -5,6 +5,9 @@
 **July 10-13 2018**
 * Meetings in Salt Lake City for medium- and long-term planning. Discussed transitioning 18F team members off the project and identifying new resources from around NRM, as well as immediate next steps related to customer service, pilot program evaluation, and coordinating across forests.
 
+**May 2018**
+* Marcus Sadak joins team as Product Owner for the Special Uses module
+
 **December 2017**
 * Updated the intake module with suggestions from 18F’s writing lab
 
