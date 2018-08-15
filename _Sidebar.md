@@ -8,7 +8,7 @@
 - [Getting access to the site](https://github.com/18F/fs-online-permitting/wiki/Getting-access-to-our-staging-or-our-master-site.)
 
 **Ongoing updates**
-- [Product Roadmap](https://github.com/18F/fs-online-permitting/blob/master/docs/OpenForest_ProductRoadmap.xlsx)
+- [Product Roadmap](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap)
 - [Parallel permit efforts](https://github.com/18F/fs-online-permitting/wiki/Parallel-permit-efforts)
 - [Special use permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits)
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
