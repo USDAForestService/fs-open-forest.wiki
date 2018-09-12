@@ -1,3 +1,21 @@
+## Our current URLS are:
+### Production:
+https://openforest.fs.usda.gov/
+
+### Staging:
+https://forest-service-trees-staging.app.cloud.gov/
+
+### Sections of the site
+## Special Use
+* Environment base url will take you to this. 
+* To access the special use admin go to `BASE_URL_FOR_THE_ENVIRONMENT/admin/applications`.
+
+## Christmas Trees
+* `BASE_URL_FOR_THE_ENVIRONMENT/christmas-trees/forests`
+* To access the special use admin go to `BASE_URL_FOR_THE_ENVIRONMENT/admin/christmas-trees/reports`.
+
+
+
 We love authentication over here, especially before we obtain our Authority to Test. 
 
-You will need basic authentication credentials, login.gov credentials, and must be granted an `admin` role on an USDA eAuth account in order to access all parts of either the staging or master development site. Please ask permission for the document which explains this from the GSA 18F Acquisition team to view the document on how to obtain these credentials and roles.
+You will need basic authentication credentials, login.gov credentials, and must be granted an `admin` role on an USDA eAuth account in order to access all parts of either the staging or master development site. Please ask permission a member of the team to create a ticket in the [Ops Repository](https://github.com/18F/fs-open-forest-ops) to begin the process to get access to the site.
