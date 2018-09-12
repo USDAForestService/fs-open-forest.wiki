@@ -57,3 +57,28 @@ It leverages a PostgreSQL database and an Amazon S3 storage service managed thro
 
 ### SUDS Basic API
 This is a RESTful API directly from NRM SUDS. It uses the Spring MVC to interact with the underlying SUDS Oracle database. For development purposes, this API modifies a partitioned schema within NRM SUDS.
+
+# Environments
+We host 4 separate environments within Cloud.gov with the following connected services.
+1. Middlelayer API Staging
+    * Connected Services: 
+        * Currently connects to NRM TEST
+2. Middlelayer API Production
+    * Connected Services: 
+        * Currently connects to NRM DEV ❌
+3. Intake and Christmas Tree Staging
+    * Connected Services: 
+        * Login QA environment
+        * eAuth CERT
+        * Pay.gov QA
+        * Middlelayer Staging
+        * GSA Email
+4. Intake and Christmas Tree Production
+    * Connected Services: 
+        * Login Prod environment ✅ 
+        * eAuth Production ✅
+        * Pay.gov QA ❌ 
+        * Middlelayer Production ✅ 
+        * GSA Email ❌
+❌ > Not acceptable for production
+✅ > Final production service configured
