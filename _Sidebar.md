@@ -6,6 +6,7 @@
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
 - [Project repositories](https://github.com/18F/fs-online-permitting/wiki/Repositories)
 - [Getting access to the site](https://github.com/18F/fs-online-permitting/wiki/Getting-access-to-our-staging-or-our-master-site.)
+- [Debugging Common Development Problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 
 **Ongoing updates**
 - [Product Roadmap](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap)
