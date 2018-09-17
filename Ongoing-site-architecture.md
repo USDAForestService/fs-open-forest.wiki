@@ -13,34 +13,6 @@ At this point, the intake module supports non-commercial group use applications 
 
 It does not support payment for permit fees.
 
-### Christmas tree module
-Christmas tree permit sales are also available within the codebase of the public-facing site. This module allows users to purchase and print a Christmas Tree tag. It leverages a connection with the Pay.gov to process the payment via pay.gov hosted collection service. It will not handle processing or payment disbursement directly.
-
-This module allows public users to print a Christmas tree permit from their own computer.
-
-### Authentication
-The public-facing site will leverage two kinds single sign-on authentication. The authentication is handled on the server using passport.js.
-
-#### USDA eAuth
-For Forest Service employees, the application will allow users to use USDA's implementation of CA 12.5.2 Siteminder: eAuth.
-
-#### Login.gov
-For end users that are members of the public, the application leverages the OpenID Connect Implementation of Login.gov.
-
-### Payment processing (forthcoming)
-The public-facing site will connect to the U.S. Treasury Department's Pay.gov, through an XML-based RESTful post request. This request will direct users to a payment form. Upon payment form submission, users will be redirected back to the public-facing site.
-
-Pay.gov will pass along payment information to the USFS POSS Central Office application. POSS Central Office will relay the payment information to FMMI for disbursement to the forests.
-
-### Storage
-The public-facing site's server leverages a PostgreSQL database provisioned through Amazon Web Services Relational Database Service (RDS) and cloud.gov and a Simple Storage Service (s3) bucket for file storage of application files prior to acceptance to SUDS.
-
-### Email Services
-The public-facing server uses an SMTP provided by the USDA relay service to send system emails.
-
-## Connection to NRM SUDS
-The public-facing site connects to NRM SUDS through RESTful API services. For special use permit applications, the public-facing site directly interfaces with the Middlelayer API to simplify requests and store fields and files not currently held by SUDS. In the future, these services will be migrated to connect to a RESTful API service maintained by the redesigned NRM SUDS.
-
 ### SUDS Middlelayer API
 To process incoming special user applications to SUDS, the Middlelayer API is a standalone router based on Node.js and hosted in cloud.gov.
 
@@ -52,11 +24,45 @@ In order to post an application to the SUDS Basic API, the Middleylayer API must
 * submit the application,
 * and return the status of the application back to the public-facing site.
 
-### Storage
-It leverages a PostgreSQL database and an Amazon S3 storage service managed through cloud.gov to store fields and files not currently stored in SUDS, but needed for FS Special Use Administrators to make a determination on whether to accept an application.
+### Christmas tree module
+Christmas tree permit sales are also available within the codebase of the public-facing site. This module allows users to purchase and print a Christmas Tree tag. It leverages a connection with the Pay.gov to process the payment via pay.gov hosted collection service. It will not handle processing or payment disbursement directly.
 
-### SUDS Basic API
+This module allows public users to print a Christmas tree permit from their own computer.
+
+### Connected Services
+In utilizing a [Heroku's 12 Factor Application Strategy](https://12factor.net/backing-services) we use backing services that are connected "makes no distinction between local and third party services". 
+
+#### IP restrictions
+For connected services that require an IP whitelist, please encourage the service provider to leverage other means of authentication with the service as this is not an ideal method to link a cloud-based application. If the provider cannot alter this provision, please refer them to the [cloud.gov egress IPs](https://cloud.gov/docs/apps/static-egress/#cloud-gov-egress-ranges) which may be used in all cases and environments.
+
+#### Authentication
+The public-facing site will leverage two kinds single sign-on authentication. The authentication is handled on the server using passport.js.
+
+##### USDA eAuth
+For Forest Service employees, the application will allow users to use USDA's implementation of CA 12.5.2 Siteminder: eAuth.
+
+##### Login.gov
+For end users that are members of the public, the application leverages the OpenID Connect Implementation of Login.gov.
+
+#### Payment processing
+The public-facing site will connect to the U.S. Treasury Department's Pay.gov, through an XML-based RESTful post request. This request will direct users to a payment form. Upon payment form submission, users will be redirected back to the public-facing site.
+
+Pay.gov will pass along payment information to the USFS POSS Central Office application. POSS Central Office will relay the payment information to FMMI for disbursement to the forests.
+
+#### Platform Storage
+The public-facing site's server leverages a PostgreSQL database provisioned through Amazon Web Services Relational Database Service (RDS) and cloud.gov and a Simple Storage Service (s3) bucket for file storage of application files prior to acceptance to SUDS.
+
+#### Email Services
+The public-facing server uses an SMTP provided by the USDA relay service to send system emails.
+
+#### Connection to NRM SUDS
+The public-facing site connects to NRM SUDS through RESTful API services. For special use permit applications, the public-facing site directly interfaces with the Middlelayer API to simplify requests and store fields and files not currently held by SUDS. In the future, these services will be migrated to connect to a RESTful API service maintained by the redesigned NRM SUDS.
+
+##### SUDS Basic API
 This is a RESTful API directly from NRM SUDS. It uses the Spring MVC to interact with the underlying SUDS Oracle database. For development purposes, this API modifies a partitioned schema within NRM SUDS.
+
+#### Middlelayer Storage
+It leverages a PostgreSQL database and an Amazon S3 storage service managed through cloud.gov to store fields and files not currently stored in SUDS, but needed for FS Special Use Administrators to make a determination on whether to accept an application.
 
 # Environments
 We host 4 separate environments within Cloud.gov with the following connected services.
