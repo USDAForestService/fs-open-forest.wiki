@@ -30,7 +30,7 @@ Christmas tree permit sales are also available within the codebase of the public
 This module allows public users to print a Christmas tree permit from their own computer.
 
 ### Connected Services
-In utilizing a [Heroku's 12 Factor Application Strategy](https://12factor.net/backing-services) we use backing services that are connected "makes no distinction between local and third party services". 
+In utilizing a [Heroku's 12 Factor Application Strategy](https://12factor.net/backing-services) we use backing services that are connected "makes no distinction between local and third party services". We manage these dependencies primarily using [cloud.gov bound services](https://cloud.gov/docs/services/intro/), including [user provided services](https://cloud.gov/docs/apps/production-ready/#protect-access-to-sensitive-credentials) for those not created via the service broker. The services are primarily managed through the [Cloud migration](https://github.com/18F/fs-cloud-gov-migration).
 
 #### IP restrictions
 For connected services that require an IP whitelist, please encourage the service provider to leverage other means of authentication with the service as this is not an ideal method to link a cloud-based application. If the provider cannot alter this provision, please refer them to the [cloud.gov egress IPs](https://cloud.gov/docs/apps/static-egress/#cloud-gov-egress-ranges) which may be used in all cases and environments.
