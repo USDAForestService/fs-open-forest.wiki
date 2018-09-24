@@ -47,6 +47,12 @@ Laura Gerhardt
 - Advises PO on technical decisions
 - Reviews code each sprint
 
+### UX Design / Research lead
+Anne Petersen
+- Advises on research strategy
+- Prepares and executes usability tests, as needed
+- Advises on design and branding decisions
+
 ### Procurement Advisor
 Randy Hart
 - Provides guidance on modular procurement strategy
@@ -56,10 +62,4 @@ Melissa Braxton
 
 ### Design Lead (former)
 Colin MacArthur
-
-## GSA Assisted Acquisition Services - National Capital Region
-### Contracting specialist
-Jasmine Mitchell
-### Contracting officer
-Al Muñoz
 
