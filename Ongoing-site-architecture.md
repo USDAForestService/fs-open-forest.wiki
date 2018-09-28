@@ -53,7 +53,7 @@ Pay.gov will pass along payment information to the USFS POSS Central Office appl
 The public-facing site's server leverages a PostgreSQL database provisioned through Amazon Web Services Relational Database Service (RDS) and cloud.gov and a Simple Storage Service (s3) bucket for file storage of application files prior to acceptance to SUDS.
 
 #### Email Services
-The public-facing server uses an SMTP provided by the USDA relay service to send system emails.
+The public-facing server uses an SMTP provided by the USDA relay service to send system emails. We send emails from the email address `do_not_reply_openforest@usda.gov`
 
 #### Connection to NRM SUDS
 The public-facing site connects to NRM SUDS through RESTful API services. For special use permit applications, the public-facing site directly interfaces with the Middlelayer API to simplify requests and store fields and files not currently held by SUDS. In the future, these services will be migrated to connect to a RESTful API service maintained by the redesigned NRM SUDS.
