@@ -7,13 +7,12 @@ https://forest-service-trees-staging.app.cloud.gov/
 
 ### Sections of the site
 ## Special Use
-* Environment base url will take you to this. 
+* `BASE_URL_FOR_THE_ENVIRONMENT/mbs` 
 * To access the special use admin go to `BASE_URL_FOR_THE_ENVIRONMENT/admin/applications`.
 
 ## Christmas Trees
-* `BASE_URL_FOR_THE_ENVIRONMENT/christmas-trees/forests`
+* `BASE_URL_FOR_THE_ENVIRONMENT/christmas-trees/forests` or just the home page.
 * To access the special use admin go to `BASE_URL_FOR_THE_ENVIRONMENT/admin/christmas-trees/reports`.
-
 
 
 We love authentication over here, especially before we obtain our Authority to Test. 
