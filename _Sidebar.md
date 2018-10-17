@@ -25,3 +25,4 @@
 - [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-online-permitting/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
 - [Naming the Open Forest platform](https://github.com/18F/fs-online-permitting/wiki/Naming-the-ePermits-platform)
 - [User Research Results (NCI Inc)](https://github.com/nciinc/fs-permit-platform/wiki)
+- [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)] (https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
