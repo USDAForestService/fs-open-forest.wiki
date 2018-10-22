@@ -7,15 +7,30 @@
 - [ ] Read the [wiki homepage](https://github.com/18F/fs-open-forest/wiki) and depending on your role, read more about the project
 - [ ]  Read about [how we work](https://github.com/18F/fs-open-forest/wiki/How-we-work)
 - [ ] [Learn about getting access to the (staging) site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
-
+- [ ] Ensure that you have a ticket created for levels of site access in the [Ops Repo](https://github.com/18F/fs-open-forest-ops)
+- [ ] Add [the Zenhub chrome extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) to view our [development board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
+- [ ] Depending, join the project team's trello
+- [ ] Depending, join the project team's slack channels
 
 ## USFS Contractor
+- [ ] If necessary, get added to our Github Repository
+    - [ ] [Setup your account according to our practices by completing steps 1 & 2](https://handbook.18f.gov/github/#complete-your-profile)
+    - [ ] Confirm with your onboarding buddy that you have enabled two factor authentication on Github.
+    - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a windows machine.
+    - [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+    - [ ] Optionally, create a GSA access gmail account to view our GDrive.
 
 ## 18F team member
+- [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+- [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a windows machine.
+    - [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+- [ ] Get added to our GDrive
 
 ## Technical person
 - [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
+- [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
+
 
 ## Design person
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
