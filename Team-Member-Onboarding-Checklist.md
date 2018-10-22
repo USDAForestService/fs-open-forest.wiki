@@ -18,6 +18,7 @@
 - [ ] [Learn about getting access to the (staging) site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
 - [ ] Ensure that you have a ticket created for levels of site access in the [Ops Repo](https://github.com/18F/fs-open-forest-ops)
 - [ ] Add [the Zenhub chrome extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) to view our [development board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
+- [ ] [Review our agile practices](https://github.com/18F/fs-open-forest/wiki/Agile-principles)
 - [ ] Depending, join the project team's trello
 - [ ] Depending, join the project team's slack channels
 
@@ -38,11 +39,17 @@
 
 ## Additional tasks by role type
 ## Technical person
+- [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
 - [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
 
 ## Design person
+- [ ] Review our design guidelines
+   - [ ] [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
+   - [ ] [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
+   - [ ] [Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
+   - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
 - [ ] Read about past user research
    - [ ] [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
@@ -52,11 +59,6 @@
    - [ ] [Naming the Open Forest platform](https://github.com/18F/fs-online-permitting/wiki/Naming-the-ePermits-platform)
    - [ ] [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/christmas-trees/usability-testing)
    - [ ] [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/intake-research)
-- [ ] Review our guidelines
-   - [ ] [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
-   - [ ] [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
-   - [ ] Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
-   - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
 
 ### Product Person
 - [ ] [Review the overall project timeline](https://github.com/18F/fs-open-forest/wiki/Parallel-permit-efforts)
