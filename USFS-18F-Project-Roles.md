@@ -28,14 +28,8 @@ Amber Sprinkle
 
 ## GSA Technology Transformation Service, Office of Acquisitions
 
-### Engagement Lead
-Rebecca Refoy-Sidibe
-- Manages partner agreement
-- Advises Project Manager on project decisions
-- [View Engagement Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/FS%20engagement%20manager%20guide.pdf)
-
 ### Product lead
-Hannah Kane
+Andrew Suprenant
 - Manages the product vision with the product owner
 - Advises the PO on backlog grooming
 - Works with vendor Agile coach to ensure agile best practices
@@ -53,9 +47,21 @@ Anne Petersen
 - Prepares and executes usability tests, as needed
 - Advises on design and branding decisions
 
+### Account Manager
+Oleysa Minina
+- Manages partner agreement
+- Advises Project Manager on project decisions
+- [View Engagement Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/FS%20engagement%20manager%20guide.pdf)
+
 ### Procurement Advisor
 Randy Hart
 - Provides guidance on modular procurement strategy
+
+### Engagement Lead (former)
+Rebecca Refoy-Sidibe
+
+### Product Lead (former)
+Hannah Kane
 
 ### Design lead (former)
 Melissa Braxton
