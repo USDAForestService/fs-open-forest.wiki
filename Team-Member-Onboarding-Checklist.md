@@ -27,5 +27,11 @@
    - [ ] [Naming the Open Forest platform](https://github.com/18F/fs-online-permitting/wiki/Naming-the-ePermits-platform)
    - [ ] [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/christmas-trees/usability-testing)
    - [ ] [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/intake-research)
+- [ ] Review our guidelines
+   - [ ] [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
+   - [ ] [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
+   - [ ] Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
+   - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
+
 
 
