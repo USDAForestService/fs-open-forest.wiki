@@ -1,3 +1,12 @@
+* [For all users](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist#all-new-team-members)
+* Things to do by organizational affiliation
+    * [USFS (& contractors)](#usfs-contractor)
+    * [18F](#18f-team-member)
+* By role type
+    * [Developer or other technical role](#technical-person)
+    * [Design person](#design-person)
+    * [Product person](#product-person)
+
 ## All new team members
 - [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi). 
 - [ ] Onboard into [TTS Slack](https://handbook.18f.gov/slack/#setup)
@@ -12,7 +21,8 @@
 - [ ] Depending, join the project team's trello
 - [ ] Depending, join the project team's slack channels
 
-## USFS Contractor
+## Additional tasks by organizational affiliation
+### USFS Contractor
 - [ ] If necessary, get added to our Github Repository
     - [ ] [Setup your account according to our practices by completing steps 1 & 2](https://handbook.18f.gov/github/#complete-your-profile)
     - [ ] Confirm with your onboarding buddy that you have enabled two factor authentication on Github.
@@ -26,11 +36,11 @@
     - [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Get added to our GDrive
 
+## Additional tasks by role type
 ## Technical person
 - [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
-
 
 ## Design person
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
@@ -47,6 +57,10 @@
    - [ ] [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
    - [ ] Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
    - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
+
+### Product Person
+- [ ] [Review the overall project timeline](https://github.com/18F/fs-open-forest/wiki/Parallel-permit-efforts)
+- [ ] [Review the product roadmap](https://github.com/18F/fs-open-forest-platform/wiki/USDA-Open-Forest-Product-Roadmap)
 
 
 
