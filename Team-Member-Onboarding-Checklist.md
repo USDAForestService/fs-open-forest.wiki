@@ -19,6 +19,7 @@
 - [ ] Ensure that you have a ticket created for levels of site access in the [Ops Repo](https://github.com/18F/fs-open-forest-ops)
 - [ ] Add [the Zenhub chrome extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) to view our [development board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
 - [ ] [Review our agile practices](https://github.com/18F/fs-open-forest/wiki/Agile-principles)
+- [ ] [Review the roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
 - [ ] Depending, join the project team's trello
 - [ ] Depending, join the project team's slack channels
 
@@ -43,6 +44,9 @@
 - [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
+- [ ] [Review how our CI/CD pipeline works](https://github.com/18F/fs-open-forest-platform#continuous-integration-continuous-deployment)
+- [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
+- [ ] Depending on your ticket in the ops repo, get cloud.gov role access.
 
 ## Design person
 - [ ] Review our design guidelines
