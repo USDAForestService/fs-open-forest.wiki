@@ -2,6 +2,7 @@
 - [Executive Summary](https://github.com/18F/fs-online-permitting/wiki)
 - [Short Term Roadmap](https://github.com/18F/fs-online-permitting/wiki/Short-term-roadmap)
 - [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
+- [Onboarding Checklist](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/USFS-18F-Project-Roles)
 
 **Technical Information**
