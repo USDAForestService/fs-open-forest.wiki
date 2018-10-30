@@ -1,4 +1,5 @@
 * [For all users](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist#all-new-team-members)
+* Onboarding buddy todos
 * Things to do by organizational affiliation
     * [USFS (& contractors)](#usfs-contractor)
     * [18F](#18f-team-member)
@@ -7,12 +8,21 @@
     * [Design person](#design-person)
     * [Product person](#product-person)
 
+## Onboarding buddy todos
+- [ ] Ensure new person signs NDA
+- [ ] Fills out [roles issue in Ops repo](https://github.com/18F/fs-open-forest-ops)
+- [ ] Get new user onto slack
+- [ ] Ensure that new user can view project [Zenhub board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
+- [ ] If needed, add user to staging/prod admin whitelists
+- [ ] If needed, add user to github group.
+- [ ] If needed, add user to GDrive.
+
 ## All new team members
 - [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi). 
 - [ ] Onboard into [TTS Slack](https://handbook.18f.gov/slack/#setup)
-      - [ ] [creating a user](https://handbook.18f.gov/slack/#external-collaborators)
-      - [ ] [Update your profile](https://handbook.18f.gov/slack/#rules)
-- [ ] Verify whether they will need an USFS Windows laptop
+    - [ ] [creating a user](https://handbook.18f.gov/slack/#external-collaborators)
+    - [ ] [Update your profile](https://handbook.18f.gov/slack/#rules)
+- [ ] Verify whether you will need an USFS Windows laptop
 - [ ] Read the [wiki homepage](https://github.com/18F/fs-open-forest/wiki) and depending on your role, read more about the project
 - [ ]  Read about [how we work](https://github.com/18F/fs-open-forest/wiki/How-we-work)
 - [ ] [Learn about getting access to the (staging) site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
@@ -39,7 +49,7 @@
 - [ ] Get added to our GDrive
 
 ## Additional tasks by role type
-## Technical person
+### Technical person
 - [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
 - [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
@@ -48,7 +58,7 @@
 - [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [ ] Depending on your ticket in the ops repo, get cloud.gov role access.
 
-## Design person
+### Design person
 - [ ] Review our design guidelines
    - [ ] [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
    - [ ] [What we look for in usability tests](https://github.com/18F/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
