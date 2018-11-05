@@ -1,0 +1,1 @@
+In early November 2018, we reviewed principles of Stakeholder Engagement Planning for product owners.
