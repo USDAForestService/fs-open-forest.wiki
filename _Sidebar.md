@@ -12,13 +12,12 @@
 - [Debugging Common Development Problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 
 **Ongoing updates**
-- [Product Roadmap](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap)
+- [Product Roadmap](https://github.com/18F/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
 - [Parallel permit efforts](https://github.com/18F/fs-online-permitting/wiki/Parallel-permit-efforts)
 - [Special use permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits)
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
   - [Christmas tree vendor onboarding](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-vendor-onboarding)
 - [Special use scale-up](https://github.com/18F/fs-online-permitting/wiki/Special-Use-Scale-Up)
-- [Stakeholder engagement planning training] (https://github.com/18F/fs-open-forest/wiki/Stakeholder-engagement-planning)
 
 **User research**
 - [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
