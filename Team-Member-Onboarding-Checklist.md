@@ -10,50 +10,50 @@
 
 ## Onboarding buddy todos
 - [ ] Ensure new person signs NDA
-- [ ] Fills out a new [role issue in Ops repo](https://github.com/18F/fs-open-forest-ops) to get the new user access to Github
+- [ ] Fill out a new [role issue in Ops repo](https://github.com/18F/fs-open-forest-ops) to get the new user access to Github
 - [ ] Get new user onto Slack (contact 18F Account Manager)
 - [ ] Ensure that new user can view project [Zenhub board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
 - [ ] If needed, add user to staging/prod admin whitelists
-- [ ] If needed, add user to Github group.
-- [ ] If needed, add user to Google Drive.
-- [ ] If appropriate, add user to Trello.
+- [ ] If needed, add user to Github group
+- [ ] If needed, add user to Google Drive
+- [ ] If appropriate, add user to Trello
 
 ## All new team members
-- [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi). 
-- [ ] Onboard into [TTS Slack](https://handbook.18f.gov/slack/#setup)
+- [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi) 
+- [ ] Onboard onto [TTS Slack](https://handbook.18f.gov/slack/#setup)
     - [ ] [creating a user](https://handbook.18f.gov/slack/#external-collaborators)
     - [ ] [Update your profile](https://handbook.18f.gov/slack/#rules)
 - [ ] Verify whether you will need an USFS Windows laptop
 - [ ] Read the [wiki homepage](https://github.com/18F/fs-open-forest/wiki) and depending on your role, read more about the project
 - [ ]  Read about [how we work](https://github.com/18F/fs-open-forest/wiki/How-we-work)
 - [ ] [Learn about getting access to the (staging) site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
-- [ ] Ensure that you have a ticket created for levels of site access in the [Ops Repo](https://github.com/18F/fs-open-forest-ops)
+- [ ] Ensure that you have a ticket created for appropriate levels of site access in the [Ops Repo](https://github.com/18F/fs-open-forest-ops)
 - [ ] Add [the Zenhub chrome extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) to view our [development board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
 - [ ] [Review our agile practices](https://github.com/18F/fs-open-forest/wiki/Agile-principles)
-- [ ] [Review the roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
-- [ ] Depending, join the project team's trello
-- [ ] Depending, join the project team's slack channels
+- [ ] [Review our project roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
+- [ ] If appropriate, join the project team's Trello
+- [ ] If appropriate, join the project team's Slack channels
 
 ## Additional tasks by organizational affiliation
 ### USFS Contractor
-- [ ] If necessary, get added to our Github Repository
+- [ ] If appropriate, get added to our Github Repository
     - [ ] [Setup your account according to our practices by completing steps 1 & 2](https://handbook.18f.gov/github/#complete-your-profile)
-    - [ ] Confirm with your onboarding buddy that you have enabled two factor authentication on Github.
-    - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a windows machine.
-    - [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
-    - [ ] Optionally, create a GSA access gmail account to view our GDrive.
+    - [ ] Confirm with your onboarding buddy that you have enabled two-factor authentication on Github.
+    - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
+    - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+    - [ ] Optionally, create a GSA access Gmail account to view our Google Drive folder, documents, and Google Calendars.
 
 ## 18F team member
-- [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
-- [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a windows machine.
-    - [ ] Get added as a `fs-collaborators-partners` github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
-- [ ] Get added to our GDrive
+- [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+- [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
+    - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
+- [ ] Get added to our Google Drive
 
 ## Additional tasks by role type
 ### Technical person
 - [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
-- [ ] Read about [the site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
-- [ ] Learn about [the different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
+- [ ] Read about [our site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
+- [ ] Learn about [our different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
 - [ ] [Review how our CI/CD pipeline works](https://github.com/18F/fs-open-forest-platform#continuous-integration-continuous-deployment)
 - [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
