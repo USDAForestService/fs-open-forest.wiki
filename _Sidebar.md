@@ -18,6 +18,7 @@
 - [Christmas tree permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits)
   - [Christmas tree vendor onboarding](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-vendor-onboarding)
 - [Special use scale-up](https://github.com/18F/fs-online-permitting/wiki/Special-Use-Scale-Up)
+- [Stakeholder engagement planning training] (https://github.com/18F/fs-open-forest/wiki/Stakeholder-engagement-planning)
 
 **User research**
 - [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
