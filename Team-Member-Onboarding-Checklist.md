@@ -33,6 +33,7 @@
 - [ ] [Review our project roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
 - [ ] If appropriate, join the project team's Trello
 - [ ] If appropriate, join the project team's Slack channels
+- [ ] If appropriate, add to SUDS NRM DEV
 - [ ] Learn about [our different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 
 ## Additional tasks by organizational affiliation
@@ -43,12 +44,14 @@
     - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
     - [ ] Optionally, create a GSA access Gmail account to view our Google Drive folder, documents, and Google Calendars.
+- [ ] Ensure that you have taken the USDA AgLearn Security Training for the current fiscal year.
 
 ## 18F team member
 - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Get added to our Google Drive
+- [ ] Ensure that you have taken the GSA IT Security Training for the current fiscal year.
 
 ## Additional tasks by role type
 ### Technical person
