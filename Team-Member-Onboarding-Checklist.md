@@ -33,6 +33,7 @@
 - [ ] [Review our project roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
 - [ ] If appropriate, join the project team's Trello
 - [ ] If appropriate, join the project team's Slack channels
+- [ ] Learn about [our different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 
 ## Additional tasks by organizational affiliation
 ### USFS Contractor
@@ -53,7 +54,6 @@
 ### Technical person
 - [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
 - [ ] Read about [our site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
-- [ ] Learn about [our different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
 - [ ] [Review how our CI/CD pipeline works](https://github.com/18F/fs-open-forest-platform#continuous-integration-continuous-deployment)
 - [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
@@ -70,14 +70,23 @@
    - [ ] [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
    - [ ] [Entry points to ePermit (June 2017)](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
    - [ ] [FLREA discovery sprint (July 2017)](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
-   - [ ] [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-online-permitting/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
+   - [ ] [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
    - [ ] [Naming the Open Forest platform](https://github.com/18F/fs-online-permitting/wiki/Naming-the-ePermits-platform)
    - [ ] [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/christmas-trees/usability-testing)
    - [ ] [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 
 ### Product Person
+- [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
 - [ ] [Review the overall project timeline](https://github.com/18F/fs-open-forest/wiki/Parallel-permit-efforts)
-- [ ] [Review the product roadmap](https://github.com/18F/fs-open-forest-platform/wiki/USDA-Open-Forest-Product-Roadmap)
+- [ ] [Review the product roadmap](https://github.com/18F/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
+- [ ] Read about past user research
+   - [ ] [Discovery Research](https://github.com/18F/fs-online-permitting/wiki/Discovery-research)
+   - [ ] [Entry points to ePermit (June 2017)](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
+   - [ ] [FLREA discovery sprint (July 2017)](https://github.com/18F/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+   - [ ] [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
+   - [ ] [Naming the Open Forest platform](https://github.com/18F/fs-online-permitting/wiki/Naming-the-ePermits-platform)
+   - [ ] [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/wiki/christmas-trees/usability-testing)
+   - [ ] [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 
 
 
