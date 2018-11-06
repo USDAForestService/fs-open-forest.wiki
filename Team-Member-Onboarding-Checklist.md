@@ -10,12 +10,13 @@
 
 ## Onboarding buddy todos
 - [ ] Ensure new person signs NDA
-- [ ] Fills out [roles issue in Ops repo](https://github.com/18F/fs-open-forest-ops)
-- [ ] Get new user onto slack
+- [ ] Fills out a new [role issue in Ops repo](https://github.com/18F/fs-open-forest-ops) to get the new user access to Github
+- [ ] Get new user onto Slack (contact 18F Account Manager)
 - [ ] Ensure that new user can view project [Zenhub board](https://github.com/18F/fs-open-forest-platform#boards?repos=88538878)
 - [ ] If needed, add user to staging/prod admin whitelists
-- [ ] If needed, add user to github group.
-- [ ] If needed, add user to GDrive.
+- [ ] If needed, add user to Github group.
+- [ ] If needed, add user to Google Drive.
+- [ ] If appropriate, add user to Trello.
 
 ## All new team members
 - [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi). 
