@@ -28,5 +28,36 @@ If not, consider removing the dependency.
     * `@message : AUTHENICATION`: to view login and logout events
     * `@message : ERROR`: to view application errors.
 
+## Christmas Tree on-call monitoring response steps
+- [ ] Check [cloud.gov](https://cloudgov.statuspage.io/#) status for issues
+Is it operational? Are there issues?
+https://cloudgov.statuspage.io/# (and subscribe for updates)
+- [ ] Check usda-forest-service org in cloud.gov
+    - [ ] Go to the [dasboard](https://dashboard.fr.cloud.gov/#/)
+    - [ ] Select “usda-forest-service”
+    - [ ] Select “public-production”
+    - [ ] Check that the applications are green
+    - [ ] Confirm that the url is associated: Bound route: openforest.fs.usda.gov is still there
+    - [ ] If something is gray or red, consider restarting the app
+        - [ ] Restart typically takes about four minutes, won’t prevent another problem from popping up
+- [ ] [New Relic](https://rpm.newrelic.com/) (if something goes down, we should get emails)
+    - [ ] When you get a New Relic alert, go into cloud.gov and see if the app is green
+    - [ ] Go into FS-Open-Forest-Platform-API in New Relic
+    - [ ] See if there is an error type that is particularly high. FYI, Known issues include IE, authorization errors
+- [ ] Check that the deployment on master worked by looking at the CircleCi Badge[README](https://github.com/18F/fs-open-forest-platform)  (scroll down below the folders)
+    - [ ] Check the last Pull requests into master to see if issues started at the same time
+    - [ ] Check the last few deployments in circleCI
+        - [ ] If red, click onto the “master / build-deploy”. Do not do anything if it says “master / nightly”
+        - [ ] If “prod-deploy” is red, click on the “prod-deploy” box.
+
+
+- [ ] View the log errors:
+    - [ ] Log into [Kibana](https://logs.fr.cloud.gov/app/kibana)
+    - [ ] Go to this [link](https://logs.fr.cloud.gov/goto/9984d70cde5b2f118727b387274dadbd) only once you are logged in 
+- [ ] If nothing is resolved open a new issue in the [Platform repo](https://github.com/18F/fs-open-forest-platform/issues/new)
+
+
+
+
 
 
