@@ -25,7 +25,7 @@ If not, consider removing the dependency.
     * forest-service-trees-staging
 5. Enter a query of what to search. If you want to search the message text enter `@message : YOURSEARCHTERM`. NOTE: If you like to search one of the commonly audit-able logging events you may want to try the following queries:
     * `@message : CONTROLLER`: to view what user has updated, created or accessed a resource
-    * `@message : AUTHENICATION`: to view login and logout events
+    * `@message : AUTHENTICATION`: to view login and logout events
     * `@message : ERROR`: to view application errors.
 
 ## Christmas Tree on-call monitoring response steps
