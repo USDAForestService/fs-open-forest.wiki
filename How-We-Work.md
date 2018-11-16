@@ -27,11 +27,23 @@ We hope that you find these updates useful; our intent is to highlight how our p
 - The TTS team, FS product ownership and vendor will participate in retros together.
 - The team will engage in story estimation to ensure that sprint commitments are in line with estimated team velocity which will be reported during sprint review.
 
-# Project Gitflow
+# Project Gitflow and Release Management
 
-* The main repository will be the [18F/fs-permit-platform](https://github.com/18f/fs-permit-platform).
+* The main repository will be the [18F/fs-open-forest-platform](https://github.com/18f/fs-open-forest-platform).
 
-* The main deployment branch will be `18f/master`.
+* The production deployment branch branch will be `18f/master`.
+
+## When the team uses 18F developers:
+* New pull requests will be created against the `18F/Dev` branch with the naming scheme `Issue-number-Subject`, unless it is a hot fix.
+* A developer will review open PRs against `18F/dev` before merging
+* The PO will review what’s on staging moves to “Ready for Master” column upon approval
+* When “PO Viewable” column is empty, devs open PR to move to master with light release notes
+* The PO will approve any PRS that are from the `18F/dev` to `18F/master` branch
+* On PO approval, devs push to master
+* Verify on production whenever possible/feasible
+
+
+## When vendor teams are on board:
 
 * Vendor's will each maintain their own fork of this repository.
 
@@ -43,4 +55,5 @@ We hope that you find these updates useful; our intent is to highlight how our p
     * merged into `18f/dev` successfully,
     * the Docker installation has been successfully updated,
     * and received acceptance from the Government team upon demo.
+
 
