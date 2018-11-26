@@ -1,9 +1,12 @@
 **Background**
 - [Executive Summary](https://github.com/18F/fs-online-permitting/wiki)
 - [Short Term Roadmap](https://github.com/18F/fs-online-permitting/wiki/Short-term-roadmap)
-- [How We Work](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
+
+**How we work**
+- [Overview](https://github.com/18F/fs-online-permitting/wiki/How-we-work)
 - [Onboarding Checklist](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/USFS-18F-Project-Roles)
+- [Updating Christmas tree content](https://github.com/18F/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
 
 **Technical Information**
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
