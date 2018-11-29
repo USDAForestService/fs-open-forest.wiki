@@ -7,6 +7,7 @@
 - [Onboarding Checklist](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/18F/fs-online-permitting/wiki/USFS-18F-Project-Roles)
 - [Updating Christmas tree content](https://github.com/18F/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
+- [Pilot customer response process](https://github.com/18F/fs-open-forest/wiki/2018-Christmas-Tree-Email-Response-Protocol)
 
 **Technical Information**
 - [Ongoing site architecture](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
