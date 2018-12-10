@@ -30,7 +30,7 @@ In general, Christmas tree Open Forest will follow this, similar process:
 4. Forests can generate basic reports about Christmas tree permitting sales in ePermit.
 5. After the money winds its way through the Forest Service financial systems, it returns to the forest's accounts. They use it to deliver services similar to what the fees were paid for.
 
-During the Pilot for Open Forest, funds collected under FLREA can be tracked using this process:
+During the Open Forest pilot, funds collected under FLREA can be tracked using this process:
 * For purposes of the pilot the WO-CFO is manually settling transactions. WO-CFO department manually generates a “POSS Transaction Detail Report” weekly and sends that to the Product Owner. The Product Owner sends that report to the pilot region's finance and budget officers.
 
 From FMMI Dashboard:
