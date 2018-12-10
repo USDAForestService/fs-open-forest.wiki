@@ -51,6 +51,7 @@
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Get added to our Google Drive
 - [ ] Ensure that you have taken the GSA IT Security Training for the current fiscal year.
+- [ ] Create production and staging eauth account for site admin access: https://www.eauth.usda.gov/mainPages/index.aspx / https://www.cert.eauth.usda.gov/Login/login.aspx
 
 ## Additional tasks by role type
 ### Technical person
