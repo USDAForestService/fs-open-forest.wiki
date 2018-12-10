@@ -47,7 +47,6 @@
 - [ ] Ensure that you have taken the USDA AgLearn Security Training for the current fiscal year.
 
 ## 18F team member
-- [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18f/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Get added to our Google Drive
