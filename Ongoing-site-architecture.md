@@ -74,17 +74,17 @@ We host 4 separate environments within Cloud.gov with the following connected se
         * Currently connects to NRM DEV ❌
 3. Intake and Christmas Tree Staging
     * Connected Services: 
-        * Login QA environment
-        * eAuth CERT
-        * Pay.gov QA
-        * Middlelayer Staging
-        * GSA Email
+        * Login QA environment ✅
+        * eAuth CERT ✅
+        * Pay.gov QA ✅
+        * Middlelayer Staging ✅
+        * GSA Email ✅
 4. Intake and Christmas Tree Production
     * Connected Services: 
-        * Login Prod environment ✅ 
+        * Login Prod environment ✅ * Needs IAA
         * eAuth Production ✅
-        * Pay.gov QA ❌ 
+        * Pay.gov QA ✅
         * Middlelayer Production ✅ 
-        * GSA Email ❌
+        * USDA Email ✅
 ❌ > Not acceptable for production
 ✅ > Final production service configured
