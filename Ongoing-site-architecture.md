@@ -4,7 +4,7 @@
 ![An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.](https://github.com/18F/fs-online-permitting/raw/master/imgs/Open%20Forest%20ongoing%20site%20architecture%20-%20june2018.png)
 
 ## Public-facing Site
-The public-facing platform is comprised of two applications: an AngularJS user interface and a Node.js backend server. These applications are hosted on cloud.gov.
+The public-facing platform is comprised of two applications: an AngularJS user interface and a Node.js backend server. These applications are hosted on cloud.gov. To see how the cloud.gov applications are provisioned please see the [fs-cloud-migration repository](https://github.com/18F/fs-cloud-gov-migration).
 
 ### Special use intake module
 The Special Use intake module leverages both the user interface and the server of the public-facing site. It routes public users to a particular application form, enables them to fill an application form, and submit the information and accompanying files to available backend services. Forest Service administrators can accept pending special use applications and send the information to the USFS Natural Resource Manager Special Use Data System (SUDS) via the Middlelayer API.
