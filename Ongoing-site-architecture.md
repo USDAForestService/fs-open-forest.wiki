@@ -71,7 +71,7 @@ We host 4 separate environments within Cloud.gov with the following connected se
         * Currently connects to NRM TEST
 2. Middlelayer API Production
     * Connected Services: 
-        * Currently connects to NRM DEV ❌
+        * Currently connects to NRM Prod ✅
 3. Intake and Christmas Tree Staging
     * Connected Services: 
         * Login QA environment ✅
