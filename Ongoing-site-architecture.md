@@ -78,7 +78,7 @@ We host 4 separate environments within Cloud.gov with the following connected se
         * eAuth CERT ✅
         * Pay.gov QA ✅
         * Middlelayer Staging ✅
-        * GSA Email ✅
+        * USDA Email ✅
 4. Intake and Christmas Tree Production
     * Connected Services: 
         * Login Prod environment ✅ * Needs IAA
@@ -86,5 +86,6 @@ We host 4 separate environments within Cloud.gov with the following connected se
         * Pay.gov QA ✅
         * Middlelayer Production ✅ 
         * USDA Email ✅
+
 ❌ > Not acceptable for production
 ✅ > Final production service configured
