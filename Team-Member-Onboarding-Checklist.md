@@ -61,6 +61,7 @@
 - [ ] [Review how our CI/CD pipeline works](https://github.com/18F/fs-open-forest-platform#continuous-integration-continuous-deployment)
 - [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [ ] Depending on your ticket in the ops repo, get cloud.gov role access.
+- [ ] Subscribe to the CircleCi for our repositories: https://circleci.com/gh/18F/fs-open-forest-platform and https://circleci.com/gh/18F/fs-open-forest-middlelayer-api
 
 ### Design person
 - [ ] Review our design guidelines
