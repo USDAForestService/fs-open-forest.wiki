@@ -8,6 +8,7 @@ Breaking the system into modules (described as Milestones in the graphics below)
 
 This [Modules deck](https://github.com/18F/fs-online-permitting/blob/master/docs/modules.pdf) includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
 
+## Dimensions of Scaling
 ![Dimensions of Scaling: More features modules; More forests; More permit types](https://user-images.githubusercontent.com/8389648/35126530-ac890b12-fc62-11e7-9015-c03758d25197.png)
 
 Dimensions of Scaling in action:
