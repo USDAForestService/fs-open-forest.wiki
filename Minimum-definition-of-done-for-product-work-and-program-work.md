@@ -14,3 +14,7 @@
 
 
 ## Minimum definition of done for program 
+* Wiki updated where needed
+* Updated invitations in the group calendar
+* Ops repository documentation updated
+* Stakeholders notified
