@@ -55,7 +55,7 @@
 
 ## Additional tasks by role type
 ### Technical person
-- [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
+- [ ] [Review our minimum definition of done for the product](https://github.com/18F/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work)
 - [ ] Read about [our site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [ ] [Install Git Seekrets](https://github.com/18f/laptop#want-to-install-just-git-seekret)
 - [ ] [Review how our CI/CD pipeline works](https://github.com/18F/fs-open-forest-platform#continuous-integration-continuous-deployment)
@@ -80,7 +80,7 @@
    - [ ] [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 
 ### Product Person
-- [ ] [Review our minimum definition of done](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
+- [ ] [Review our minimum definition of done for the product](https://github.com/18F/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work)
 - [ ] [Review the overall project timeline](https://github.com/18F/fs-open-forest/wiki/Parallel-permit-efforts)
 - [ ] [Review the product roadmap](https://github.com/18F/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
 - [ ] Read about past user research
