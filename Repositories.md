@@ -1,5 +1,5 @@
 ## Code
-* [Main codebase](https://github.com/18F/fs-open-forest-platform)
+* [Main codebase for platform - including both platform server and frontend](https://github.com/18F/fs-open-forest-platform)
 * [Open Forest Special Use Middlelayer API](https://github.com/18f/fs-open-forest-middlelayer-api)
 * [US Forest Service Fork of the Web Design Standards](https://github.com/18F/fs-fork-uswds)
 * [FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
