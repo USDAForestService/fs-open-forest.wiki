@@ -1,6 +1,6 @@
 ## Code
 * [Main codebase](https://github.com/18F/fs-open-forest-platform)
-* [ePermit Middlelayer API](https://github.com/18f/fs-open-forest-middlelayer-api)
+* [Open Forest Special Use Middlelayer API](https://github.com/18f/fs-open-forest-middlelayer-api)
 * [US Forest Service Fork of the Web Design Standards](https://github.com/18F/fs-fork-uswds)
 * [FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
 * [Private: FS Ops Repo](https://github.com/18F/fs-open-forest-ops)
