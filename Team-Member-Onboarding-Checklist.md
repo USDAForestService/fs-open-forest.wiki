@@ -62,6 +62,7 @@
 - [ ] _Optional_ [Review common debugging problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [ ] Depending on your ticket in the ops repo, get cloud.gov role access.
 - [ ] Subscribe to the CircleCi for our repositories: https://circleci.com/gh/18F/fs-open-forest-platform and https://circleci.com/gh/18F/fs-open-forest-middlelayer-api
+- [ ] Obtain access to DAP by emailing `dap@support.digitalgov.gov`
 
 ### Design person
 - [ ] Review our design guidelines
