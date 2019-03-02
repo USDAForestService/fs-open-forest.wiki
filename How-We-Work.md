@@ -26,6 +26,34 @@ The team:
 - Regularly conducts sprint reviews to show working software and any other artifacts and get feedback on these from other team members as well as stakeholders or other interested parties
 - Regularly participates in retrospectives
 
+# Delivery process
+We apply a subset of the Scaled Agile Framework (SAFe) to guide our program structure, as described in Essential SAFe. We set goals and prioritize work in three month periods called "program increments," or PIs, and practice a number of SAFe rituals around this quarterly cadence.
+
+# WIP Limits
+If you see a number after a column name, that's a work-in-progress (WIP) limit. That means we expect to see no more than that number of cards in the column at a time. If you want to move a card right into a column that's already at its WIP limit, first figure out how to help move one of the existing cards out to the right. If the next column is also at its WIP limit, that's your cue to keep working your way over to the right, asking "how can I help?" when you encounter something being worked on for which there's space to move.
+
+In general we use WIP limits to limit how much time and effort we put into refine cards when we haven't got capacity to do them yet, and to limit how many things we're trying to do at once so that we focus on finishing existing work before starting new work. We don't want individuals to be responsible for more than one or two cards in progress at a time, and we like people to collaborate and pair up to get work done, so our WIP limit for cards actually getting development attention is set intentionally low to encourage this.
+
+# Story lifecycle
+
+Stories represent tactical increments of individually-valuable work deliverable by a squad within a single iteration, often an isolated change in functionality aimed at achieving a goal for a particular kind of stakeholder, whether customer, user, or operator/admin. 
+
+Stories progress through these columns:
+
+*Note that Triage and Icebox lists are typically not represented on our kanban boards. This is because those lists tend to get loooooong. By separating them from the board, it remains easy to scroll around a busy board full of stuff you're actually working on soon.* 
+- Refining (when they're being refined for implementation)
+- Ready (when they're in a shovel-worthy state, just waiting for team capacity to do the work)
+- In progress (when someone is actively working on the issue)
+- Blocked/waiting (when there's a dependency on someone responding or something happening outside the team)
+- Awaiting acceptance (when work is considered complete and awaiting PO review)
+- Done (when work warrants demonstration to stakeholders and is awaiting the next sprint review)
+
+# Estimation and tracking
+
+We do not currently estimate individual stories. Rather, we use an upper limit of three days per story – that is, we expect any story we take on to take three or fewer days for an individual team member to finish (so, we can normally finish any given story within a two-week sprint). 
+
+Additionally, we use a "white noise" limit of two hours for various items that come up between issues. That is, if there's something a team member feels we would benefit from taking on, they can just do the work without going through our regular refinement process.
+
 # Project Gitflow and Release Management
 
 * The main repository will be the [18F/fs-open-forest-platform](https://github.com/18f/fs-open-forest-platform).
