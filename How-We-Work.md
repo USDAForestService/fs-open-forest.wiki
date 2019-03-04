@@ -19,8 +19,8 @@ We hope that you find these updates useful; our intent is to highlight how our p
 
 The team: 
 - Uses sprint planning to commit to a set of stories achievable within a sprint
-- Works to create and abide to a shared definition of done
-- Maintains an open project board of in progress, completed and backlog user stories
+- Maintains and abides by a shared definition of done
+- Maintains an open project board of planned, in progress, and completed user stories
 - Works with the Product Owner to groom and break down user stories as the project permits
 - Has an agenda for sprint ceremonies
 - Regularly conducts sprint reviews to show working software and any other artifacts and get feedback on these from other team members as well as stakeholders or other interested parties
@@ -40,13 +40,12 @@ Stories represent tactical increments of individually-valuable work deliverable 
 
 Stories progress through these columns:
 
-*Note that Triage and Icebox lists are typically not represented on our kanban boards. This is because those lists tend to get loooooong. By separating them from the board, it remains easy to scroll around a busy board full of stuff you're actually working on soon.* 
-- Refining (when they're being refined for implementation)
-- Ready (when they're in a shovel-worthy state, just waiting for team capacity to do the work)
-- In progress (when someone is actively working on the issue)
-- Blocked/waiting (when there's a dependency on someone responding or something happening outside the team)
-- Awaiting acceptance (when work is considered complete and awaiting PO review)
-- Done (when work warrants demonstration to stakeholders and is awaiting the next sprint review)
+- Backlog (work that we feel would be useful but has not yet been committed to)
+- Ready (work that is in a "shovel-worthy state" – that is, they have a value statement and acceptance criteria and are only waiting for team capacity to do the work)
+- In progress (work someone is actively working on)
+- Blocked/waiting (work that an external dependency or other circumstances that require us to wait to finish the work)
+- Awaiting acceptance (work is considered complete and awaiting review by the PO or a delegate)
+- Done (work is completed according to its acceptance criteria and can be readily demonstrated)
 
 # Estimation and tracking
 
@@ -77,10 +76,10 @@ Additionally, we use a "white noise" limit of two hours for various items that c
 * Any submitted code will be merged into `18F/dev`.
 
 * Vendor code will not be considered accepted or **Done** unless:
-    * upstream changes from `18f/master` are successfully merged into the the vendor fork,
-    * all tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-permit-platform),
-    * merged into `18f/dev` successfully,
-    * the Docker installation has been successfully updated,
-    * and received acceptance from the Government team upon demo.
+    * Upstream changes from `18f/master` are successfully merged into the the vendor fork,
+    * All tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-permit-platform),
+    * Merged into `18f/dev` successfully,
+    * The Docker installation has been successfully updated,
+    * And received acceptance from the Government team upon demo.
 
 
