@@ -64,7 +64,33 @@ This is a RESTful API directly from NRM SUDS. It uses the Spring MVC to interact
 #### Middlelayer Storage
 It leverages a PostgreSQL database and an Amazon S3 storage service managed through cloud.gov to store fields and files not currently stored in SUDS, but needed for FS Special Use Administrators to make a determination on whether to accept an application.
 
-# Environments
+## Cloud.gov
+### Roles
+A summary of the Cloud.gov roles is below, more information can be found in the [Cloud Foundry - roles](https://docs.cloudfoundry.org/concepts/roles.html) and 
+[Cloud.gov - managing teammates](https://cloud.gov/docs/apps/managing-teammates/)
+
+#### Organization
+- **User:** can view the list of other org users and their roles. When an Organization Manager gives a person an Organization or Space role, that person automatically receives Organization User status in that Organization
+- **Manager:** managers or other users who need to administer the organization
+- **Billing manager:** create and manage billing account and payment information (if applicable)
+- **Auditor:** view but cannot edit user information and organization quota usage information
+
+#### Space
+- **User:** view other users and their roles while being unable to make any changes
+- **Developer:** application developers or other users who manage applications and services in a space
+- **Manager:** managers or other users who administer a space within an org
+- **Auditor:** view but cannot edit the space
+
+#### Open Forest Spaces and Applications
+- `middlelayer-production`: fs-middlelayer-api
+- `middlelayer-staging`: fs-middlelayer-api-staging
+- `platform-production`: open-forest-platform-frontend, open-forest-platform-api
+- `platform-staging`: open-forest-platform-frontend-staging, open-forest-platform-api-staging
+
+#### Current Roles
+[Google Sheet](https://docs.google.com/spreadsheets/d/18aK0OZKAmbGA6X1ySCI5nZI0d6NyjhpvU6LfE9RnGAI/edit?usp=sharing)
+
+### Environments
 We host 4 separate environments within Cloud.gov with the following connected services.
 1. Middlelayer API Staging
     * Connected Services: 
