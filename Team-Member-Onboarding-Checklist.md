@@ -17,6 +17,7 @@
 - [ ] If needed, add user to Github group
 - [ ] If needed, add user to Google Drive
 - [ ] If appropriate, add user to Trello
+- [ ] If appropriate, add user to Snyk
 
 ## All new team members
 - [ ] Sign an [18F NDA](https://handbook.18f.gov/acquisition-guidance/#non-disclosure-agreement-and-coi) 
