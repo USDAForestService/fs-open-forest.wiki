@@ -34,3 +34,4 @@
 - [Naming the Open Forest platform](https://github.com/18F/fs-open-forest/wiki/Naming-the-ePermits-platform)
 - [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/docs/christmas-trees/usability-testing)
 - [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
+- [Research Plan- Sprint (Issue 489)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
