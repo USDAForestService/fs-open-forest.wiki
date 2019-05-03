@@ -1,5 +1,5 @@
 # **Product Vision**
-**FOR** U.S. Citizens, USDA Partners, and Private Industry
+**FOR** Customers, USDA Partners, and Private Industry
 
 **WHO** applies for a USFS permit
 
