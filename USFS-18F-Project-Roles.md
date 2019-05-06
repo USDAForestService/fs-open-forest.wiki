@@ -13,7 +13,7 @@ Aaron Burk
 - Sometimes attends standup and sprint ceremonies
 
 ### Special Uses Module Product owner
-Marcus Sadak
+Amber Sprinkle
 - Serves as the official product owner role for the Special Use module
 - Coordinates with forests and other USDA stakeholders, along with TTS, to ensure successful product rollout
 - Attends standup and sprint ceremonies
@@ -29,20 +29,20 @@ Amber Sprinkle
 ## GSA Technology Transformation Service, Office of Acquisitions
 
 ### Product lead
-Andrew Suprenant
+Melissa Braxton
 - Manages the product vision with the product owner
 - Advises the PO on backlog grooming
 - Works with vendor Agile coach to ensure agile best practices
 - [View Product Lead tasks](https://github.com/18F/fs-online-permitting/blob/master/docs/FS%20Product%20lead%20guide.pdf)
 
 ### Technical lead and Contracting officer's representative (COR)
-Laura Gerhardt
+David Corwin
 - As COR, inspects and evaluates vendor's performance each sprint
 - Advises PO on technical decisions
 - Reviews code each sprint
 
 ### UX Design / Research lead
-Anne Petersen
+Jennifer Damis
 - Advises on research strategy
 - Prepares and executes usability tests, as needed
 - Advises on design and branding decisions
