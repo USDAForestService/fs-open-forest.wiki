@@ -180,7 +180,7 @@
 * To be determined
 ## Status: **Forecast**
 
-# **Release: Allow More & Extend Business Workflows**
+# **Release: Extend the Open Forest Platform and Applications**
 ***
 ## **Goals**
 * Provide the public with more flexible and online options for obtaining permits to use their public lands
