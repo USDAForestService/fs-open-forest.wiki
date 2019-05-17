@@ -170,7 +170,7 @@
 # **Release: Extend the Open Forest Platform and Applications**
 ***
 ## **Goals**
-* All FOrest Can use the Open Forest System
+* All Forests Can use the Open Forest System
 * Provide the public with more flexible and online options for obtaining permits to use their public lands
 * Provide faster, more usable service to the public
 * Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
