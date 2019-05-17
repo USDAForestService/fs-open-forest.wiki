@@ -137,22 +137,21 @@
 * Approve Authority to Operate (ATO)
 ## Status: **Committed**
 
-# **Release: Scale Up to Include Additional Forests**
+# **Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation**
 ***
 ## **Goals**
-* Additional forests can use the Open Forest System
+* Prepare Open Forest to support USFS Wide Scale-up
 ## **Metrics**
-* Number of forests using the app
-* Number of permits issued via Open Forest vs current medium
-* Permit administration time saved
-* Customer time saved
+* Complexity of Onboarding
+* Time required to Onboard a Forest Christmas Tree
+* Ease of Financial tracking at the Forest Level
+* Ease of local administrators to perform updates
 ## **Features**
-* Members of the public can submit Non-commercial, Temporary Outfitter Guide, and Christmas Tree permits
-* Online interaction between customers and USFS special use administrators for applying, review, and issuance of permits
-## **Key Activities**
-* Outreach and promotion 
-* On-board additional Forests to use Open Forest
-* Research and design new features (User management workflows, enhanced site navigation to route customers to proper Forest and permit type, and reporting)
+* Consistent Platform level capabilities to support USFS wide Christmas Tree Implementation
+* Simple tracking and reporting of Christmas tree sales and finances at the Forest level
+## **Key Activities** 
+* Prepare to on-board additional Forests to use Christmas tree module of Open Forest
+* Research and design new features (User management workflows, administrator workflows, and financial reporting workflows)
 ## Status: **Forecast**
 
 # **Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)**
