@@ -155,15 +155,24 @@
 * Research and design new features (User management workflows, enhanced site navigation to route customers to proper Forest and permit type, and reporting)
 ## Status: **Forecast**
 
-# **Release: Allow More Permit Types**
+# **Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)**
 ***
 ## **Goals**
 * Expand Open Forest Capabilities to include additional permit types.
 ## **Metrics**
 * Dependent on permit types chosen
+* Number of forests using the app
+* Number of permits issued via Open Forest vs current medium
+* Permit administration time saved
+* Customer time save
 ## **Features**
-* Apply for additional USFS permit offerings 
+* Apply for additional USFS permit offerings
+* Members of the public can submit Non-commercial, Temporary Outfitter Guide, and Christmas Tree permits
+* Online interaction between customers and USFS special use administrators for applying, review, and issuance of permits 
 ## **Key Activities**
+* Outreach and promotion 
+* On-board additional Forests to use Open Forest
+* Research and design new features (User management workflows, enhanced site navigation to route customers to proper Forest and permit type, and reporting)
 * To be determined
 ## Status: **Forecast** 
 
