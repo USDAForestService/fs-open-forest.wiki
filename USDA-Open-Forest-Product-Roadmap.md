@@ -22,10 +22,10 @@
 | [Christmas Tree Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
 | [MBS NF Special Uses in Beta](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [**In Progress**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
 | [Christmas Trees in Pilot](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**Complete**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
-| [Establish Special Use Permit Authentication](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress  |
+| [Establish Special Use Permit Authentication](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress   |
 | [MBS NF Special Uses in Production](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
 | [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-forests)  | In Progress  |
-| [Prototype the Forest Scale-up Experience * (includes integration of Gifford Pinchot Permits)](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more-permit-types)  | Forecast  |
+| [Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more-permit-types)  | Forecast  |
 | [Extend the Open Forest Platform and Applications](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Forecast  |
 | [SUDS Redesign Integration](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Forecast  |
 
