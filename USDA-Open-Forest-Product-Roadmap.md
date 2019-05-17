@@ -117,7 +117,7 @@
 * On-board pilot users for testing
 ## Status: [**Complete**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 
-# **Establish Special USe Permit Authentication**
+# **Establish Special Use Permit Authentication**
 ***
 ## **Goal**
 * Allow permits customers to login to Open Forest through a secure process with a high quality customer experience
@@ -133,7 +133,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**In Progress**]
+## Status: **In Progress**
 
 # **Release: MBS NF Special Uses in Production**
 ***
