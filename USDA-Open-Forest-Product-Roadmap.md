@@ -16,7 +16,7 @@
 ***
 
 | Release Name  |     Status  |
-| ------------- | ------------- |
+| ------------- | --------------- |
 | [Middle Layer API](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
 | [Special Uses Intake Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-special-uses-intake-module)  | Complete  |
 | [Christmas Tree Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
