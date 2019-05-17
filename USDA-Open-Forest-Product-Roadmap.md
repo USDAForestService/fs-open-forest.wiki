@@ -167,22 +167,10 @@
 * To be determined
 ## Status: **Forecast** 
 
-# **Release: On-board Additional Forests**
-***
-## **Goals**
-* All forests can use the Open Forest System
-## **Metrics**
-* Dependent on permit types chosen
-* Dependent on discovery research
-## **Features**
-* Apply for additional USFS permit offerings 
-## **Key Activities**
-* To be determined
-## Status: **Forecast**
-
 # **Release: Extend the Open Forest Platform and Applications**
 ***
 ## **Goals**
+* All FOrest Can use the Open Forest System
 * Provide the public with more flexible and online options for obtaining permits to use their public lands
 * Provide faster, more usable service to the public
 * Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
@@ -190,6 +178,8 @@
 * Number of permits issued via Open Forest vs current medium
 * Permit administration time saved
 * Customer time saved
+* Dependent on permit types chosen
+* Dependent on discovery research
 ## **Features**
 * Apply for additional USFS permit offerings
 * Automated workflows
