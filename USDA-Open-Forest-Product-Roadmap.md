@@ -115,7 +115,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
+## Status: [**Complete**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 
 # **Release: MBS NF Special Uses in Production**
 ***
