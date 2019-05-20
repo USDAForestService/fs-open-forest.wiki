@@ -25,6 +25,8 @@
   - [Christmas tree vendor onboarding](https://github.com/18F/fs-open-forest/wiki/Christmas-tree-vendor-onboarding)
 - [Special use scale-up](https://github.com/18F/fs-open-forest/wiki/Special-Use-Scale-Up)
 - [Stakeholder engagement planning](https://github.com/18F/fs-open-forest/wiki/Stakeholder-engagement-planning)
+- [18F//FS Transition Plan](https://github.com/18F/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
+
 
 **User research**
 - [Discovery Research](https://github.com/18F/fs-open-forest/wiki/Discovery-research)
