@@ -62,6 +62,14 @@ The Open Forest engineers and Product Manager share responsibility for ensuring 
 **Making changes and submitting a pull request (PR):**
 Team members can propose changes to the repo by creating a new branch and submitting a pull request. PRs need to be reviewed and approved by another engineer or the Product Manager. After approved, the reviewer can merge the PR into the Master branch. 
 
+## What content goes in a README vs. a wiki 
+
+Typically READMEs tell people what the project is about, what the project does, and why the project is useful. We chose to put this information in our wiki so that stakeholders and friends of the show who are unfamiliar with GitHub can find this information plus additional updates that are important to them in one, easily navigable place. 
+
+Additional documentation belongs in the wiki. The 
+
+
+
 # Additional Open Forest repos
 
 ## Code-bearing repos
