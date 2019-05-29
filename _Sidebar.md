@@ -16,6 +16,7 @@
 - [Getting access to the site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
 - [Debugging Common Development Problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [Definitions of Done](https://github.com/18F/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work) 
+- [Privacy Impact Assessment](https://github.com/18F/fs-open-forest/wiki/Privacy-Impact-Assessment)
 
 **Ongoing updates**
 - [Product Roadmap](https://github.com/18F/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
