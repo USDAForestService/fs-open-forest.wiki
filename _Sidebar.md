@@ -15,7 +15,8 @@
 - [Ongoing site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
 - [Project repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
 - [Getting access to the site](https://github.com/18F/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
-- [Debugging Common Development Problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
+- [Debugging common development Problems](https://github.com/18F/fs-open-forest/wiki/Debugging-Common-Development-Problems)
+- [Third party service contacts](https://github.com/18F/fs-open-forest/wiki/Third-party-service-contacts)
 - [Definitions of Done](https://github.com/18F/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work) 
 - [Privacy Impact Assessment](https://github.com/18F/fs-open-forest/wiki/Privacy-Impact-Assessment)
 
