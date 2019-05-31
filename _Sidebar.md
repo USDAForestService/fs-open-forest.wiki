@@ -9,6 +9,7 @@
 - [Updating Christmas tree content](https://github.com/18F/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
 - [Pilot customer response process](https://github.com/18F/fs-open-forest/wiki/2018-Christmas-Tree-Email-Response-Protocol)
 - [POSS to FLREA Tracking](https://github.com/18F/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
+- [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/18F/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
 
 **Technical Information**
 - [Ongoing site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
@@ -38,4 +39,3 @@
 - [Usability Testing - for Christmas Trees](https://github.com/18F/fs-open-forest-platform/tree/dev/docs/christmas-trees/usability-testing)
 - [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 - [Research Plan - Update Sprint Number (Issue 489)](https://github.com/18F/fs-open-forest/wiki/Research-plan-for-%23489)
-- [Sprint Research Process](https://github.com/18F/fs-open-forest/wiki/Discovery-research)
