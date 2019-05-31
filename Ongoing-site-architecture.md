@@ -4,16 +4,16 @@
 ![An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.](https://github.com/18F/fs-online-permitting/raw/master/imgs/Open%20Forest%20ongoing%20site%20architecture%20-%20june2018.png)
 
 ## Public-facing Site
-The public-facing platform is comprised of two applications: an AngularJS user interface and a Node.js backend server. These applications are hosted on cloud.gov. To see how the cloud.gov applications are provisioned please see the [fs-cloud-migration repository](https://github.com/18F/fs-cloud-gov-migration).
+The public-facing platform is comprised of two applications: an Angular user interface and a Node.js backend server. These applications are hosted on cloud.gov. To see how the cloud.gov applications are provisioned please see the [fs-cloud-migration repository](https://github.com/18F/fs-cloud-gov-migration).
 
-### Special use intake module
-The Special Use intake module leverages both the user interface and the server of the public-facing site. It routes public users to a particular application form, enables them to fill an application form, and submit the information and accompanying files to available backend services. Forest Service administrators can accept pending special use applications and send the information to the USFS Natural Resource Manager Special Use Data System (SUDS) via the Middlelayer API.
+### Platform
+The Platform module leverages both the user interface and the server of the public-facing site. It routes public users to a particular application form, enables them to fill an application form, and submit the information and accompanying files to available backend services. Forest Service administrators can accept pending special use applications and send the information to the USFS Natural Resource Manager Special Use Data System (SUDS) via the Middlelayer API.
 
-At this point, the intake module supports non-commercial group use applications and temporary outfitter and guide permit applications. It does not support the authorization or the issuance of the permit.
+At this point, the platform supports non-commercial group use applications and temporary outfitter and guide permit applications. It does not support the authorization or the issuance of the permit.
 
 It does not support payment for permit fees.
 
-### SUDS Middlelayer API
+### Middlelayer API
 To process incoming special user applications to SUDS, the Middlelayer API is a standalone router based on Node.js and hosted in cloud.gov.
 
 The Middleylayer API receives incoming requests via an RESTful API from the public-facing site and saves some fields to its database, and files to its storage service. It modifies some of the fields (primarily through concatenation) and posts those and other fields to the SUDS Basic API through a series of requests.
