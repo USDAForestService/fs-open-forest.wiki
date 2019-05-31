@@ -84,35 +84,68 @@ A summary of the Cloud.gov roles is below, more information can be found in the 
 #### Open Forest Spaces and Applications
 - `middlelayer-production`: fs-middlelayer-api
 - `middlelayer-staging`: fs-middlelayer-api-staging
+- `middlelayer-dev`: fs-middlelayer-api-dev
 - `platform-production`: open-forest-platform-frontend, open-forest-platform-api
 - `platform-staging`: open-forest-platform-frontend-staging, open-forest-platform-api-staging
+- `platform-dev`: open-forest-platform-frontend-dev, open-forest-platform-api-dev
 
 #### Current Roles
 [Google Sheet](https://docs.google.com/spreadsheets/d/18aK0OZKAmbGA6X1ySCI5nZI0d6NyjhpvU6LfE9RnGAI/edit?usp=sharing)
 
 ### Environments
-We host 4 separate environments within Cloud.gov with the following connected services.
-1. Middlelayer API Staging
-    * Connected Services: 
-        * Currently connects to NRM TEST
-2. Middlelayer API Production
-    * Connected Services: 
-        * Currently connects to NRM Prod ✅
-3. Intake and Christmas Tree Staging
-    * Connected Services: 
-        * Login QA environment ✅
-        * eAuth CERT ✅
-        * Pay.gov QA ✅
-        * Middlelayer Staging ✅
-        * USDA Email ✅
-4. Intake and Christmas Tree Production
-    * Connected Services: 
-        * Login Prod environment ✅ * Needs IAA
-        * eAuth Production ✅
-        * Pay.gov QA ✅
-        * Middlelayer Production ✅ 
-        * USDA Email ✅
+We maintain 3 environments for each application within Cloud.gov.
 
-❌ > Not acceptable for production
+#### Middlelayer API
+- Dev
+  * Connected Services:
+    * NRM TEST
+- Staging
+  * Connected Services: 
+    * NRM TEST
+- Production
+  * Connected Services: 
+    * NRM Prod
 
-✅ > Final production service configured
+#### Platform
+- Dev
+  * Connected Services: 
+    * Login Int environment
+    * eAuth CERT
+    * Pay.gov QA
+    * Middlelayer Dev
+    * USDA Email
+- Staging
+  * Connected Services: 
+    * Login INT environment
+    * eAuth CERT
+    * Pay.gov QA
+    * Middlelayer Staging
+    * USDA Email
+- Production
+    * Connected Services: 
+    * Login Prod environment *Needs IAA*
+    * eAuth Production
+    * Pay.gov Production
+    * Middlelayer Production
+    * USDA Email
+
+## Resources and Quotas
+Our IAA with Cloud.gov specifies the absolute maximum amount of resources that we CAN use, however, they allocate a quota of those resources for immediate use. This is to prevent us from paying for resources that we do not use, since we are only billed for our quota.
+
+Our current quota can be viewed using the Cloud Foundry CLI:
+- `cf org usda-forest-service`
+- copy the name for quota
+- `cf quota <quota-name>`
+
+The result will look something like:
+```
+Total Memory           4G
+Instance Memory        unlimited
+Routes                 20
+Services               30
+Paid service plans     allowed
+App instance limit     unlimited
+Reserved Route Ports   0
+```
+
+By default the actual resources allocated and used can only be viewed one application at a time, however, [plugins](https://plugins.cloudfoundry.org/) are available to make this easier. At the time of the writing, Open Forest is actively using 750 MB of an allocated 1.7 GB. Our absolute maximum allowable memory is 10GB.
