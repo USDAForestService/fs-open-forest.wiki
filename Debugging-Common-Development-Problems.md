@@ -19,10 +19,10 @@ If not, consider removing the dependency.
 4. For the `Values` type in the app name most likely `fs-intake-api` (the production server). This will either be:
     * fs-middlelayer-api-staging
     * fs-middlelayer-api
-    * fs-intake-api-trees-staging
-    * fs-intake-api
-    * forest-service-epermit (frontend production)
-    * forest-service-trees-staging
+    * open-forest-platform-api
+    * open-forest-platform-api-staging
+    * open-forest-platform-frontend
+    * open-forest-platform-frontend-staging
 5. Filter `@source.type` is `APP`
 6. Enter a query of what to search. If you want to search the message text enter `@message : YOURSEARCHTERM`. NOTE: If you like to search one of the commonly audit-able logging events you may want to try the following queries:
     * `@message : CONTROLLER`: to view what user has updated, created or accessed a resource
