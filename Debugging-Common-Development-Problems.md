@@ -6,6 +6,9 @@ Because we use zero-downtime deployment, it can sometimes be difficult to see th
 4. Begin trailing the logs in cloud foundry `cf APP_NAME`. 
 5. Debug accordingly.
 
+### Nightly `recycle-production` task failure
+Occasionally, the nightly `recycle-production` task will fail due to a known bug in the the Cloud Foundry `recycle` plugin not receiving the ping that the deployment was successful, (See https://github.com/Comcast/cf-recycle-plugin/issues/6). The logs will reflect this by repeatedly displaying `Instance 0 Status: running` until a timeout is reached. The deployment can be confirmed by interrogating the Cloud.gov logs or looking at the application details with `cf app <app-name>`.
+
 ## Snyk updates
 When a nightly deploy, or a PR triggers a snyk failure there are a number of remediations.
 The first is to run `snyk wizard` to see if there is an available patch.
