@@ -37,11 +37,10 @@ Either in sprint planning or as needed throughout the sprint assign people to wo
 * When PO approves, add comment so that others assigned will be notified. 
 
 
-# Story Points
-If you see a number in a column name, that's the number of story points that have been committed. Our team generally works to keep ~20 story points committed per two week sprint.
+# Estimation with Story Points
+The number in each column of the platform board indicates the the number of story points that have been committed. Our team generally works to keep 15-20 story points committed per two week sprint. During back refinement meetings, our team works together using planning poker to determine the number of points that a given issue should be assigned and adds the points to an issue within ZenHub. In addition to providing a general estimate on the level of effort to complete a task, determining the story points as an integrated team ensures that everyone is on the same page for the rough estimate a given issue will take to complete.
 
-# Story lifecycle
-
+# Story Lifecycle
 Stories represent tactical increments of individually-valuable work deliverable by a squad within a single iteration, often an isolated change in functionality aimed at achieving a goal for a particular kind of stakeholder, whether customer, user, or operator/admin. 
 
 Stories progress through these columns:
