@@ -1,15 +1,13 @@
 # Project principles
-To maintain open communication as we gather additional user feedback, **18F** and the **Technology Transformation Service Team** that is working on the ePermit project would like to share the work we’ve done so far, both in narrative form and as a visual timeline. Our organization’s dedication to agile and user-centered design includes keeping our stakeholders up to date on our progress throughout each engagement; accordingly, we want every level of the Forest Service staff to be aware of what we’re working on and how that relates back to what we heard from you and the public. 
+To maintain open communication as we gather additional user feedback, the Forest Service is working on the ePermit project would like to share the work we’ve done so far, both in narrative form and as a visual timeline. Our organization’s dedication to agile and user-centered design includes keeping our stakeholders up to date on our progress throughout each engagement; accordingly, we want every level of the Forest Service staff to be aware of what we’re working on and how that relates back to what we heard from you and the public. 
 
-As a reminder, these are four principles that guide our work:
+As a reminder, these are the principles that guide our work:
 
 * **Human-centered design:** Our projects are by the people, for the people. We design everything with the end user in mind. We start with user needs and then address stakeholders’ and management’s. Read more in our design method cards.
 
 * **Agile:** We’re iterative, experimental, and failure tolerant. We don't plan two years of development before we start. As we work, we pay careful attention to what succeeds — and what doesn't. We quantify our work with metrics and feedback, which, in turn, informs our thinking and our next round of building. Read more in our agile guide. 
 
 * **Open:** Our projects are designed and built in the open. That means open source, open data, and open APIs. Working transparently helps us develop faster, make better decisions, gather meaningful feedback, provide code for many others to reuse, and keep costs low.
-
-* **Modular contracting:** Modular contracting reduces vendor lock-in, the risk of failure, and the consequences of failure, while enabling continuous competition and allowing your end users to benefit from new software in weeks — not years. It does this by breaking up a massive software project into smaller pieces and issuing multiple smaller, faster, lower-risk solicitations.
 
 We’ve divided our summary into three main sections — parallel permit efforts, special-use permits, and Christmas tree permits — to provide a clearer, high-level view of the work we completed for each thread.
 
@@ -29,10 +27,8 @@ The team:
 # Delivery process
 We apply a subset of the Scaled Agile Framework (SAFe) to guide our program structure, as described in Essential SAFe. We set goals and prioritize work in three month periods called "program increments," or PIs, and practice a number of SAFe rituals around this quarterly cadence.
 
-# WIP Limits
-If you see a number after a column name, that's a work-in-progress (WIP) limit. That means we expect to see no more than that number of cards in the column at a time. If you want to move a card right into a column that's already at its WIP limit, first figure out how to help move one of the existing cards out to the right. If the next column is also at its WIP limit, that's your cue to keep working your way over to the right, asking "how can I help?" when you encounter something being worked on for which there's space to move.
-
-In general we use WIP limits to limit how much time and effort we put into refine cards when we haven't got capacity to do them yet, and to limit how many things we're trying to do at once so that we focus on finishing existing work before starting new work. We don't want individuals to be responsible for more than one or two cards in progress at a time, and we like people to collaborate and pair up to get work done, so our WIP limit for cards actually getting development attention is set intentionally low to encourage this.
+# Story Points
+If you see a number in a column name, that's the number of story points that have been committed. Our team generally works to keep ~20 story points committed per two week sprint.
 
 # Story lifecycle
 
@@ -40,12 +36,20 @@ Stories represent tactical increments of individually-valuable work deliverable 
 
 Stories progress through these columns:
 
-- Backlog (work that we feel would be useful but has not yet been committed to)
-- Ready (work that is in a "shovel-worthy state" – that is, they have a value statement and acceptance criteria and are only waiting for team capacity to do the work)
-- In progress (work someone is actively working on)
-- Blocked/waiting (work that an external dependency or other circumstances that require us to wait to finish the work)
-- Awaiting acceptance (work is considered complete and awaiting review by the PO or a delegate)
-- Done (work is completed according to its acceptance criteria and can be readily demonstrated)
+
+| First Header  | Second Header | First Header | Second Header |
+| ------------- | ------------- |------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+
+
+
+
+
 
 # Estimation and tracking
 
