@@ -6,6 +6,7 @@
 - [Overview](https://github.com/18F/fs-open-forest/wiki/How-we-work)
 - [Onboarding Checklist](https://github.com/18F/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/18F/fs-open-forest/wiki/USFS-18F-Project-Roles)
+- [Open Forest design system](https://github.com/18F/fs-open-forest/wiki/Open-Forest-design-system)
 - [Updating Christmas tree content](https://github.com/18F/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
 - [Pilot customer response process](https://github.com/18F/fs-open-forest/wiki/2018-Christmas-Tree-Email-Response-Protocol)
 - [POSS to FLREA Tracking](https://github.com/18F/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
