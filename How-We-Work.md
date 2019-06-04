@@ -27,6 +27,16 @@ The team:
 # Delivery process
 We apply a subset of the Scaled Agile Framework (SAFe) to guide our program structure, as described in Essential SAFe. We set goals and prioritize work in three month periods called "program increments," or PIs, and practice a number of SAFe rituals around this quarterly cadence.
 
+
+# How Designers and Developers Work Together
+Either in sprint planning or as needed throughout the sprint assign people to work stories so that they are notified by GitHub.
+* Add tasks for design work (mocks, research, etc) 
+* Add task for PO approval of design work
+* Add tasks for dev work
+* When design completes their tasks, they check the box and @ the PO in a comment. 
+* When PO approves, add comment so that others assigned will be notified. 
+
+
 # Story Points
 If you see a number in a column name, that's the number of story points that have been committed. Our team generally works to keep ~20 story points committed per two week sprint.
 
