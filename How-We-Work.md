@@ -74,7 +74,7 @@ Stories progress through these columns:
 
 * The production deployment branch branch will be `18f/master`.
 
-## When the team uses 18F developers:
+## Merging Code:
 * New pull requests will be created against the `18F/Dev` branch with the naming scheme `Issue-number-Subject`, unless it is a hot fix.
 * A developer will review open PRs against `18F/dev` before merging
 * The PO will review what’s on staging moves to “Ready for Master” column upon approval
@@ -82,20 +82,3 @@ Stories progress through these columns:
 * The PO will approve any PRS that are from the `18F/dev` to `18F/master` branch
 * On PO approval, devs push to master
 * Verify on production whenever possible/feasible
-
-
-## When vendor teams are on board:
-
-* Vendor's will each maintain their own fork of this repository.
-
-* Any submitted code will be merged into `18F/dev`.
-
-* Vendor code will not be considered accepted or **Done** unless:
-    * Upstream changes from `18f/master` are successfully merged into the the vendor fork,
-    * All tests must pass on the [18F's Circle CI](https://circleci.com/gh/18F/fs-permit-platform),
-    * Merged into `18f/dev` successfully,
-    * The Docker installation has been successfully updated,
-    * And received acceptance from the Government team upon demo.
-
-
-
