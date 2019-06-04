@@ -37,25 +37,36 @@ Stories represent tactical increments of individually-valuable work deliverable 
 Stories progress through these columns:
 
 
-| First Header  | Second Header | First Header | Second Header |
-| ------------- | ------------- |------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Column Name  | Definition | When Moved to Column |
+| ------------- | ------------- |------------- |
+| New issues  | Where new tasks go until discussed with team  |Any member on the team comes up with a new task
+| Icebox  | A place for bright ideas that are not within scope at this time. Icebox items should be reviewed at the start of each quarter.   | During a sprint planning session or program increment session, it’s determined the card is not within the current scope of the project
+| Backlog  | Items that have been committed to during the current program increment.  | Program increment planning sessions
+| Ready  | Items that are committed to for the current sprint.  | Sprint planning session
+| Blocked  | Things only get moved here from the ready or in progress columns.  | During a sprint planning session or sprint
+| In Progress  | Tasks someone is actively working on.  | Anytime during a sprint, any team member takes on a card from the ready column
+| Awaiting Acceptance  | When product owner reviews work in staging to ensure user need has been met.  | After a card is done, but not yet reviewed by the product owner
+| Ready for Master  | Product owner moves card from review to this column to signify approval and that the work is ready to go live.  | After the product owner approves
+| Done  | Developer moves card after the code has been committed to master  | After code has been committed to master
+| Closed  | Issue is closed out  | After Product owner confirms code in master is running properly in production
 
 
+# Lables
+### Design label - 
+* What’s it for?:  Identifying tasks that have a significant design component``
+* Who adds it?: Scrum Master or team member* ``
+* When?: During sprint planning, refinement, or backlog grooming. *A team member might add this label if it’s a new issue they’ve created.``
+### Engineering label - 
+* What’s it for?:  Identifying tasks that have a significant development component
+* Who adds it?: Scrum Master or team member*
+* When?: During sprint planning, refinement, or backlog grooming. *A team member might add this label if it’s a new issue they’ve created.
+### Sprint label - 
+* What’s it for?: Identifying the sprint in which the team has committed to completing the task
+* Who adds it?: Scrum Master or Product Owner
+* When?: During sprint planning 
+### Product owner approved - Consider adding this as a label? 
+### MBS and MBS in production - Define and/or consider deleting? 
 
-
-
-
-# Estimation and tracking
-
-We do not currently estimate individual stories. Rather, we use an upper limit of three days per story – that is, we expect any story we take on to take three or fewer days for an individual team member to finish (so, we can normally finish any given story within a two-week sprint). 
-
-Additionally, we use a "white noise" limit of two hours for various items that come up between issues. That is, if there's something a team member feels we would benefit from taking on, they can just do the work without going through our regular refinement process.
 
 # Project Gitflow and Release Management
 
@@ -85,5 +96,6 @@ Additionally, we use a "white noise" limit of two hours for various items that c
     * Merged into `18f/dev` successfully,
     * The Docker installation has been successfully updated,
     * And received acceptance from the Government team upon demo.
+
 
 
