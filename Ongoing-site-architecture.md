@@ -148,4 +148,4 @@ App instance limit     unlimited
 Reserved Route Ports   0
 ```
 
-By default the actual resources allocated and used can only be viewed one application at a time, however, [plugins](https://plugins.cloudfoundry.org/) are available to make this easier. At the time of the writing, Open Forest is actively using 750 MB of an allocated 1.7 GB. Our absolute maximum allowable memory is 10GB.
+By default the actual resources allocated and used can only be viewed one application at a time, however, [plugins](https://plugins.cloudfoundry.org/) are available to make this easier. At the time of the writing, Open Forest is actively using 1.6 GB of an allocated 3 GB. Our target maximum memory is 2GB, but this is flexible subject to billing considerations.
