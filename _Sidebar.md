@@ -43,3 +43,4 @@
 - [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 - [Research Plan - Update Sprint Number (Issue 489)](https://github.com/18F/fs-open-forest/wiki/Research-plan-for-%23489)
 - [Research Plan - Special Use permits evaluation content (June 2019)](https://github.com/18F/fs-open-forest/wiki/Research-Plan:-Special-use-permits%E2%80%99-evaluation-content-(June-2019))
+- [GitHub repo research report](https://github.com/18F/fs-open-forest/wiki/GitHub-repo-research-findings---June-2019)
