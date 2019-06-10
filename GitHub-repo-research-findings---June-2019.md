@@ -1,1 +1,1 @@
-Placeholder for research report
+![](https://github.com/18F/fs-open-forest/blob/master/docs/GitHub%20repo%20user%20research%20report.pdf)
