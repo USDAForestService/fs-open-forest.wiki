@@ -12,6 +12,7 @@
 - [POSS to FLREA Tracking](https://github.com/18F/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
 - [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/18F/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
  - [Annual gap analysis process](https://github.com/18F/fs-open-forest/wiki/Annual-gap-analysis-process)
+ - [Manual accessibility testing process](https://github.com/18F/fs-open-forest/wiki/Annual-gap-analysis-process)
 
 **Technical Information**
 - [Ongoing site architecture](https://github.com/18F/fs-open-forest/wiki/Ongoing-site-architecture)
