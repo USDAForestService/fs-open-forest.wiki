@@ -40,7 +40,8 @@ We use automated testing to make sure that our software works as well as possibl
 1. If not, there are a [number of screen readers](https://webaim.org/article) on the market if the USFS organization doesn't have one already, so select one that fits your budget, testing needs and just test
    1. Here’s a [quick reference](https://webaim.org/resources/evalquickref/#screenreader) on what to look for to make the page accessible for folks using a screen reader.
 
-## Create new issues to ensure that the team addresses any barriers to accessibility you find.
+## Create new issues
+Ensure that the team addresses any barriers to accessibility you find.
 * Double check you can recreate the bug
 * File bugs according to your bug filing process on your issues board
 * Create acceptance criteria/definition of done
