@@ -68,7 +68,7 @@ Specific user groups are identified on a per-module basis:
 | The depth of the vendor pool available that understands agile delivery and can do modular procurement might be limited | Use of Agile BPA; developing new ways to quickly assess agile delivery knowledge of potential vendors |
 | Lack of cloud hosting options within USDA | Using cloud.gov |
 | Existing user group management systems do not fully meet system needs for administrative authorization and user role policies  | Building our own lightweight interim authorization system, with expectation that a more sustainable option will emerge, in conjunction with USDA ICAM eAuth integration for Forest Service staff.  |
-| Limited number of FS staff dedicated to the project ||
+| Limited number of FS staff dedicated to the project |Ongoing advocacy for filling Product Manager and Product Owner roles to Forest Service executive leadership|
 | Lack of an ATO means we are not yet in production and are not able to iterate based on feedback from active users | Sprintly usability testing on in-development module |
 | Modular approach means previously developed modules are not actively maintained | Rotating between modules - i.e. Special Use, then Christmas trees, then back to Special Use, then back to Christmas trees |
 | There are parallel permitting projects happening in other areas of NRM and BLM (this is both a risk and an opportunity) | Setting up demos and conversations with project teams ||
@@ -76,21 +76,4 @@ Without updates to the POSS, the transfer of funds to individual forests will ha
 
 ## Project code repositories, sites, RFQs, and RFIs
 
-We welcome you to explore, make suggestions, and contribute to our code.
-
-- Scale-up: the next phase of the project is to scale up the Special Use module to include more forests
-   - [Request for information](https://github.com/18F/its70-fs-epermit-scale-up)
-
-- [Christmas Tree Module](https://openforest.fs.usda.gov/christmas-trees/forests): a live version of our vendors' latest work on the Christmas Trees module
-    - [Code repository](https://github.com/18F/fs-open-forest-platform)
-    - [RFQ](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/RFQ.md)
-
-- [Special Use](https://openforest.fs.usda.gov/mbs) a live version of our vendors' latest work
-
-    - [Code repository](https://github.com/18F/fs-open-forest-platform)
-    - [RFQ](https://github.com/18F/bpa-fs-epermit-intake)
-
-- [Logic layer API](https://fs-middlelayer-api.app.cloud.gov/): the layer that handles communication between the development site (above) and Forest Service backend systems
-    - [Code repository](https://github.com/18F/fs-open-forest-middlelayer-api)
-    - [RFQ](https://github.com/18F/bpa-fs-epermit-api)
-    - [Schemas describing how ePermitting fields match SUDS fields](https://github.com/18F/fs-permit-api-schemas)
+We welcome you to explore, make suggestions, and contribute to our code.We welcome you to explore, make suggestions, and contribute to our code. You can [find out about our project repositories here](https://github.com/18F/fs-open-forest/wiki/Repositories) in the wiki.
