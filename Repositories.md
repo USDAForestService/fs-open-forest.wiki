@@ -66,8 +66,6 @@ Team members can propose changes to the repo by creating a new branch and submit
 
 Typically READMEs tell people what the project is about, what the project does, and why the project is useful. We chose to put this information in our wiki so that stakeholders and friends of the show who are unfamiliar with GitHub can find this information plus additional updates that are important to them in one, easily navigable place. 
 
-Additional documentation belongs in the wiki. The 
-
 
 
 # Additional Open Forest repos
