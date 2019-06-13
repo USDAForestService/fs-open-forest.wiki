@@ -24,7 +24,8 @@ We use automated testing to make sure that our software works as well as possibl
 ### Image links
 *  Confirm all relevant images have image tags and alt attributes.
 ### Focus indicators
-*  Ensure that keyboard focus is always visible when moving through the page on the keyboard.  Particularly [focus outlines](https://hiddedevries.nl/en/blog/2019-06-06-indicating-focus-to-improve-accessibility) should be visible on interactive elements on the page such as form fields, buttons, and links.
+*  Ensure that keyboard focus is always visible when moving through the page on the keyboard.  
+   * Particularly [focus outlines](https://hiddedevries.nl/en/blog/2019-06-06-indicating-focus-to-improve-accessibility) should be visible on interactive elements on the page such as form fields, buttons, and links.
 ### Labeling and semantics
 1. Turn on your screen reader and tab through the fields. 
 1. Change text scaling to make sure nothing breaks.
