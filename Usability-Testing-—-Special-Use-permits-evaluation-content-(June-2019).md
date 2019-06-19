@@ -1,18 +1,13 @@
-# Usability Testing: Special Uses (Content Flow Study)
-
-
 This study involves testing different content flow strategies for the Special Use permit website to see that the right amount of content surfaces at the appropriate time, resulting in faster, more efficient, and better decision-making by the prospective special use permit applicant.
 
 ## Test session details
-5 outfitter participants. 
-
+* 5 outfitter participants. 
 No non-commercial testers were available which may have skewed the data slightly; conclusions take this into consideration.
 
-5 total A/B testing sessions were performed where two designs were tested.
-
+* 5 total A/B testing sessions were performed where two designs were tested.
 Outfitter testers were professional outfitters and/or instructors who were found through product owner Amber Sprinkle’s contact list. Each testing session was scheduled for 45 minutes and were on time.
 
-Session overview.
+## Session overview
 
 Each tester was given two scenarios per session as noted below. Scenario’s were given alternative for each of the five sessions:
 
@@ -25,23 +20,23 @@ Each tester was given two scenarios per session as noted below. Scenario’s wer
 Participants appreciated the digitized, online permitting effort. Expectations are high and a lot of anticipation by the users for an online permit for USFS. The site experience was very appreciated, participants noted it’s much better than other government sites. Participants liked the use of images and USFS branding colors.
 
 ### OPPORTUNITIES
-Participant noted uncertainty about the use of “Open Forest” on the site without context.
-Participants preferred for the permit landing page to have two buttons in the boxes “Learn More” and “Apply” to accommodate the different user groups.
-Participants preferred less text on the home page, but agreed it was important that it be enough to make the right choice.
-It was agreed that the content in the two permit boxes needed to be refined:
-* Enough information to make a decision, but not to wordy.
-* Bullets might be easier to read
-* No italics
-* Use plain language
-* The site in general needs a navigation menu so it's easier to access different pages quickly and easily.
+* Participant noted uncertainty about the use of “Open Forest” on the site without context.
+* Participants preferred for the permit landing page to have two buttons in the boxes “Learn More” and “Apply” to accommodate the different user groups.
+* Participants preferred less text on the home page, but agreed it was important that it be enough to make the right choice.
+* It was agreed that the content in the two permit boxes needed to be refined:
+* * Enough information to make a decision, but not to wordy.
+* * Bullets might be easier to read
+* * No italics
+* * Use plain language
+* * The site in general needs a navigation menu so it's easier to access different pages quickly and easily.
 
-Observed that users rarely used the breadcrumbs (which was added above the left anchor nav list on the detail page) and instead  relied on the back button to navigate to pages.
-Temporary Outfitter participants did not find the wizard helpful.
-Participants noted the details page language too much like a legal doc, should be more like the homepage using “you”. Not so technical, more friendly.
-Participants noted the detail pages weren’t appealing, too much text, not easy to scan.
-Participants noted that the flow to the Login.gov page was a bit jarring (very different look and feel, not expecting to login).
-Participants asked if we could provide templates or examples of the information needed like liability insurance or the application - this would be helpful and reduce the time to complete applications
-Left navigation menu not used - new solution for long detail page.
+* Observed that users rarely used the breadcrumbs (which was added above the left anchor nav list on the detail page) and instead  relied on the back button to navigate to pages.
+* Temporary Outfitter participants did not find the wizard helpful.
+* Participants noted the details page language too much like a legal doc, should be more like the homepage using “you”. Not so technical, more friendly.
+* Participants noted the detail pages weren’t appealing, too much text, not easy to scan.
+* Participants noted that the flow to the Login.gov page was a bit jarring (very different look and feel, not expecting to login).
+* Participants asked if we could provide templates or examples of the information needed like liability insurance or the application - this would be helpful and reduce the time to complete applications
+* Left navigation menu not used - new solution for long detail page.
 
 ## Results and insights
 
