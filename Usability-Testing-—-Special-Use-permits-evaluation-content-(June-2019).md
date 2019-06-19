@@ -17,19 +17,21 @@ Each tester was given two scenarios per session as noted below. Scenario’s wer
 ## General Outcome
 
 ### POSITIVE FEEDBACK
-Participants appreciated the digitized, online permitting effort. Expectations are high and a lot of anticipation by the users for an online permit for USFS. The site experience was very appreciated, participants noted it’s much better than other government sites. Participants liked the use of images and USFS branding colors.
+* Participants appreciated the digitized, online permitting effort. 
+* Expectations are high and a lot of anticipation by the users for an online permit for USFS. 
+* The site experience was very appreciated, participants noted it’s much better than other government sites.
+* Participants liked the use of images and USFS branding colors.
 
 ### OPPORTUNITIES
 * Participant noted uncertainty about the use of “Open Forest” on the site without context.
 * Participants preferred for the permit landing page to have two buttons in the boxes “Learn More” and “Apply” to accommodate the different user groups.
 * Participants preferred less text on the home page, but agreed it was important that it be enough to make the right choice.
 * It was agreed that the content in the two permit boxes needed to be refined:
-* * Enough information to make a decision, but not to wordy.
-* * Bullets might be easier to read
-* * No italics
-* * Use plain language
-* * The site in general needs a navigation menu so it's easier to access different pages quickly and easily.
-
+ * * Enough information to make a decision, but not too wordy.
+ * * Bullets might be easier to read
+ * * No italics
+ * * Use plain language
+* The site in general needs a navigation menu so it's easier to access different pages quickly and easily.
 * Observed that users rarely used the breadcrumbs (which was added above the left anchor nav list on the detail page) and instead  relied on the back button to navigate to pages.
 * Temporary Outfitter participants did not find the wizard helpful.
 * Participants noted the details page language too much like a legal doc, should be more like the homepage using “you”. Not so technical, more friendly.
@@ -54,9 +56,9 @@ Participants appreciated the digitized, online permitting effort. Expectations a
 
 ## Site A 
 ### Landing Page
-* Once lead to read content the following comments were made
-** Both the time the application takes and the things you need to apply were important and appreciated.
-** Other details were lost in the paragraph and hard to read in italic (image very pixelated because it’s an image twice reproduced so made this difficult to assess). 
+Once encouraged to read content the following comments were made
+* Both the time the application takes and the things you need to apply were important and appreciated.
+* Other details were lost in the paragraph and hard to read in italic (image very pixelated because it’s an image twice reproduced so made this difficult to assess). 
 
 ## Site B
 ### Landing Page
@@ -86,38 +88,38 @@ Participants appreciated the digitized, online permitting effort. Expectations a
 # Recommendations
 ## LANDING
 * Pain point 1: Can’t access Apply button from landing page—makes it hard for a returning applicant who doesn’t need to read details to apply quickly without clicking to another page
-** Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
+* * Possible solution: Give the option of two buttons on the landing page (Learn More and Apply) like site A
 
 * Pain point 2: Participants noted a preference for less-is-more content and preferred bulleted text and non-italics on the landing
-** Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
+* * Possible solution: Use the copy and styling of site B for home page content but make it bulleted for each item to make it easy to scan, and add length of time it takes, and what they need
 
 * Pain point 3: The use of Open Forest and Special Use Permits still unclear and could be clarified
-** Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
-** Possible solution: Add “Special use permits” as the title of the page
+* * Possible solution:  Add Open Forest to top banner, and write a short two sentences about Open Forest and the plan on the page someplace.
+* * Possible solution: Add “Special use permits” as the title of the page
 
 ## DETAILS PAGES
 * Pain point 4: Plain language needed for details page—use 'you' instead of third party 
-** Possible solution: Rewrite content to be more user friendly
+* * Possible solution: Rewrite content to be more user friendly
 
 * Pain point 5: Formula for number of service and permit days was very confusing to everyone who tried to understand the information presented
-** Possible solution: Possible use a small formula, or maybe a wizard to help users understand the fee
+* * Possible solution: Possible use a small formula, or maybe a wizard to help users understand the fee
 
-* Pain point 6: Length of time the permit takes was not clear. Currently the screen says,   “'...after approval within 2 weeks" but not how long the approval will take
-** Possible solution: Suggest there is a general statement such as "Expect at least three weeks for approval and the delivery of your permit after your request is submitted to the Open Forest system" so they can plan
+* Pain point 6: Length of time the permit takes was not clear. Currently the screen says, “'...after approval within 2 weeks" but not how long the approval will take
+* * Possible solution: Suggest there is a general statement such as "Expect at least three weeks for approval and the delivery of your permit after your request is submitted to the Open Forest system" so they can plan
 
 ## LOGIN
 * Paint point 7: Some users were surprised when the page appeared (not all), so better context needed for user
-** Possible solution: Include some clue on the permit site in the graphical user interface that prepares them for the difference by bringing more of login.gov branding to the link
+* * Possible solution: Include some clue on the permit site in the graphical user interface that prepares them for the difference by bringing more of login.gov branding to the link
 
 ## OPEN FOREST TEMPLATES
 * Pain point 8: Detail pages are more like a legal document. Should be more engaging.
-** Possible solution: Alternate text with illustrations like the Christmas tree site (to maintain look and feel). Add some design elements like styled divider bars
+* * Possible solution: Alternate text with illustrations like the Christmas tree site (to maintain look and feel). Add some design elements like styled divider bars
 
 * Pain point 10: Left anchor nav not utilized or identified—participants scrolled instead
-** Possible solution: Remove left nav so content can spread full page, break the content up into sections with dividers, find a solution to anchor links that aren't in a left nav - possible text links at the top that are 'sticky, or at the top of each section
+* * Possible solution: Remove left nav so content can spread full page, break the content up into sections with dividers, find a solution to anchor links that aren't in a left nav - possible text links at the top that are 'sticky, or at the top of each section
 
 * Pain point 11: Bread crumb not used when user encouraged to go back to home page from details page (used back button)
-** Possible solution: Bread crumbs stand out more away from other elements. Or, adding a site navigation might help solve the issue of how to return to the landing page.
+* * Possible solution: Bread crumbs stand out more away from other elements. Or, adding a site navigation might help solve the issue of how to return to the landing page.
 
 # Select quotes
 * “Good to see the Forest Service take this project on, as we all have had frustrations with the permits”
