@@ -45,3 +45,4 @@
 - [Research Plan - Update Sprint Number (Issue 489)](https://github.com/18F/fs-open-forest/wiki/Research-plan-for-%23489)
 - [Research Plan - Special Use permits evaluation content (June 2019)](https://github.com/18F/fs-open-forest/wiki/Research-Plan:-Special-use-permits%E2%80%99-evaluation-content-(June-2019))
 - [GitHub repo research brief](https://github.com/18F/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
+- [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/18F/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Uses-(Content-Flow-Study)-June-2019)
