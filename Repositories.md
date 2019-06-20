@@ -82,3 +82,4 @@ Typically READMEs tell people what the project is about, what the project does, 
 * [1. Middlelayer API - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-api)
 * [2. Special Use Application Intake - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-intake)
 * [3. Christmas Tree Permit - Agile BPA Task Order](https://github.com/18F/bpa-fs-xmas-trees)
+* [4. ePermit scale up procurement - Request for Information](https://github.com/18F/its70-fs-epermit-scale-up)
