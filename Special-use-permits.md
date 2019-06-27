@@ -1,9 +1,27 @@
+**June 2019**
+* Usability testing with special use applicants
+
+**April-May 2019**
+* Ongoing engagement with Login.gov and FS cybersecurity to get Login.gov approval
+
+**January-March 2019**
+* Pause on project work due to the federal government shutdown
+
+**December 2018**
+* Made the decision to delay the pilot launch planned for winter 2019 because we lost access to Login.gov
+
+**November 2018**
+* Conducted usability testing with special use administrators and non-commercial group applicants 
+ 
+**August 2018**
+* Integrated special uses permitting application with eAuth and Login.gov
+* Completed special uses permitting application MVP
 
 **June - August 2018**
 * 18F engineering team members complete production-readiness sprints in preparation for beta with Mt. Baker-Snoqualmie Forest
 
 **July 10-13 2018**
-* Meetings in Salt Lake City for medium- and long-term planning. Discussed transitioning 18F team members off the project and identifying new resources from around NRM, as well as immediate next steps related to customer service, pilot program evaluation, and coordinating across forests.
+* Meetings in Salt Lake City for medium- and long-term planning. Discussed transitioning 18F team members off the project and identifying new resources from around NRM, as well as immediate next steps related to customer service, pilot program evaluation, and coordinating across forests
 
 **May 2018**
 * Marcus Sadak joins team as Product Owner for the Special Uses module
