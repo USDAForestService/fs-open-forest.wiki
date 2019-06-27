@@ -1,3 +1,31 @@
+**June 2019**
+* Research on customer feedback tooling
+* Began planning for the next phase of the pilot to scale to all forests in Region 6
+
+**March-June 2019**
+* Ongoing design and development work to refine the application and improve the user experience
+
+**January-February 2019**
+* Pause on project work due to the federal government shutdown
+
+**December**
+* Continued to run pilot throughout the month, closed pilot on season end date (12/25/2019)
+* Onboarded new team members 
+* Drafted 18F blog post about pilot launch 
+
+**November 2018**
+* Washington Office coordination for roll-out
+* Developed a product evaluation plan/approach for the pilot
+* Trained Product Owner on how to manage content
+* Launched Christmas tree permitting application on four pilot forests: Mt. Hood, Shoshone, Flathead, and Arapaho-Roosevelt National Forests
+
+**October 2019**
+* Reengaged Amber Sprinkle as the Product Owner
+
+**May-October 2018**
+* Refined Christmas tree permitting application
+* Engaged with pilot forests to prepare for launch
+
 **April 2018**
 * Formally wrapped up Christmas tree module
 
