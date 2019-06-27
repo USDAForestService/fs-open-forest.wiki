@@ -4,6 +4,63 @@
 
 ## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
 
+**June 2019**
+* 18F transitioned off the team
+* Established Forest Service Recreation Program as the Forest Service business owner
+* Updated all project documentation
+* Decided that the scope of our initial scale-up will be to extend the Christmas tree permitting application to all of Region 6
+
+**May 2019**
+* Briefed executive leadership team on Open Forest to help establish long term Product Owner and Product Manager roles
+* Finalized our transition roadmap and plans for 18F to handoff all production work to the Forest Service vendor team 
+* 18F delivered training and coaching to the Forest Service vendor team in preparation for the transition
+
+**April 2019**
+* Kicked off our engagement to transition 18F off of the project and hand over all operations and ownership to the Forest Service
+* Conducted product roadmapping workshop
+* Stood up the Open Forest strategy team comprising representatives from National Resource Manager and the Recreation program
+
+**March 2019**
+* Reignited work on Open Forest following the federal government shutdown
+
+**January-February 2019**
+* Pause on project work due to the federal government shutdown
+
+**December 2018**
+* Usability field visit during Christmas Tree Sales events
+* Best Practices presented to USFS NRM staff
+* After reviewing options and considering upcoming IT Optimization efforts the USFS began the transition began between GSA’s 18F and Forest Service ACIO Enterprise Business Service Solution Team
+
+**November 2018**
+* Secured system ATO
+* Participated in stakeholder engagement and began developing engagement plan
+* System went into Production and Christmas Tree Sales Began on 4 pilot Forests
+
+**October 2018**
+* System Testing for Christmas Tree application
+* Initiated stakeholder engagement planning 
+* Developed Christmas Tree communication ad Roll out Plan
+
+**September 2018**
+* Focus on Christmas Tree MVP
+* Work on Pay.gov connections
+
+**August 2018**
+* NRM Devops and Open Forest presentation
+* Focus on Cybersecurity Operations
+
+**July 2018**
+* Team meeting in Salt Lake City
+* Initial Transition Planning
+* Roadmap Updates 
+
+**June 2018**
+* Prepared for team Meeting
+* Draft Roadmap updates
+
+**May 2018**
+* Prepared for USDA IT eBoard Governance briefings
+
 **April 2018**
 * Received ATT
 
