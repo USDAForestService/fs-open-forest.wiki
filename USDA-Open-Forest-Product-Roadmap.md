@@ -22,6 +22,7 @@
 | [Christmas Tree Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
 | [MBS NF Special Uses in Beta](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [ **In Progress** ](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
 | [Christmas Trees in Pilot](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**Complete**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
+| Add 8 additional Christmas Tree Pilots Forests in Region 6(https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**In Progress**]
 | [Establish Special Use Permit Authentication](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress   |
 | [MBS NF Special Uses in Production](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
 | [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-forests)  | In Progress  |
@@ -116,7 +117,25 @@
 * Completion of minimum viable product
 * On-board pilot users for testing
 ## Status: [**Complete**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
-
+# **Release: Add 8 Christmas Tree Pilot Forests in Region 6**
+***
+## **Goals**
+* Pilot forests can use the Open Forest system
+* Christmas permits are in the Open Forest system
+* All critical workflows are represented in the Open Forest system
+## **Metrics**
+* Number of permits issued via Open Forest vs current medium. Equivalent to # of trips saved
+* Permit administration time saved
+* Customer time saved
+## **Features**
+* Point of Sales System Shopping Cart
+* Christmas Tree Permit Payment
+* Christmas Tree Permit Printing
+* Business Intelligence (Reporting)
+## **Key Activities**
+* Completion of minimum viable product
+* On-board pilot users for testing
+## Status: [**Complete**]
 # **Establish Special Use Permit Authentication**
 ***
 ## **Goal**
