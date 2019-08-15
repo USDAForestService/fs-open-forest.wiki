@@ -77,7 +77,7 @@
 * Discovery research
 * Demo release
 * Usability Testing
-## Status: **Complete**
+## Status: **Initial 4 Forest pilot was completed for 2018 and 8 more Forest in the Pacific Northwest Region have been added to the pilot for 2019**
 
 # **Release: MBS NF Special Uses in Beta**
 ***
