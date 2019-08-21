@@ -76,4 +76,4 @@ Without updates to the POSS, the transfer of funds to individual forests will ha
 
 ## Project code repositories, sites, RFQs, and RFIs
 
-We welcome you to explore, make suggestions, and contribute to our code.We welcome you to explore, make suggestions, and contribute to our code. You can [find out about our project repositories here](https://github.com/18F/fs-open-forest/wiki/Repositories) in the wiki.
+We welcome you to explore, make suggestions, and contribute to our code.We welcome you to explore, make suggestions, and contribute to our code. You can [find out about our project repositories here](https://github.com/USDAForestService/fs-open-forest-platform) in the wiki.
