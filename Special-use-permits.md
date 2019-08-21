@@ -54,7 +54,7 @@
 * Continued work on Intake module including connect the Intake module to the Logic layer API, adding success page to the temp/outfitter guide application, and conducting user testing
 
 **June 2017**
-  - Wrapped up work with NCI on the [logic layer API](https://github.com/18F/fs-middlelayer-api) and implemented token-based authentication with NRM SUDS API
+  - Wrapped up work with NCI on the [logic layer API](https://github.com/USDAForestService/fs-middlelayer-api) and implemented token-based authentication with NRM SUDS API
   - Recruited additional outfitters and guides for user research
   - Held discussions with NRM to integrate with Cloud.gov services
   - Flexion is still working on the [intake module](https://fs-intake-staging.app.cloud.gov/#/)
@@ -75,12 +75,12 @@
  - Colin provided Flexion with a list of questions to create a “wizard” for the beginning of the permitting experience.  
 
 **April 2017**
- - We awarded the [intake module](https://github.com/18F/fs-permit-platform) task order in the first week of April.
+ - We awarded the [intake module](https://github.com/USDAForestService/fs-permit-platform) task order in the first week of April.
 On April 5th, we awarded the intake module to Flexion, and we held the task order kickoff on 4/17. Flexion has started delivering code on the [application intake module](https://github.com/flexion/fs-intake-module). 
  
  - Our user researcher introduced the Flexion team to the research participants we’d recruited, and shortly afterward the Flexion team started conducting [user research](https://github.com/flexion/fs-intake-module/wiki) on the beta.You can see the work that Flexion has done so far [here](https://fs-intake-staging.app.cloud.gov/#/) and the beta it’s staged on at cloud.gov.
  
- - For the [middle layer API](https://github.com/18F/fs-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. The outcome of this test can be found [here](https://github.com/18F/fs-middlelayer-api/tree/master/docs). 
+ - For the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. The outcome of this test can be found [here](https://github.com/USDAForestService/fs-middlelayer-api/tree/master/docs). 
  
  - Our team began working with the FS comms team to make sure ePermit is visually consistent with the rest of FS website.
  
@@ -90,8 +90,8 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
  - At the beginning of March, we began evaluating written proposals from vendors and held oral interviews for the intake module. 
 
 **February 2017**
- - We awarded the [middle layer API](https://github.com/18F/fs-middlelayer-api) task order in the first week of February and began work on the middle layer API to allow data submitted through the future intake to be submitted to SUDS. 
- - The [second module](https://github.com/18F/bpa-fs-epermit-intake) solicitation was posted publicly on February 15th.
+ - We awarded the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api) task order in the first week of February and began work on the middle layer API to allow data submitted through the future intake to be submitted to SUDS. 
+ - The [second module](https://github.com/USDAForestService/bpa-fs-epermit-intake) solicitation was posted publicly on February 15th.
 
 **January 2017**
  - After the holidays, we evaluated the written proposals for the API middle layer and we began oral interviews. 
@@ -105,7 +105,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
 
 **November 2016** 
  - Our 18F and TTS staff further polished the prototype after the initial rounds of feedback from users. 
- - In November, we finalized the documents for our middle layer API procurement to build a technical connection to SUDS and began working with our contracting officers in order to get our [Request for Quotation posted](https://github.com/18F/bpa-fs-epermit-api) publicly. 
+ - In November, we finalized the documents for our middle layer API procurement to build a technical connection to SUDS and began working with our contracting officers in order to get our [Request for Quotation posted](https://github.com/USDAForestService/bpa-fs-epermit-api) publicly. 
  - We held additional outfitters and guide interviews to better understand the needs and expectations of the commercial permitting process (also using the prototype that we built). 
 
 **October 2016**
@@ -119,8 +119,8 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
 
 **August 2016**
 We held a two-day workshop in Everett, WA with the Mt. Baker-Snoqualmie Forest and regional forest staff to get a better understanding of their process and current pain points. 
-  - The [workshop readout](https://github.com/18F/fs-online-permitting/blob/master/docs/special-uses-read-out.pdf) details what we did, what we learned, and our next steps.
-  - Here is the [journey map](https://github.com/18F/fs-online-permitting/blob/master/docs/outfitters-journey-map.png) that came out of the workshop.
+  - The [workshop readout](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/special-uses-read-out.pdf) details what we did, what we learned, and our next steps.
+  - Here is the [journey map](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/outfitters-journey-map.png) that came out of the workshop.
 
 
 
