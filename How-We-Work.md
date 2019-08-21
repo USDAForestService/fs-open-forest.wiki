@@ -79,15 +79,15 @@ Stories progress through these columns:
 
 # Project Gitflow and Release Management
 
-* The main repository will be the [18F/fs-open-forest-platform](https://github.com/18f/fs-open-forest-platform).
+* The main repository will be the [18F/fs-open-forest-platform](https://github.com/USDAForestService/fs-open-forest-platform).
 
-* The production deployment branch branch will be `18f/master`.
+* The production deployment branch branch will be `USDAForestService/master`.
 
 ## Merging Code:
 * New pull requests will be created against the `18F/Dev` branch with the naming scheme `Issue-number-Subject`, unless it is a hot fix.
-* A developer will review open PRs against `18F/dev` before merging
+* A developer will review open PRs against `USDAForestService/dev` before merging
 * The PO will review what’s on staging moves to “Ready for Master” column upon approval
 * When “PO Viewable” column is empty, devs open PR to move to master with light release notes
-* The PO will approve any PRS that are from the `18F/dev` to `18F/master` branch
+* The PO will approve any PRS that are from the `USDAForestService/dev` to `18F/master` branch
 * On PO approval, devs push to master
 * Verify on production whenever possible/feasible
