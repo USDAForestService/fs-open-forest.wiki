@@ -3,7 +3,7 @@
 While there are several repos associated with Open Forest, the Open Forest team is most active in three primary repos: fs-open-forest, fs-open-forest-platform, and fs-open-forest-ops. These repos serve different people and purposes. 
 
 
-## [fs-open-forest](https://github.com/18F/fs-open-forest)
+## [fs-open-forest](https://github.com/USDAForestService/fs-open-forest)
 
 **Who it serves:** Forest Service stakeholders, new Open Forest team members (including contractors), and the public. 
 
@@ -19,7 +19,7 @@ While there are several repos associated with Open Forest, the Open Forest team 
 
 **Making changes and submitting a pull request (PR):** Team members can propose changes to the repo by creating a new branch and submitting a pull request. PRs need to be reviewed and approved by at least one Forest Service staff member, either the Product Owner or the Product Manager. After approved, the reviewer can merge the PR into the Master branch. 
 
-## [fs-open-forest-platform](https://github.com/18F/fs-open-forest-platform)
+## [fs-open-forest-platform](https://github.com/USDAForestService/fs-open-forest-platform)
 
 **Who it serves:**
 The Open Forest delivery team responsible for the ongoing maintenance of the Open Forest platform and applications, including ongoing research, design, development, and security operations. 
@@ -42,7 +42,7 @@ Proposed work is reviewed and prioritized by the product owner. PRs need to be r
 
 Issues completed by PR can be moved into 'done' column on the Zen Hub board.
 
-## [fs-open-forest-ops](https://github.com/18F/fs-open-forest-ops)
+## [fs-open-forest-ops](https://github.com/USDAForestService/fs-open-forest-ops)
 **Who it seves:**
 Technical personnel on the Open Forest delivery team responsible for ongoing software development and security operations on the Open Forest platform. 
 
@@ -71,15 +71,15 @@ Typically READMEs tell people what the project is about, what the project does, 
 # Additional Open Forest repos
 
 ## Code-bearing repos
-* [Open Forest Special Use Middlelayer API](https://github.com/18f/fs-open-forest-middlelayer-api)
-* [US Forest Service Fork of the Web Design Standards](https://github.com/18F/fs-fork-uswds)
-* [FS Cloud Migration DevOps repository](https://github.com/18F/fs-cloud-gov-migration)
-* [Private: FS Ops Repo](https://github.com/18F/fs-open-forest-ops)
-* [Archived: API schemas](https://github.com/18F/fs-permit-api-schemas)
-* [Archived: Original Open Forest Prototype](https://github.com/18F/forest-service-prototype)
+* [Open Forest Special Use Middlelayer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api)
+* [US Forest Service Fork of the Web Design Standards](https://github.com/USDAForestService/fs-fork-uswds)
+* [FS Cloud Migration DevOps repository](https://github.com/USDAForestService/fs-cloud-gov-migration)
+* [Private: FS Ops Repo](https://github.com/USDAForestService/fs-open-forest-ops)
+* [Archived: API schemas](https://github.com/USDAForestService/fs-permit-api-schemas)
+* [Archived: Original Open Forest Prototype](https://github.com/USDAForestService/forest-service-prototype)
 
 ## Acquisitions
-* [1. Middlelayer API - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-api)
-* [2. Special Use Application Intake - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-intake)
-* [3. Christmas Tree Permit - Agile BPA Task Order](https://github.com/18F/bpa-fs-xmas-trees)
-* [4. ePermit scale up procurement - Request for Information](https://github.com/18F/its70-fs-epermit-scale-up)
+* [1. Middlelayer API - Agile BPA Task Order](https://github.com/USDAForestService/bpa-fs-epermit-api)
+* [2. Special Use Application Intake - Agile BPA Task Order](https://github.com/USDAForestService/bpa-fs-epermit-intake)
+* [3. Christmas Tree Permit - Agile BPA Task Order](https://github.com/USDAForestService/bpa-fs-xmas-trees)
+* [4. ePermit scale up procurement - Request for Information](https://github.com/USDAForestService/its70-fs-epermit-scale-up)
