@@ -1,1 +1,1 @@
-In early November 2018, we reviewed principles of [Stakeholder Engagement Planning](https://github.com/18F/fs-open-forest/blob/master/docs/Stakeholder%20engagement%20planning.pdf) for product owners.
+In early November 2018, we reviewed principles of [Stakeholder Engagement Planning](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Stakeholder%20engagement%20planning.pdf) for product owners.
