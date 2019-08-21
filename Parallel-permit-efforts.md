@@ -1,8 +1,8 @@
  ## Overarching Timeline
 
-![](https://github.com/18F/fs-online-permitting/blob/master/imgs/timeline-apr-2018.png)
+![](https://github.com/USDAForestServiceF/fs-online-permitting/blob/master/imgs/timeline-apr-2018.png)
 
-## Please also see timelines specific to [Special Use Permits](https://github.com/18F/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/18F/fs-online-permitting/wiki/Christmas-tree-permits).
+## Please also see timelines specific to [Special Use Permits](https://github.com/USDAForestService/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/USDAForestService/fs-online-permitting/wiki/Christmas-tree-permits).
 
 **June 2019**
 * 18F transitioned off the team
@@ -115,7 +115,7 @@
   - Launched our second blog post about [why discovery research matters for modular procurement](https://18f.gsa.gov/2017/06/22/why-discovery-research-matters-for-modular-procurement/)
   - Interviewed Aaron Burk for a day in the life of an 18F product owner interview 
   - FS and cloud.gov worked towards finding security common ground
-  - Colin conducted a discovery sprint to figure out how to link the Forest Service homepage to the ePermit system. [Read the results](https://github.com/18F/fs-online-permitting/wiki/Entry-research-(June-2017))
+  - Colin conducted a discovery sprint to figure out how to link the Forest Service homepage to the ePermit system. [Read the results](https://github.com/USDAForestService/fs-online-permitting/wiki/Entry-research-(June-2017))
   - Conducted a gap analysis of the Cloud.gov customer responsibility matrix and proposed designs to meet the FISMA moderate controls left to the customer for cloud.gov.
 
 **May 2017**
@@ -129,7 +129,7 @@
 **April 2017**
 
  - On Monday April 17th, the product owner, Aaron Burk and the executive sponsor, Brian Schwind flew to DC and we held stakeholder meetings with various members of the Forest Service leadership. The meetings covered  a number of topics, including DevOps, considerations for scaling the ePermit system, a project retro, themes related to SUDS modernization, how to conduct user-centered design at scale, and TIM modernization, among other things.
- - Following these meetings, we provided FS executives with a number of due outs, including [policy recommendations](https://github.com/18F/fs-online-permitting/blob/master/docs/christmas-tree-permitting-options.pdf) based on the user research we’d conducted. Many of these materials can be found in our GH [docs folder](https://github.com/18F/fs-online-permitting/tree/master/docs).
+ - Following these meetings, we provided FS executives with a number of due outs, including [policy recommendations](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/christmas-tree-permitting-options.pdf) based on the user research we’d conducted. Many of these materials can be found in our GH [docs folder](https://github.com/18F/fs-online-permitting/tree/master/docs).
 
 **March 2017**
  - We explored alternative hosting options including that in the Virutal Data Center (VDC) at the Forest Service Office of the Chief Information Officer (OCIO) . 
