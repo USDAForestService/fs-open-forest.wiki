@@ -17,20 +17,20 @@
 
 | Release Name  |     Status  |
 | ------------- | ------------------ |
-| [Middle Layer API](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
-| [Special Uses Intake Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-special-uses-intake-module)  | Complete  |
-| [Christmas Tree Module](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
-| [MBS NF Special Uses in Beta](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [ **In Progress** ](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
-| [Christmas Trees in Pilot](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**In Progress**](https://github.com/18F/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
+| [Middle Layer API](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-middle-layer-api)  | Complete  |
+| [Special Uses Intake Module](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-special-uses-intake-module)  | Complete  |
+| [Christmas Tree Module](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
+| [MBS NF Special Uses in Beta](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [ **In Progress** ](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
+| [Christmas Trees in Pilot](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**In Progress**](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
 | Add 8 additional Christmas Tree Pilots Forests in Region 6   | **In Progress**
-| [Establish Special Use Permit Authentication](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress   |
-| [MBS NF Special Uses in Production](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
-| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-forests)  | In Progress  |
+| [Establish Special Use Permit Authentication](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress   |
+| [MBS NF Special Uses in Production](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
+| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-forests)  | In Progress  |
 | [Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-allow-more-permit-types)  | Forecast  |
-| [Extend the Open Forest Platform and Applications](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Forecast  |
-| [SUDS Redesign Integration](https://github.com/18F/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Forecast  |
+| [Extend the Open Forest Platform and Applications](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Forecast  |
+| [SUDS Redesign Integration](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Forecast  |
 
-###  [**Approved Open Forest Architecture**](https://github.com/18F/fs-online-permitting/wiki/Ongoing-site-architecture)
+###  [**Approved Open Forest Architecture**](https://github.com/USDAForestService/fs-online-permitting/wiki/Ongoing-site-architecture)
 ***
 
 # **Release: Middle Layer API**
@@ -116,7 +116,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**Complete**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
+## Status: [**Complete**](https://github.com/USDAForestService/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
 # **Release: Add 8 Christmas Tree Pilot Forests in Region 6**
 ***
 ## **Goals**
