@@ -2,11 +2,11 @@
 
 There are different types of authorities under which the Forest Service issues forest products permits for:
 * **Special forest products** are things like beargrass, ferns, firewood, and other like items people may collect from national forests, including Christmas trees. Typically special forest product sales are entered into the Timber Information Management system (or TIM). Revenue collected from special forest products sales goes to various places (depending on the forest and product being sold). Funds can be collected through NFMA (routing back to treasury), TPBP (botanical products routing back to the forest), or for Christmas trees, funds could be collected under FLREA (routing back to the region and the forest) and or NFMA depending on the forest.
-* **FLREA** or Federal Lands Recreation Enhancement Act authority allocates funds collected for certain permits back to the region and the forest. Some forests' Christmas tree programs are 100% under the FLREA authority, some are split between FLREA and NFMA, and others are just NFMA. Fees collected under this authority go straight back to the activities it was paid for supporting the recreation program. Pay a fee for cabin use? Your money has to go back to maintaining that cabin. Pay for Christmas tree permits? You money has to go straight back there.
+* **FLREA** or Federal Lands Recreation Enhancement Act authority allocates funds collected for certain permits back to the region and the forest. Some forests' Christmas tree programs are 100% under the FLREA authority, some are split between FLREA and NFMA, and others are just NFMA. Fees collected under this authority go straight back to the activities it was paid for, supporting the recreation program.
 
 # Open Forest
 
-Open Forest will be sold exclusively under FLREA authority. 
+Open Forest Christmas tree permits will be sold exclusively under the FLREA authority. 
 
 Funds collected from Open Forest Christmas tree permits sales will be respectively distributed to the pilot forests under the FDDS36 code at a rate of 95% to the Forest and 5% to the Region.
 
@@ -25,13 +25,13 @@ At the moment, recreation fees are paid in Forest Service offices with this proc
 In general, Open Forest will follow this, similar process for Christmas tree permit sales:
 
 1. Customer goes online and pays for a Christmas tree.
-2. Customer prints a Christmas tree permit tag (on their printer).
-3. The Open Forest system processes their credit card via Pay.gov, which, in turn, passes payment information on to POSS. POSS can accept a limited amount of transaction meta-data via pay.gov.
-4. Forests can generate basic reports about Christmas tree permitting sales in Open Forest.
-5. After the money winds its way through the Forest Service financial systems (Pay.gov, POSS Central Office, FMMI), it returns to the forest's accounts. Forests then use that money to deliver services similar to what the fees were paid for.
+2. Customer prints a Christmas tree permit on their printer.
+3. The Open Forest system processes their credit card via Pay.gov, which, in turn, automatically passes payment information on to POSS. POSS can accept a limited amount of transaction meta-data via pay.gov.
+4. Forests can generate basic reports about Christmas tree permit sales within the Open Forest program, through the administrative log in.
+5. After the money automatically finds its way through the Forest Service financial systems (Pay.gov, POSS Central Office, FMMI), it returns to the forest's accounts. Forests then use that money to deliver services similar to what the fees were paid for.
 
 During the Open Forest pilot, funds collected under FLREA can be tracked using this process:
-* For purposes of the pilot the WO-CFO is manually settling transactions. WO-CFO department manually generates a “POSS Transaction Detail Report” weekly and sends that to the Product Owner. The Product Owner sends that report to the pilot region's finance and budget officers.
+* For purposes of the 2018 pilot the WO-CFO is manually settling transactions. WO-CFO department manually generates a “POSS Transaction Detail Report” weekly and sends that to the Product Owner. The Product Owner sends that report to the pilot region's finance and budget officers.
 
 From FMMI Dashboard:
 1. Budget officers can run a Billings and Collections report in FMMI: Run the report using Business Area FS00, choose your Unit (for example, Mt. Hood National Forest is 0606), select for FY2019.
@@ -49,4 +49,12 @@ Arapaho & Roosevelt: 999900004
 Flathead: 999900005
 Mt. Hood: 999900007
 Shoshone: 999900006
+Deschutes: 999900008
+Rogue River-Siskiyou: 999900009
+Mt. Baker/Snoqualmie: 999900010
+Okanogan-Wenatchee: 999900011
+Willamette: 999900012
+Umatilla: 999900013
+Gifford Pinchot: 999900014
+Fremont-Winema: 999900015
 
