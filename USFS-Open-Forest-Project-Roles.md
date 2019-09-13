@@ -3,7 +3,7 @@
 | ------------- | ------------------ |
 | Technical  Sponsor for National Forest System | Brian Schwind |
 | System Sponsor for ACIO | Zahid Chaudhry |
-| Program Manager | Aaron Burk  |
+| Product Manager | Aaron Burk  |
 | Product Owner| Amber Sprinkle |
 | Scrum Master | Eric Carlson  |
 | Developer | Michael Laney  |
