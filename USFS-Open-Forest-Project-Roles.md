@@ -1,7 +1,7 @@
 
 | Role  |     Name  |
 | ------------- | ------------------ |
-| Technical  Sponsor fro National Forest System | Brian Schwind |
+| Technical  Sponsor for National Forest System | Brian Schwind |
 | System Sponsor for ACIO | Zahid Chaudhry |
 | Program Manager | Aaron Burk  |
 | Product Owner| Amber Sprinkle |
