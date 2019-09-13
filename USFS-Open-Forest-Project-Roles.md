@@ -10,7 +10,7 @@
 | Developer  | Brian Davidson |
 | Assistant Information Security Officer | Jonathan Lerner   |
 | Reliability Engineer | Shadat Mahmud  |
-| User Experience/User Interface Designer | Lisa McMichael  |
+| User Experience/User Interface Researcher | Lisa McMichael  |
 | User Experience/User Interface Designer | Lisa Shenouda |
 | DevSecOps Engineer  | Abdul Qureshi  |
 | Cloud Architect | Matthew Reiss  |
