@@ -14,5 +14,3 @@
 | User Experience/User Interface Designer | Lisa Shenouda |
 | DevSecOps Engineer  | Abdul Qureshi  |
 | Cloud Architect | Matthew Reiss  |
-
-| Program Manager | Michael Laney  |
