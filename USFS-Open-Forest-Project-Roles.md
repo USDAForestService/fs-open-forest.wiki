@@ -1,5 +1,8 @@
 
 | Role  |     Name  |
 | ------------- | ------------------ |
-| [Executive Sponsor]  | Brian  |
-| [Executive Sponsor]  | Brian  |
+| Executive Sponsor |   |
+| Program Manager |   |
+| Program Manager |   |
+| Program Manager |   |
+| Program Manager |   |
