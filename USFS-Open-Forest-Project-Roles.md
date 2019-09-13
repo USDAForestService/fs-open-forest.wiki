@@ -1,17 +1,18 @@
 
 | Role  |     Name  |
 | ------------- | ------------------ |
-| Executive Sponsor | Brian    |
+| Technical  Sponsor fro National Forest System | Brian Schwind |
+| System Sponsor for ACIO | Zahid Chaudhry |
 | Program Manager | Aaron Burk  |
 | Product Owner| Amber Sprinkle |
 | Scrum Master | Eric Carlson  |
-| Program Manager |   |
+| Developer | Michael Laney  |
+| Developer  | Brian Davidson |
 | Assistant Information Security Officer | Jonathan Lerner   |
 | Reliability Engineer | Shadat Mahmud  |
 | User Experience/User Interface Designer | Lisa McMichael  |
 | User Experience/User Interface Designer | Lisa Shenouda |
-| DevOps  | Abdul Qureshi  |
-| Program Manager | Matthew Reiss  |
-| Developer | Michael Laney  |
-| Developer  | Brian Davidson |
+| DevSecOps Engineer  | Abdul Qureshi  |
+| Cloud Architect | Matthew Reiss  |
+
 | Program Manager | Michael Laney  |
