@@ -22,7 +22,7 @@
 | [Christmas Tree Module](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-tree-module)  | Complete  |
 | [MBS NF Special Uses in Beta](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-beta)  | [ **In Progress** ](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
 | [Christmas Trees in Pilot](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-christmas-trees-in-pilot)  | [**In Progress**](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
-| Add 8 additional Christmas Tree Pilots Forests in Region 6   | **In Progress**
+| Add 9 additional Christmas Tree Pilots Forests in Region 6   | **In Progress**
 | [Establish Special Use Permit Authentication](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | In Progress   |
 | [MBS NF Special Uses in Production](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-mbs-nf-special-uses-in-production)  | Committed  |
 | [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-scale-up-to-include-additional-forests)  | In Progress  |
