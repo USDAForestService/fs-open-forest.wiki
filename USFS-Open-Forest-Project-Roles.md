@@ -13,4 +13,4 @@
 | User Experience/User Interface Researcher | Lisa McMichael  | Design and research for platform |
 | User Experience/User Interface Designer | Lisa Shenouda | Design and research for platform |
 | DevSecOps Engineer  | Abdul Qureshi  | Ensure the application DevSecOps pipeline operates smoothly |
-| Cloud Architect | Matthew Reiss  | Ensure the application means operable in the cloud |
+| Cloud Architect | Matthew Reiss  | Ensure the application remains operable in the cloud |
