@@ -1,6 +1,6 @@
 
-| Role  |     Name  |
-| ------------- | ------------------ |
+| Role   | Name  |     Role Description  |
+| ------------- | ------------------ | ------------------ |
 | Technical  Sponsor for National Forest System | Brian Schwind |
 | System Sponsor for ACIO | Zahid Chaudhry |
 | Product Manager | Aaron Burk  |
