@@ -47,7 +47,7 @@ Thanks. Now I’m going to ask you to respond to a few scenarios. I’m going to
 ## Task overview and screenshare (2 mins)
 The first thing I’d like you to do is share your screen. You can do that by clicking [include details to where to click]. Before you share, make sure to close anything you don’t want recorded.
 
-**(Start the recording.) Use the observation worksheet **and confirm h/she reached Staging site.
+**(Start the recording.) Use the observation worksheet** and confirm h/she reached Staging site.
 
 ## Task scenarios and questions (30 mins)  
 
@@ -71,13 +71,15 @@ Explain the Scale and ask the Single Ease Question:
 
 **What prompted you to give that rating?**
 
+
 ### Scenario 3: Interface tour of the page “Add user”
 Take a moment and scan this page. 
 [insert image]
-* •	What do you think you can do here? [Probe on answer]
-* •	Based on what you can do here, what would be the most important feature to you and why?
-* •	We’ve included Search, what do you think you would use it for? [Probe on answer]
-Scenario 4:  Task, Add User
+* What do you think you can do here? [Probe on answer]
+* Based on what you can do here, what would be the most important feature to you and why?
+* We’ve included Search, what do you think you would use it for? [Probe on answer]
+
+### Scenario 4:  Task, Add User
 You have 2 new employees who will be “front liners” during the Christmas tree cutting season. They will need access to run reports. Show me how you would add them? 
 Success target: click Add user link
 Explain the Scale and ask the Single Ease Question:
@@ -85,7 +87,7 @@ SEQ: Overall, this task was?
 1 Very difficult ……………………………………. 7 Very Easy
 What prompted you to give that rating?
 
-Scenario 4a:  Add User modal window
+### Scenario 4a:  Add User modal window
 Tell me your impression of this information. 
 What do you think of how it’s laid out?
  
