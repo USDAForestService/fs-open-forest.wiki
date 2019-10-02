@@ -8,14 +8,19 @@ The purpose of the study is to evaluate the design of the Open Forest User Manag
 
 ### Research questions
 *  Can users complete critical tasks (i.e., success rates of 70% or higher)?
-*  Will users rate tasks as “Easy” or “Very Easy” with the Single Ease Question (SEQ)? 
+*  Will users rate tasks as “Easy” or “Very Easy” with the [Single Ease Question](https://measuringu.com/seq10/) (SEQ)? 
 *  What are the most common problems users make when completing tasks?
 *  Will terminology, navigational structure, and page components be easy to understand?
 *  Does the User Management feature meet user’s expectations (i.e., “satisfaction”)? 
 
 ### Participant considerations
-For the “Super Admin” role, Aaron” can participate in a “cognitive walkthrough” with the researcher. And for the “Write” and “Read” roles, those tasks will be covered in testing with the Admin role “Judy” by default. 
-[table here]
+For the “Super Admin” role, Aaron” can participate in a “[cognitive walkthrough](https://www.usability.gov/what-and-why/glossary/tag/usability-evaluation/index.html)” with the researcher. And for the “Write” and “Read” roles, those tasks will be covered in testing with the Admin role “Judy” by default. 
+
+***
+Location	Personas	#users	Access type	Forests
+R6	Admin “Judy”	6	Grant + manage all features	1
+
+
 
 ### Research method
 The study will be a 60-minute remote-moderated test with warm-up questions, tasks for completion and closing questions. Task completion ratings (i.e., Single Ease Questions) will be captured, along with the researchers’ observations and participants’ comments.
