@@ -16,11 +16,10 @@ The purpose of the study is to evaluate the design of the Open Forest User Manag
 ### Participant considerations
 For the “Super Admin” role, Aaron” can participate in a “[cognitive walkthrough](https://www.usability.gov/what-and-why/glossary/tag/usability-evaluation/index.html)” with the researcher. And for the “Write” and “Read” roles, those tasks will be covered in testing with the Admin role “Judy” by default. 
 
-***
-Location	Personas	#users	Access type	Forests
-R6	Admin “Judy”	6	Grant + manage all features	1
-
-
+| Location  | Personas | #users | Access type | Forests |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| R6  | Admin “Judy”  | 6  | Grant + manage all features  | 1  |
+				
 
 ### Research method
 The study will be a 60-minute remote-moderated test with warm-up questions, tasks for completion and closing questions. Task completion ratings (i.e., Single Ease Questions) will be captured, along with the researchers’ observations and participants’ comments.
