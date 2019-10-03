@@ -45,16 +45,17 @@ From POSS Central Office:
 1. Forests can select REPORTS and run an Online Collection Report to see Application Name “FS ePermit Payments” data.
 
 POSS item numbers for each Forest 
-Arapaho & Roosevelt: 999900004.
-Flathead: 999900005.
-Mt. Hood: 999900007.
-Shoshone: 999900006.
-Deschutes: 999900008.
-Rogue River-Siskiyou: 999900009.
-Mt. Baker/Snoqualmie: 999900010.
-Okanogan-Wenatchee: 999900011.
-Willamette: 999900012.
-Umatilla: 999900013.
-Gifford Pinchot: 999900014.
-Fremont-Winema: 999900015.
+Arapaho & Roosevelt: 999900004. 
+Flathead: 999900005. 
+Mt. Hood: 999900007. 
+Shoshone: 999900006. 
+Deschutes: 999900008. 
+Rogue River-Siskiyou: 999900009. 
+Mt. Baker/Snoqualmie: 999900010. 
+Okanogan-Wenatchee: 999900011. 
+Willamette: 999900012. 
+Umatilla: 999900013. 
+Gifford Pinchot: 999900014. 
+Fremont-Winema: 999900015. 
+Ochoco: 999900016.
 
