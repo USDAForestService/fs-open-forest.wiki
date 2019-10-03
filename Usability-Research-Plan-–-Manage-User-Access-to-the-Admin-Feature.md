@@ -1,8 +1,8 @@
 ### Story #855 / Sprint: TBD
 Lisa McMichael / 9.25.2019
 
-* **Key link:** https://github.com/USDAForestService/fs-open-forest-platform/issues/855
-* **Prototype link:** https://invis.io/TZU7WFD83JS
+**Key link:** https://github.com/USDAForestService/fs-open-forest-platform/issues/855
+
 
 ### Research overview / goal / approach
 The purpose of the study is to evaluate the design of the Open Forest User Management feature with participants from Region 6. The goal of the study is three-fold: to understand if the design of the Open Forest User Management feature needs improvement to satisfy users, to identify areas for improvement, and to understand what is satisfying about the design. 
@@ -55,8 +55,9 @@ The first thing I’d like you to do is share your screen. You can do that by cl
 **(Start the recording.) Use the observation worksheet** and confirm h/she reached Staging site.
 
 ## Task scenarios and questions (30 mins)  
+* **Prototype link:** https://invis.io/TZU7WFD83JS
 
-_**Ask participant to Log into eAuth**_
+**Ask participant to Log into eAuth**_
 
 ### Scenario 1: Interface tour “landing page”
 Take a moment and scan this page. _(Prompt: Remind the participant to think out loud)_
