@@ -4,4 +4,4 @@ At the bottom of this page you will be asked to check the box acknowledging you 
 
 This page also informs you that that you’ll be directed to pay.gov to complete the payment process for your Christmas tree permit.
 
-![](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/HowToPurchaseOnline_1.png)
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/HowToPurchaseOnline_1.png)
