@@ -1,0 +1,1 @@
+Walk them through basic troubleshooting you’re comfortable with, making sure to collect any information that would be helpful to provide to your Forest’s Open Forest Administrator or to the Product Owner for more assistance. You may also provide them with an email address where they can email their request for help SM.FS.OpnFrstCsSup@usda.gov
