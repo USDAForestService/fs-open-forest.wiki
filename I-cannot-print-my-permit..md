@@ -4,8 +4,8 @@ You may also provide them with the Customer Support Team email address where the
 
 See the Progress Bar
 
-![](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/cantPrintPermit_1.png)
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/cantPrintPermit_1.png)
 
 and, at the beginning of the payment stage, where they enter Permit Holder Information:
 
-![](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/cantPrintPermit_2.png)
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/cantPrintPermit_2.png)
