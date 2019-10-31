@@ -4,8 +4,8 @@ The Open Forest system was designed to be integrated with pay.gov rather than sp
 
 Once directed to pay.gov, this URL will appear in the address bar: https://www.pay.gov/tcsonline/payment
 
-![](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/payGov_1.jpg)
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/payGov_1.jpg)
 
-![](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/payGov_2.jpg)
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/payGov_2.jpg)
 
 Once your credit card or payment method information is entered and submitted you will be directed back to Open Forest to a confirmation page where you can print your permit and rules, or you can see that your permit and rules have been emailed to you.
