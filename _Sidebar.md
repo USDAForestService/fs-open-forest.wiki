@@ -48,7 +48,7 @@
 - [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Use-permits-evaluation-content-(June-2019))
 - [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
 
-**Frontline Support Doc**
+**[Support Guide for Frontline Staff](https://github.com/USDAForestService/fs-open-forest/wiki/Support-Guide-for-Frontline-Staff)**
 - [Why isn't something working?](https://github.com/USDAForestService/fs-open-forest/wiki/Why-isn%E2%80%99t-something-working%3F)
 - [Where do I go to cut my tree?](https://github.com/USDAForestService/fs-open-forest/wiki/Where-do-I-go-to-cut-my-tree%3F)
 - [I cannot print my permit.](https://github.com/USDAForestService/fs-open-forest/wiki/I-cannot-print-my-permit.)
