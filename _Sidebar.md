@@ -83,14 +83,13 @@
 - [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
 - [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
 - [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
-  - [No Email Received](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/No-Email-Received)
-  - [How to Cut](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/How-to-Cut-Tree-(Template))
-  - [Where to Cut](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Where-to-Cut-Tree-(Template))
-  - [Navigation](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Navigation-Help-(Template))
-  - [Pay.gov](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Pay.gov-(Template))
-  - [Printed Permit Help](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/What-to-do-with-Printed-Permit-(Template))
-  - [Positive Feedback](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Positive-Feedback-(Template))
-  - [Negative Feedback](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Negative-Feedback-(Template))
+  - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
+  - [How to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Cut-Tree-(Template))
+  - [Where to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Cut-Tree-(Template))
+  - [Navigation](https://github.com/USDAForestService/fs-open-forest/wiki/Navigation-Help-(Template))
+  - [Pay.gov](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-(Template))
+  - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
+  - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
 </details>
 
 <details>
