@@ -69,6 +69,31 @@
 </details>
 
 <details>
+<summary><strong>Support</strong></summary>
+<br>
+
+<details>
+<summary><strong>Support Manual</strong></summary>
+<br>
+
+- [Intro](https://github.com/USDAForestService/fs-open-forest/wiki/Intro)
+  - [Values](https://github.com/USDAForestService/fs-open-forest/wiki/Values)
+  - [Customer Service and Support](https://github.com/USDAForestService/fs-open-forest/wiki/Customer-Service-and-Support)
+- [Tools/Accounts/Platforms](https://github.com/USDAForestService/fs-open-forest/wiki/Tools,-Accounts-&-Platforms)
+- [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
+- [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
+- [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+  - [No Email Received](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/No-Email-Received)
+  - [How to Cut](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/How-to-Cut-Tree-(Template))
+  - [Where to Cut](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Where-to-Cut-Tree-(Template))
+  - [Navigation](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Navigation-Help-(Template))
+  - [Pay.gov](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Pay.gov-(Template))
+  - [Printed Permit Help](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/What-to-do-with-Printed-Permit-(Template))
+  - [Positive Feedback](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Positive-Feedback-(Template))
+  - [Negative Feedback](https://code.fs.usda.gov/NFS/Open-Forest-Program/wiki/Negative-Feedback-(Template))
+</details>
+
+<details>
 <summary><strong>Support Guide for Frontline Staff</strong></summary>
 <br>
 
@@ -84,4 +109,5 @@
 - [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
 - [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
 - [I want to share my great (or terrible) experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
+</details>
 </details>
