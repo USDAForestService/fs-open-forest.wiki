@@ -1,8 +1,15 @@
-**Background**
+<details>
+<summary><strong>Background</strong></summary>
+<br>
+
 - [Executive Summary](https://github.com/USDAForestService/fs-open-forest/wiki)
 - [Short Term Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/Short-term-roadmap)
+</details>
 
-**How we work**
+<details>
+<summary><strong>How we work</strong></summary>
+<br>
+
 - [Overview](https://github.com/USDAForestService/fs-open-forest/wiki/How-we-work)
 - [Onboarding Checklist](https://github.com/USDAForestService/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
@@ -13,8 +20,12 @@
 - [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
  - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
  - [Manual accessibility testing process](https://github.com/USDAForestService/fs-open-forest/wiki/Manual-accessibility-testing-process)
+</details>
 
-**Technical Information**
+<details>
+<summary><strong>Technical Information</strong></summary>
+<br>
+
 - [Ongoing site architecture](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
 - [Project repositories](https://github.com/USDAForestService/fs-open-forest/wiki/Repositories)
 - [Getting access to the site](https://github.com/USDAForestService/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
@@ -22,8 +33,12 @@
 - [Third party service contacts](https://github.com/USDAForestService/fs-open-forest/wiki/Third-party-service-contacts)
 - [Definitions of Done](https://github.com/USDAForestService/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work) 
 - [Privacy Impact Assessment](https://github.com/USDAForestService/fs-open-forest/wiki/Privacy-Impact-Assessment)
+</details>
 
-**Ongoing updates**
+<details>
+<summary><strong>Ongoing Updates</strong></summary>
+<br>
+
 - [Product Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
 - [Parallel permit efforts](https://github.com/USDAForestService/fs-open-forest/wiki/Parallel-permit-efforts)
 - [Special use permits](https://github.com/USDAForestService/fs-open-forest/wiki/Special-use-permits)
@@ -32,9 +47,13 @@
 - [Special use scale-up](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Use-Scale-Up)
 - [Stakeholder engagement planning](https://github.com/USDAForestService/fs-open-forest/wiki/Stakeholder-engagement-planning)
 - [18F//FS Transition Plan](https://github.com/USDAForestService/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
+</details>
 
 
-**User research**
+<details>
+<summary><strong>User Research</strong></summary>
+<br>
+
 - [Discovery Research](https://github.com/USDAForestService/fs-open-forest/wiki/Discovery-research)
 - [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/Entry-research-(June-2017))
 - [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
@@ -47,8 +66,12 @@
 - [GitHub repo research brief](https://github.com/USDAForestService/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
 - [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Use-permits-evaluation-content-(June-2019))
 - [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
+</details>
 
-**Support Guide for Frontline Staff**
+<details>
+<summary><strong>Support Guide for Frontline Staff</strong></summary>
+<br>
+
 - [Intro](https://github.com/USDAForestService/fs-open-forest/wiki/Support-Guide-for-Frontline-Staff)
 - [Why isn't something working?](https://github.com/USDAForestService/fs-open-forest/wiki/Why-isn%E2%80%99t-something-working%3F)
 - [Where do I go to cut my tree?](https://github.com/USDAForestService/fs-open-forest/wiki/Where-do-I-go-to-cut-my-tree%3F)
@@ -61,3 +84,4 @@
 - [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
 - [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
 - [I want to share my great (or terrible) experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
+</details>
