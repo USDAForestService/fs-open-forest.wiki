@@ -7,7 +7,7 @@ In order to get to the Open Forest Christmas tree permit home page, simply click
 
 All of the forests participating in the Open Forest Christmas tree pilot are listed in the drop down menu. 
 
-![test](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/hmpg.png)
+![Home Page](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/hmpg.png)
 
 Scrolling further down the screen, there is a short graphic that illustrates what the customer can expect to find on the website. There is also general information about the "Every Kid Outdoors" program with a link to more information and a short about the Forest Service. The footer (shown on all pages) includes links to other general information such as the customer support email, social media, and other important links to USDA web pages.
 
@@ -31,7 +31,7 @@ The sections that are on the page are as follows:
 
 When the user is ready to buy a permit, they will need to click on the “Buy Permit” button that appears near the top of the Information page. If the user scrolls or navigates to another section of the information page, the "Buy Permit" button will appear in a drop down banner at the top of the page so that the user can choose to buy their permit from any place in the information page. The "Buy Permit" button will not display if the user is visiting the site outside of the "Season Dates" shown in the "When to cut your tree" section.
 
-![Buy Permit](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/buyPermit.png)
+![Buy Permit](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/buyPermit.png)
 
 After clicking on the "Buy Permit" button the user will be taken to the first page that allows them to put in the "Permit Holder" information. They will be asked how many Christmas trees they want to cut down, their name, and email address and they will be asked to check a box for acknowledgement that Open Forest will collect and store the information they entered.
 
