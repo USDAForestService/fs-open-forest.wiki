@@ -1,4 +1,4 @@
-A feedback link will be available at the upper right-hand portion of the page for people to provide feedback. Positive and negative feedback is encouraged so that the system can continue to be improved.
+A feedback link will be available in the upper right-hand portion of the page for people to provide feedback. Positive and negative feedback is encouraged so that the system can continue to be improved.
 
 ![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/beforeSubmittingFeedback.png)
 
