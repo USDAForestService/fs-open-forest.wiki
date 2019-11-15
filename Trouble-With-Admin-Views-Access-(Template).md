@@ -1,4 +1,4 @@
-**_In the event that a Forest Service Employee reaches out to us because they are having trouble viewing or accessing any page on Open Forest designated for Administrators, we can use the following template as a guide to begin the process of troubleshooting the issue._**
+**_In the event that a Forest Service employee reaches out to us because they are having trouble viewing or accessing any page on Open Forest designated for Administrators, we can use the following template as a guide to begin the process of troubleshooting the issue._**
 
 ***
 
@@ -15,5 +15,3 @@ If you're still having problems after following those step, or if you would like
 Thanks for using Open Forest!!
 
 [Signature]
-
-***
