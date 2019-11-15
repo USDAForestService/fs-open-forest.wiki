@@ -90,7 +90,7 @@
   - [Pay.gov](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-(Template))
   - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
   - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
-  - [Trouble with Admin Views and Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access)
+  - [Trouble with Admin Views and Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access-(Template))
 </details>
 
 <details>
