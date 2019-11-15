@@ -15,5 +15,3 @@ If you're still having problems after following those step, or if you would like
 Thanks for using Open Forest!!
 
 [Signature]
-
-***
