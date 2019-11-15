@@ -90,6 +90,7 @@
   - [Pay.gov](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-(Template))
   - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
   - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
+- [Trouble with Admin Views and Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access)
 </details>
 
 <details>
@@ -108,6 +109,5 @@
 - [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
 - [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
 - [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
-- [Trouble with Admin Views and Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access)
 </details>
 </details>
