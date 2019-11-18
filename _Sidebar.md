@@ -91,6 +91,7 @@
   - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
   - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
   - [Trouble with Admin Views/Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access-(Template))
+  - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
 </details>
 
 <details>
