@@ -8,7 +8,7 @@ My name is ______ from the Open Forest Customer Support Staff and I'm responding
 
 1) Make sure you're accessing Open Forest through a Google Chrome browser. Open Forest is designed to work best with that browser.
 
-2) If the problem persists even after verifying you're using Chrome, please let us know. At that point we will reach out to the eAuth Help Desk to verify you have level 2 eAuth permissions or above. If you don't have the right level of permissions, we will submit a request for level 2 clearance. We will contact you once this step is completed, so that you can test your ability sign in as an administrator to Open Forest.
+2) If the problem persists even after verifying you're using Chrome, please let us know. At that point we will reach out to the eAuth Help Desk to verify you have level 2 eAuth permissions or above. If you don't have the right level of permissions, we will submit a request for level 2 clearance. We will contact you once this step is completed, so that you can test your ability to sign in as an administrator to Open Forest.
 
 If you're still having problems after those steps, or you need assistance with anything else, please feel free to reach out to us again.
 
