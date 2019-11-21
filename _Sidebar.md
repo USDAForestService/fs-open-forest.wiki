@@ -82,6 +82,7 @@
 - [Tools/Accounts/Platforms](https://github.com/USDAForestService/fs-open-forest/wiki/Tools,-Accounts-&-Platforms)
 - [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
 - [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
+- [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 - [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
   - [How to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Cut-Tree-(Template))
