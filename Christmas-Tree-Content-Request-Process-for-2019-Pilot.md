@@ -1,8 +1,6 @@
-Christmas tree admins will either submit a change request directly to the Christmas Tree Product owner (as of writing Amber Sprinkle), or submit a change request via the google form linked from the administrative side of the Christmas tree site.
+Christmas tree administrators will either submit a change request directly to the Christmas Tree Product owner (PO) (as of writing Amber Sprinkle), or submit a change request to the customer support team SM.FS.OpnFrstCsSup@usda.gov.
 
-NOTE: If the request is submitted via the Christmas tree google form, it will trigger an email to the fs-permitting-project@gsa.gov distribution list.
-
-From there, the Christmas Tree PO, will determine if the content change needs to be made.
+From there, the Christmas Tree PO, will determine level of importance and whether or not content change needs to be made.
 
 If so, they will create an [issue on the platform repository](https://github.com/USDAForestService/fs-open-forest-platform/issues/new).
 
