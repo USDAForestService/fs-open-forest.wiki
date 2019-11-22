@@ -1,3 +1,0 @@
-The team will respond to emails coming from fs-permitting-project@gsa.gov one of the following ways:
-1) Product Owner / Program Manager will reply directly based on the subject matter of the email and cc fs-permitting-project@gsa.gov for visibility to the rest of the team.
-2) Product Owner drafts an email to be sent from fs-permitting-project@gsa.gov. Those with direct send access will send the email and cc fs-permitting-project@gsa.gov for visibility to the rest of the team.
