@@ -20,6 +20,7 @@
 - [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
  - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
  - [Manual accessibility testing process](https://github.com/USDAForestService/fs-open-forest/wiki/Manual-accessibility-testing-process)
+- [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 </details>
 
 <details>
