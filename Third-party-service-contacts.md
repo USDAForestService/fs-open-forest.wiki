@@ -2,13 +2,7 @@
 
 Open Forest is integrated with a number of third-party services. Here's who you can contact for help with these services: 
 
-### Login.gov
-**Britta Gustafson**
-* britta.gustafson@gsa.gov
-* (415) 920-3653
-* Slack: @britta
-* https://login.gov/contact/
-
+### Login.gov**
 ## Cloud.gov
 * Email cloud-gov-support@gsa.gov. Cloud.gov provides support during business hours for U.S. East and West Coasts. They don’t guarantee support outside those hours. 
 
