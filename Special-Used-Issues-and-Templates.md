@@ -1,0 +1,1 @@
+Here we've included several templates to aid in responding to the most common Christmas tree permitting issues brought to us by customers.
