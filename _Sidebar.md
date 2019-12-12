@@ -86,7 +86,7 @@
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 - [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
   - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
-- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Used-Issues-and-Templates)
   - Link to a Special Uses issue and template here
 - [Christmas Tree Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Issues-and-Templates)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
