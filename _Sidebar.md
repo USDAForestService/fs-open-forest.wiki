@@ -84,7 +84,11 @@
 - [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
 - [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
-- [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+- [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+  - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
+- [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+  - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-
+- [Christmas Tree Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
   - [How to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Cut-Tree-(Template))
   - [Where to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Cut-Tree-(Template))
@@ -93,7 +97,6 @@
   - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
   - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
   - [Trouble with Admin Views/Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access-(Template))
-  - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
 </details>
 
 <details>
