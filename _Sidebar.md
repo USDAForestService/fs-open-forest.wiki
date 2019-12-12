@@ -84,7 +84,7 @@
 - [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
 - [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
-- [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+- [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
   - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
 - [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
   - Link to a Special Uses issue and template here
