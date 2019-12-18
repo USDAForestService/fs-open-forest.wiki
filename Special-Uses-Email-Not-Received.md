@@ -1,0 +1,7 @@
+**This issue can possibly be a multiple step process if the customer did not receive their confirmation email. The first email template is to make sure that they were charged for the permit and that their email is not in the spam folder. Should the issue be resolved with one of those two steps, (i.e., they need to purchase the permit again if they were not charged or the email is in their spam folder) then there is no need to go further.**_
+
+_**If they follow both of those steps (confirmed their card has been charged, and confirmed that the email is not in their spam folder) and the permit is still not with them, then we do  have a way of getting a permit to them. We have drafted a few "replacement" permits and their rules that are saved in Pinyon for you to resolve the issue with once they tell us how many trees they purchased and for which forest. Using the second template below, you will have to include the pdf of the forest's rules and regulations along with the correct permit.  If we issue a "Permit REPRINT" we will need to ensure the Product Owner has informed the pilot forest's point of contact and Law Enforcement of the situation.**_
+
+***
+
+# All of the above text was taken from the "No Email Received" section of the Christmas Tree section of the manual and still needs to be update.
