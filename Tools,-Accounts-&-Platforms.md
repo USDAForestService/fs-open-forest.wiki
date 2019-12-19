@@ -16,8 +16,6 @@ Here's a shortlist of the tools/platforms we use on a daily basis. Be sure to sa
 
 ## Open Forest
 
-***
-
 ### Christmas Tree
 - [Christmas Tree Production Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
   - This is the end-version of the Christmas Tree platform, used by the public.
@@ -26,7 +24,7 @@ Here's a shortlist of the tools/platforms we use on a daily basis. Be sure to sa
 - [Christmas Tree Development Environment](https://open-forest-dev.app.cloud.gov/christmas-trees/forests)
   - This version is primarily used by developers to build and test the newest and most un-proven features of the Christmas Tree app.
 
-###Special Uses
+### Special Uses
 - [Special Uses Production Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
   - This is the end-version of the Special Uses platform, used by the public.
 - [Special Uses Staging Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
