@@ -22,12 +22,12 @@ Here's a shortlist of the tools/platforms we use on a daily basis. Be sure to sa
 - [Christmas Tree Staging Environment](https://open-forest-staging.app.cloud.gov/christmas-trees/forests)
   - This version is used by administrators and developers of the Christmas Tree platform as a place to use and test new features without affecting the end-product. 
 - [Christmas Tree Development Environment](https://open-forest-dev.app.cloud.gov/christmas-trees/forests)
-  - This version is primarily used by developers to build and test the newest and most un-proven features of the Christmas Tree app.
+  - This version is primarily used by developers to build and test the newest and most un-proven features of the Christmas Tree platform.
 
 ### Special Uses
-- [Special Uses Production Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
+- [Special Uses Production Environment](https://open-forest-staging.app.cloud.gov/)
   - This is the end-version of the Special Uses platform, used by the public.
-- [Special Uses Staging Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
+- [Special Uses Staging Environment](https://open-forest-staging.app.cloud.gov/)
     - This version is used by administrators and developers of the Special Uses platform as a place to use and test new features without affecting the end-product.
-- [Special Uses Development Environment](https://open-forest-dev.app.cloud.gov/christmas-trees/forests)
-  - This version is primarily used by developers to build and test the newest and most un-proven features of the Special Uses app.
+- [Special Uses Development Environment](https://open-forest-staging.app.cloud.gov/)
+  - This version is primarily used by developers to build and test the newest and most un-proven features of the Special Uses platform.
