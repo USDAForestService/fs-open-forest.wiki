@@ -2,4 +2,8 @@ If a customer emails us because they have not received an email with their Speci
 
 If the application has been approved, you will again want to provide them with the administrator's email address and inform them that they will need to speak with the admin about obtaining a copy of the permit.
 
-However, if the customer's application has been denied you will simply need to inform them, as politely as possible, that their application was denied and that they may email their forests administrator if they have any questions as to why.
+However, if the customer's application has been denied you will simply need to inform them, as politely as possible, that their application was denied and that they may email their forest's administrator if they have any questions as to why.
+
+We've included below a few sample templates as a well as a list of each Forest's administrator and their email address:
+
+#Email templates here along with Forest administrators and email addresses
