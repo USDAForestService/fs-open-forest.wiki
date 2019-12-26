@@ -12,4 +12,6 @@ _If a customer emails us because they have not received an email with their Spec
 
 We've included below a list of each Forest's administrator and their email address:
 
+***
+
 # Forest Admin contact info here
