@@ -10,7 +10,7 @@ _If a customer emails us because they have not received an email with their Spec
   
       - **The application has been denied** - You will simply need to inform them, as politely as possible, that their application was denied and that they may email their forest's administrator if they have any questions as to why.
 
-We've included below a list of each Forest's administrator and their email address:
+_We've included below a list of each Forest's administrator and their email address:_
 
 ***
 
