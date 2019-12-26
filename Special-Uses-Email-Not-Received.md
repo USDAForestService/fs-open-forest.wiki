@@ -2,7 +2,7 @@ _If a customer emails us because they have not received an email with their Spec
 
 1. Check the status of the customer's application. You can do this by logging into the Special Uses site as an admin. 
 
-2. Depending on the status of the application, do one of the following two suggestions next:
+2. Depending on the status of the application, do one of the following suggestions next:
   
       - **The application is still pending** - let them know that their forest's administrator is still reviewing the application. You may also provide them with the email for that administrator and inform them that they may reach out to the administrator for more information if they wish.
   
