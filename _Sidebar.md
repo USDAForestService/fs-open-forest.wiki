@@ -1,4 +1,4 @@
-[//]: # (!!!***Attention***!!! The below side-bar will be out-of-date when the new update version of the Customer Support Manual is approved. Therefore the updated version of this side-bar is stored on pinyon in the Support Manual Docs folder under the name "UpdatePublicWikSideBar". For easier access copy and paste the link below into your address bar.)
+[//]: # (!!!***Attention***!!! The side-bar below will be out-of-date when the new update version of the Customer Support Manual is approved. Therefore the updated version of this side-bar is stored on pinyon in the Support Manual Docs folder under the name "UpdatePublicWikSideBar". For easier access copy and paste the link below into your address bar.)
 [//]: # (https://usfs.app.box.com/file/587004906879)
 
 <details>
