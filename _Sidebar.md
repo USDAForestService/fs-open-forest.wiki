@@ -122,9 +122,7 @@
 </details>
 </details>
 
-[//]: # (!!!!!!!!!!!!!!!!!!!********************Attention: Update Side-Bar Below***************!!!!!!!!!!!!!!!!!!
-
-<details>
+[//]: # (!!!!!!!!!!!!!!!!!!!********************Attention: Update Side-Bar Below***************!!!!!!!!!!!!!!!!!!<details>
 <summary><strong>Background</strong></summary>
 <br>
 
