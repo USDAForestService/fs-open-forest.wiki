@@ -135,7 +135,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**Complete**]
+## Status: **Complete**
 # **Establish Special Use Permit Authentication**
 ***
 ## **Goal**
@@ -172,7 +172,7 @@
 * Outreach and promotion of Open Forest
 * Transfer operations and maintenance to USDA EAS
 * Approve Authority to Operate (ATO)
-## Status: **Committed**
+## Status: **Complete**
 
 # **Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation**
 ***
