@@ -96,7 +96,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**In Progress**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
+## Status: [**Complete**](https://github.com/18F/fs-permit-platform/pulls#reports?report=release&release=5b5a569dad2362721e25eda8)
 
 # **Release: Christmas Trees in Pilot**
 ***
@@ -152,7 +152,7 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: **In Progress**
+## Status: **Complete**
 
 # **Release: MBS NF Special Uses in Production**
 ***
