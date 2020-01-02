@@ -1,3 +1,5 @@
-If a customer is unsure of which permit to choose, you can simply direct them to the [homepage](https://openforest.fs.usda.gov/mbs) of the Special Uses site where a they will find a couple of bullet lists delineating the differences between the "Non-commercial Group Use Permit" and the "Temporary Outfitter and Guide Permit". You can see a screen shot of the homepage and lists below:
+If a customer is unsure of which permit to choose, you can simply direct them to the [homepage](https://openforest.fs.usda.gov/mbs) of the Special Uses site where a they will find a couple of bullet lists summarizing the differences between the "Non-commercial Group Use Permit" and the "Temporary Outfitting and Guiding Permit". They could also click on Learn More for each of the types of permits without having to log in, or commit to submitting an application. 
+
+[The Help Me Find a Permit link](https://openforest.fs.usda.gov/mbs/help-me-pick/1) is a helpful tool that is also available on the home page. It guides them through a few questions that will help them make a decision about what might work for them. You can see a screen shot of the homepage and lists below:
 
 ![](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/SpecialUsesPermitsLists.png)
