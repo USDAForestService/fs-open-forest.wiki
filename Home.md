@@ -1,79 +1,121 @@
-# United States Forest Service Online Permitting
+<details>
+<summary><strong>Background</strong></summary>
+<br>
 
-[![FS ePermits Badge](https://img.shields.io/badge/-ePermit-006227.svg?colorA=FFC526&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAMAAAAolt3jAAACFlBMVEUAAAD%2F%2FyXsvSW8qiXLsCXjuSXyvyX7wiX2wSXqvCXUsyXBrCXvviX%2F%2FyX8yCWUmyVliSV%2FkyV7kSWIlyV0jiWZnSX9yCXNsSXRsiXWtCVWgyVYhCXZtiX%2FyCV8kiV%2BkiX%2FyiX%2FzCWIliWElSX%2FzSX2wiVniSV3kCX2wiXUtCU5eCVujCXWtCW%2FqyXDrSWtpCWwpSWmoiWypiXeuCWJlyWPmSXiuiX%2F1CXsvSXFriW4qSWrpCWElCVdhiWSmiW3qCXCrSXQsiXyvyX%2F1CX%2F%2FyP%2F5yX%2F0iX%2FxCXrvCX%2FxiX%2F0iX%2F5yUcbCU6eCVAeiUfbiVEfCVEfCVZhCVEfCUzdSUtcyVAeyVNfyVZhCVGfSVEfCUqciUSaSUIZCUYayWPmSUUaiUCYiUVaiU1diVjiCUjcCVNfyVFfCXnuyU%2FeiUqciVliSVPgCWQmSUlcCVQgSV7kSX%2FxiWHliVPgCWPmSUtcyWLlyUibyVXgyWzpyX%2FxyXJryUXayVahCWIliWOmCU4eCV2jyXBrCXcuCXMsSVbhSUYaiV1jyU4eCVOgCVujCU6eCUudCWAkyUlcCVEfCVehiVYhCU%2FeiVvjSUSaSUAYiUAYiU1diWAlCUxdSUAYSUBYiUTaSVvjSVqiyVGfSUcbCUQaCUPaCUNZyULZiURaSUYayU6eCVehiVehiV1jyVmiSVOgCVRgSVSgSV2jyVxjSVvjSVMulUvAAAATHRSTlMAAGrao3NYUFdvndVtADfb%2Ffn2%2BP3cOMHAl%2F39lT7v7jsx6eozTPT2UoT%2B%2F4%2FGz%2FL46ut68%2FJ4B1Kau9Pu%2F%2BzQt5NMBgAKGUikQxYIJokgEwAAAFtJREFUCNdjZGBEBiwMvIy2jIcZGRkZrRiPMTIyiFsiJPcxMkgyOsJ4OxhZGFgYOeE6SeMyMuhGI0yew8LAxI3gMqFxGRmMGUthvBZGRgZzFEczMDC4QJlbGRgA3KAIv74V5FUAAAAASUVORK5CYII%3D)](README.md)
+- [Executive Summary](https://github.com/USDAForestService/fs-open-forest/wiki)
+- [Short Term Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/Short-term-roadmap)
+</details>
 
-## Welcome!
+<details>
+<summary><strong>How we work</strong></summary>
+<br>
 
-This repo contains documentation describing the United States Forest Service (USFS) Open Forest project. It is intended to be a place where project participants can keep track of the overall project goals, the decision framework, progress to date and learnings as we work. It is also intended to be a project 'homepage' where members can access important and up-to-date project information that exists somewhere else.
+- [Overview](https://github.com/USDAForestService/fs-open-forest/wiki/How-we-work)
+- [Onboarding Checklist](https://github.com/USDAForestService/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
+- [Roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
+- [Open Forest design system](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-design-system)
+- [Updating Christmas tree content](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
+- [Pilot customer response process](https://github.com/USDAForestService/fs-open-forest/wiki/2018-Christmas-Tree-Email-Response-Protocol)
+- [POSS to FLREA Tracking](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
+- [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
+ - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
+ - [Manual accessibility testing process](https://github.com/USDAForestService/fs-open-forest/wiki/Manual-accessibility-testing-process)
+- [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
+</details>
 
-## The Product
+<details>
+<summary><strong>Technical Information</strong></summary>
+<br>
 
-[![United States Forest Service Online Demonstration Youtube Link](https://github.com/18F/fs-open-forest/blob/add-video/imgs/usfs-online-permit-demonstration.png?raw=true)](https://www.youtube.com/watch?v=dDVN2pL9xFs&t=5s)
+- [Ongoing site architecture](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
+- [Project repositories](https://github.com/USDAForestService/fs-open-forest/wiki/Repositories)
+- [Getting access to the site](https://github.com/USDAForestService/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
+- [Debugging common development Problems](https://github.com/USDAForestService/fs-open-forest/wiki/Debugging-Common-Development-Problems)
+- [Third party service contacts](https://github.com/USDAForestService/fs-open-forest/wiki/Third-party-service-contacts)
+- [Definitions of Done](https://github.com/USDAForestService/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work) 
+- [Privacy Impact Assessment](https://github.com/USDAForestService/fs-open-forest/wiki/Privacy-Impact-Assessment)
+</details>
+
+<details>
+<summary><strong>Ongoing Updates</strong></summary>
+<br>
+
+- [Product Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
+- [Parallel permit efforts](https://github.com/USDAForestService/fs-open-forest/wiki/Parallel-permit-efforts)
+- [Special use permits](https://github.com/USDAForestService/fs-open-forest/wiki/Special-use-permits)
+- [Christmas tree permits](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permits)
+  - [Christmas tree vendor onboarding](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-vendor-onboarding)
+- [Special use scale-up](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Use-Scale-Up)
+- [Stakeholder engagement planning](https://github.com/USDAForestService/fs-open-forest/wiki/Stakeholder-engagement-planning)
+- [18F//FS Transition Plan](https://github.com/USDAForestService/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
+</details>
 
 
-## Vision
+<details>
+<summary><strong>User Research</strong></summary>
+<br>
 
-As the first two-way interaction-focused Forest Service online application, Open Forest will strengthen the connection between the public and the National Forests. The application will broaden and increase the public’s responsible access to public lands through online availability; a predictable, responsive and friendly experience; and reduced administrative burden. These enhancements will drive increased customer satisfaction and quality of public engagement.
+- [Discovery Research](https://github.com/USDAForestService/fs-open-forest/wiki/Discovery-research)
+- [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/Entry-research-(June-2017))
+- [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+- [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
+- [Naming the Open Forest platform](https://github.com/USDAForestService/fs-open-forest/wiki/Naming-the-ePermits-platform)
+- [Usability Testing - for Christmas Trees](https://github.com/USDAForestService/fs-open-forest-platform/tree/dev/docs/christmas-trees/usability-testing)
+- [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
+- [Research Plan - Update Sprint Number (Issue 489)](https://github.com/USDAForestService/fs-open-forest/wiki/Research-plan-for-%23489)
+- [Research Plan - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Research-Plan:-Special-use-permits%E2%80%99-evaluation-content-(June-2019))
+- [GitHub repo research brief](https://github.com/USDAForestService/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
+- [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Use-permits-evaluation-content-(June-2019))
+- [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
+</details>
 
-The Forest Service will use agile development methods and modular procurements to develop the application, ensuring an adaptive process that responds to emergent user needs and changing requirements.
+<details>
+<summary><strong>Support</strong></summary>
+<br>
 
-## The Problem We're Solving
+<details>
+<summary><strong>Support Manual</strong></summary>
+<br>
 
-Existing administrative systems restrict, rather than facilitate, responsible use of the forest, and reduce the time spent on stewardship-oriented business and engaging Forest users. These processes and systems result in sub-optimal customer satisfaction, less business, and less of a connection between people and their environment.
-We aim to help build an agency culture that welcomes the public consistently (across units, despite being decentralized), focuses on customer service that connects people to the land (over trying to protect the land from them), and is open to change.
+- [Intro](https://github.com/USDAForestService/fs-open-forest/wiki/Intro)
+  - [Values](https://github.com/USDAForestService/fs-open-forest/wiki/Values)
+  - [Customer Service and Support](https://github.com/USDAForestService/fs-open-forest/wiki/Customer-Service-and-Support)
+- [Tools/Accounts/Platforms](https://github.com/USDAForestService/fs-open-forest/wiki/Tools,-Accounts-&-Platforms)
+- [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
+- [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
+- [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
+- [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
+  - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
+- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Used-Issues-and-Templates)
+  - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Uses-Email-Not-Received)
+  - [Admin Access Not Granted](https://github.com/USDAForestService/fs-open-forest/wiki/Admin-Access-Problems)
+  - [Choosing A Permit](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Choose-a-Permit)
+- [Christmas Tree Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Issues-and-Templates)
+  - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
+  - [How to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Cut-Tree-(Template))
+  - [Where to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Cut-Tree-(Template))
+  - [Navigation](https://github.com/USDAForestService/fs-open-forest/wiki/Navigation-Help-(Template))
+  - [Pay.gov](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-(Template))
+  - [Printed Permit Help](https://github.com/USDAForestService/fs-open-forest/wiki/What-to-do-with-Printed-Permit-(Template))
+  - [Feedback](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-(Template))
+  - [Trouble with Admin Views/Access](https://github.com/USDAForestService/fs-open-forest/wiki/Trouble-With-Admin-Views-Access-(Template))
+</details>
 
-## Our Hypothesis
+<details>
+<summary><strong>Support Guide for Frontline Staff</strong></summary>
+<br>
 
-From a product perspective, we believe that by digitizing the permitting processes for the public, we will allow Forest Service staff to focus on their primary job, and help correct the current overemphasis on restriction rather than facilitation. And, we believe that this will lead to better customer satisfaction and more permits being issued.
-
-In terms of process, we want to move to a modular approach to procurement, emphasizing user centered design, agile product development, and modern devOps practices. This approach will allow us to make incremental improvements, ensure value is being delivered every step of the way, more easily adapt to changing requirements, and ensure long-term success by building a flexible and maintainable product.
-
-## Goals
-
-### Project goals:
-* Demonstrate effectiveness of and build capacity for modular contracting within the Forest Service
-* Build product ownership within the FS
-* Build capacity to manage modern digital service projects with internal or contracted resources
-
-### Product goals:
-* Provide the public with more flexible and online options for obtaining permits to use their public lands
-* Provide faster, more usable service to the public
-* Eliminate doubt and uncertainty during the permitting process
-* Standardize aspects of the permitting program across forests, resulting in an experience that is perceived as more fair
-* Reduce the workload for employees involved in the permitting process, so they can spend their time better serving the public, the land, and the agency
-* Drive related business process improvements
-
-## Key Stakeholders and User Groups
-
-Broadly speaking, the key stakeholder groups are:
-* USFS leadership / USFS CIO/ USFS CFO / USFS Natural Resource Manager operations
-* USDA stakeholders
-* Outfitter and Guides community (e.g  https://www.nols.edu)
-
-Note: Congress has expressed interest in increased recreational activities on public land
-
-Specific user groups are identified on a per-module basis:
-
-![Key user groups / Special uses / Outside the Forest Service: School groups and higher education organizations; Outfitters and guides; Non-profits; Other interested parties](https://user-images.githubusercontent.com/8389648/35126108-ffead562-fc60-11e7-8747-43d81040a5ef.png)
-
-![Key user groups / Special uses / Inside the Forest Service: Special use administrators; Decision makers involved in approving permits](https://user-images.githubusercontent.com/8389648/35126111-013f3aa2-fc61-11e7-9cf7-e0717c9c0b17.png)
-
-![Key user groups / Christmas trees: Front office staff: front liners, collection officers; Back office staff: program coordinators, resource specialists, timber management; Vendors: Ace Hardware, local chambers of commerce, etc.; General Public: families who celebrate Christmas, groups (church groups, etc), outdoor enthusiasts](https://user-images.githubusercontent.com/8389648/35126113-02835aba-fc61-11e7-8526-f9abea689f13.png)
-
-## Project Risks
-
-| Risks | Mitigation |
-| ----- | ---------- |
-| Lack of standard business practices across forests | Using a pilot model to onboard forests in small cohorts |
-| The depth of the vendor pool available that understands agile delivery and can do modular procurement might be limited | Use of Agile BPA; developing new ways to quickly assess agile delivery knowledge of potential vendors |
-| Lack of cloud hosting options within USDA | Using cloud.gov |
-| Existing user group management systems do not fully meet system needs for administrative authorization and user role policies  | Building our own lightweight interim authorization system, with expectation that a more sustainable option will emerge, in conjunction with USDA ICAM eAuth integration for Forest Service staff.  |
-| Limited number of FS staff dedicated to the project |Ongoing advocacy for filling Product Manager and Product Owner roles to Forest Service executive leadership|
-| Lack of an ATO means we are not yet in production and are not able to iterate based on feedback from active users | Sprintly usability testing on in-development module |
-| Modular approach means previously developed modules are not actively maintained | Rotating between modules - i.e. Special Use, then Christmas trees, then back to Special Use, then back to Christmas trees |
-| There are parallel permitting projects happening in other areas of NRM and BLM (this is both a risk and an opportunity) | Setting up demos and conversations with project teams ||
-Without updates to the POSS, the transfer of funds to individual forests will have to be manual and would therefore create risk of inaccurate or non-timely reimbursement | Work with USFS CFO's office to make necessary updates
-
-## Project code repositories, sites, RFQs, and RFIs
-
-We welcome you to explore, make suggestions, and contribute to our code.We welcome you to explore, make suggestions, and contribute to our code. You can [find out about our project repositories here](https://github.com/USDAForestService/fs-open-forest-platform) in the wiki.
+- [Intro](https://github.com/USDAForestService/fs-open-forest/wiki/Support-Guide-for-Frontline-Staff)
+- [Why isn't something working?](https://github.com/USDAForestService/fs-open-forest/wiki/Why-isn%E2%80%99t-something-working%3F)
+- [Where do I go to cut my tree?](https://github.com/USDAForestService/fs-open-forest/wiki/Where-do-I-go-to-cut-my-tree%3F)
+- [I cannot print my permit.](https://github.com/USDAForestService/fs-open-forest/wiki/I-cannot-print-my-permit.)
+- [I don’t understand how to navigate through Open Forest, or how to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don%E2%80%99t-understand-how-to-navigate-through-Open-Forest,-or-how-to-purchase-my-permit-online.)
+- [I do not know how to cut down a Christmas tree.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don't-know-how-to-cut-down-a-Christmas-tree.)
+- [I don’t want to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don%E2%80%99t-want-to-purchase-my-permit-online.)
+- [I am not sure about the process to purchase online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-am-not-sure-about-the-process-to-purchase-online.)
+- [Pay.gov looks different, is this a real site?](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-looks-different,-is-this-a-real-site%3F)
+- [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
+- [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
+- [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
+</details>
+</details>
