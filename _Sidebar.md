@@ -1,6 +1,3 @@
-[//]: # (!!!***Attention***!!! The side-bar below will be out-of-date when the new update version of the Customer Support Manual is approved. Therefore the updated version of this side-bar is stored on pinyon in the Support Manual Docs folder under the name "UpdatePublicWikSideBar". For easier access copy and paste the link below into your address bar.)
-[//]: # (https://usfs.app.box.com/file/587004906879)
-
 <details>
 <summary><strong>Background</strong></summary>
 <br>
@@ -72,13 +69,6 @@
 - [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
 </details>
 
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
-[//]: # (!!!!!!!!!!!!!!!!!!!**********SUPPORT MANUAL BELOW**************!!!!!!!!!!!!!!!!!!!!!!!!!!)
 <details>
 <summary><strong>Support</strong></summary>
 <br>
@@ -96,6 +86,11 @@
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 - [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
   - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
+- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Used-Issues-and-Templates)
+  - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Uses-Email-Not-Received)
+  - [Admin Access Not Granted](https://github.com/USDAForestService/fs-open-forest/wiki/Admin-Access-Problems)
+  - [Choosing A Permit](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Choose-a-Permit)
+- [Christmas Tree Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Issues-and-Templates)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
   - [How to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Cut-Tree-(Template))
   - [Where to Cut](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Cut-Tree-(Template))
