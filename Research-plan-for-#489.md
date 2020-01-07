@@ -24,5 +24,5 @@ Our solution for story 489 is two sided: it attempts to 1) verify email addresse
 |**2**<br> |Was the customer able to see if their email address was correct on the confirmation page?  |
 |**3**<br> |Does the customer know to download their permit on the confirmation page?
 |**4**<br> |Does the customer understand that their permit needs to be printed when getting their Christmas tree?
-|**Link to test script** | [test script](https://docs.google.com/document/d/1EQyz7gDcNwXz32xuaCYzMbcsXPAL_LMZwsGUx_9csg4/edit#heading=h.d0x2olni4eoq)                                                   |
+|**Link to test script** | [test script on GoogleDocs](https://docs.google.com/document/d/1EQyz7gDcNwXz32xuaCYzMbcsXPAL_LMZwsGUx_9csg4/edit#heading=h.d0x2olni4eoq) /                                                   [test script on Pinyon](https://usfs.app.box.com/file/480465472895)|
                                                   
