@@ -1,5 +1,5 @@
 Using these pages as models: 
-* [Research plan for 489](https://github.com/USDAForestService/fs-open-forest/wiki/Research-plan-for-%23489)]
+* [Research plan for 489](https://github.com/USDAForestService/fs-open-forest/wiki/Research-plan-for-%23489)
 * [Test script](https://usfs.app.box.com/file/480465472895)
 * [Consent form](https://usfs.app.box.com/folder/80190170830)
 
