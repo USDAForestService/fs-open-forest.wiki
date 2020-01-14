@@ -51,7 +51,7 @@ We need to decide between or how many of each…
 |**3**<br> |Are they "quickly" able to figure out where they need to go to get what they want?  |
 |**4**<br> |Is a person able to get information from the forest about their product or permit of interest?  |
 |**5**<br> |Do they understand the purpose of the Open Forest website?  |
-|**Link to test script** | TBD |
+|**Link to test script** | [Test script in Pinyon](https://usfs.app.box.com/notes/597239653158) |
                                                   
                                                   
 
