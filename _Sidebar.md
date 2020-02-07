@@ -15,7 +15,7 @@
 - [Roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
 - [Open Forest design system](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-design-system)
 - [Updating Christmas tree content](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2018-Pilot)
-- [Pilot customer response process](https://github.com/USDAForestService/fs-open-forest/wiki/2018-Christmas-Tree-Email-Response-Protocol)
+- [Pilot customer response process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Christmas-Tree-Email-Response-Protocol)
 - [POSS to FLREA Tracking](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
 - [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
  - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
