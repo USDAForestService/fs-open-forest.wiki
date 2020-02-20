@@ -210,7 +210,7 @@
 * On-board additional Forests to use Open Forest
 * Research and design new features (User management workflows, enhanced site navigation to route customers to proper Forest and permit type, and reporting)
 * To be determined
-## Status: **Forecast** 
+## Status: **Not currently planned could be future consideration** 
 
 # **Release: Extend the Open Forest Platform and Applications**
 ***
@@ -230,7 +230,7 @@
 * Automated workflows
 ## **Key Activities**
 * To be determined
-## Status: **Forecast**
+## Status: **Not currently planned could be future consideration**
 
 # **Release: SUDS Redesign Integration**
 ***
@@ -242,4 +242,4 @@
 * Open Forest Data Integration with next generations SUDS
 ## **Key Activities**
 * To be determined
-## Status: **Forecast**  
+## Status: **Not currently planned could be future consideration**  
