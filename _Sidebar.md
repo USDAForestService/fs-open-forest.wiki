@@ -60,11 +60,11 @@
 - [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/FLREA-discovery-sprint-findings)
 - [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
 - [Naming the Open Forest platform](https://github.com/USDAForestService/fs-open-forest/wiki/Naming-the-ePermits-platform)
+- [GitHub repo research brief](https://github.com/USDAForestService/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
 - [Usability Testing - for Christmas Trees](https://github.com/USDAForestService/fs-open-forest-platform/tree/dev/docs/christmas-trees/usability-testing)
 - [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
 - [Research Plan - Update Sprint Number (Issue 489)](https://github.com/USDAForestService/fs-open-forest/wiki/Research-plan-for-%23489)
 - [Research Plan - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Research-Plan:-Special-use-permits%E2%80%99-evaluation-content-(June-2019))
-- [GitHub repo research brief](https://github.com/USDAForestService/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
 - [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Use-permits-evaluation-content-(June-2019))
 - [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
 </details>
