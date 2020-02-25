@@ -38,7 +38,7 @@ We use automated testing to make sure that our software works as well as possibl
 
 ## Then use screen reader to test your scenarios
 1. First, determine if the USFS ACIO has a licensed screen reader available for use
-1. If not, there are a [number of screen readers](https://webaim.org/article) on the market if the USFS organization doesn't have one already, so select one that fits your budget, testing needs and just test
+1. If not, there are a [number of screen readers](https://webaim.org/projects/screenreadersurvey8/#used) on the market if the USFS organization doesn't have one already, so select one that fits your budget, testing needs and just test
    1. Here’s a [quick reference](https://webaim.org/resources/evalquickref/#screenreader) on what to look for to make the page accessible for folks using a screen reader.
 
 ## Create new issues
