@@ -10,7 +10,7 @@
 
 ## Onboarding buddy todos
 - [ ] Ensure new person signs NDA
-- [ ] Fill out a new [role issue in Ops repo](https://github.com/USDAForestService/fs-open-forest-ops) to get the new user access to Github
+- [ ] Fill out a new [role issue in fs-open-forest-platform repo](https://github.com/USDAForestService/fs-open-forest-platform) to get the new user access to Github
 - [ ] Get new user onto Slack (contact 18F Account Manager)
 - [ ] Ensure that new user can view project [Zenhub board](https://github.com/USDAForestService/fs-open-forest-platform#boards?repos=88538878)
 - [ ] If needed, add user to staging/prod admin whitelists
