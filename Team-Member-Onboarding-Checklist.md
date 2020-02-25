@@ -72,7 +72,7 @@
    - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
 - [ ] Read about past user research
-   - [ ] [Discovery Research](https://github.com/USDAForestService/fs-online-permitting/wiki/Discovery-research)
+   - [ ] [Discovery Research](https://github.com/USDAForestService/fs-open-forest/wiki/Discovery-research)
    - [ ] [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/Entry-research-(June-2017))
    - [ ] [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
    - [ ] [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
