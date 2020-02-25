@@ -41,13 +41,13 @@
 - [ ] If appropriate, get added to our Github Repository
     - [ ] [Setup your account according to our practices by completing steps 1 & 2](https://handbook.18f.gov/github/#complete-your-profile)
     - [ ] Confirm with your onboarding buddy that you have enabled two-factor authentication on Github.
-    - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/USDAForestService/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
+    - [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18F/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
     - [ ] Optionally, create a GSA access Gmail account to view our Google Drive folder, documents, and Google Calendars.
 - [ ] Ensure that you have taken the USDA AgLearn Security Training for the current fiscal year.
 
 ## 18F team member
-- [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/USDAForestService/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
+- [ ] Confirm with your onboarding buddy that you have installed [git Seekret](https://github.com/18F/laptop#want-to-install-just-git-seekret) or that you develop on a Windows machine.
     - [ ] Get added as a `fs-collaborators-partners` Github team [Step 6 of this](https://handbook.18f.gov/github/#working-with-outside-collaborators)
 - [ ] Get added to our Google Drive
 - [ ] Ensure that you have taken the GSA IT Security Training for the current fiscal year.
@@ -57,7 +57,7 @@
 ### Technical person
 - [ ] [Review our minimum definition of done for the product](https://github.com/USDAForestService/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work)
 - [ ] Read about [our site architecture](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
-- [ ] [Install Git Seekrets](https://github.com/USDAForestService/laptop#want-to-install-just-git-seekret)
+- [ ] [Install Git Seekrets](https://github.com/18F/laptop#want-to-install-just-git-seekret)
 - [ ] [Review how our CI/CD pipeline works](https://github.com/USDAForestService/fs-open-forest-platform#continuous-integration-continuous-deployment)
 - [ ] _Optional_ [Review common debugging problems](https://github.com/USDAForestService/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [ ] Depending on your ticket in the ops repo, get cloud.gov role access.
