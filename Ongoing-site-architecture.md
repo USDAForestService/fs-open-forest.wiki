@@ -1,7 +1,7 @@
 # Forest Service Permit Architecture
 ## System Diagram
 
-![An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.](https://github.com/USDAForestService/fs-online-permitting/raw/master/imgs/Open%20Forest%20ongoing%20site%20architecture%20-%20june2018.png)
+An ongoing System Diagram of the Online Permitting System. It features an angular front end and node.js api for the public facing website hosted on cloud.gov. The public facing site connects to a SUDS middlelayer service, Pay.gov, login.gov and USDA eAuth through RESTful connections.
 
 ## Public-facing Site
 The public-facing platform is comprised of two applications: an Angular user interface and a Node.js backend server. These applications are hosted on cloud.gov. To see how the cloud.gov applications are provisioned please see the [fs-cloud-migration repository](https://github.com/USDAForestService/fs-cloud-gov-migration).
