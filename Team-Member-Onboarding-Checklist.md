@@ -73,8 +73,8 @@
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
 - [ ] Read about past user research
    - [ ] [Discovery Research](https://github.com/USDAForestService/fs-open-forest/wiki/Discovery-research)
-   - [ ] [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/Entry-research-(June-2017))
-   - [ ] [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+   - [ ] [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/Entry-research-(June-2017))
+   - [ ] [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/FLREA-discovery-sprint-findings)
    - [ ] [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/18F/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
    - [ ] [Naming the Open Forest platform](https://github.com/USDAForestService/fs-online-permitting/wiki/Naming-the-ePermits-platform)
    - [ ] [Usability Testing - for Christmas Trees](https://github.com/USDAForestService/fs-open-forest-platform/tree/dev/wiki/christmas-trees/usability-testing)
