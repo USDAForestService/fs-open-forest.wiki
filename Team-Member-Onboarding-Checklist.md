@@ -34,7 +34,7 @@
 - [ ] If appropriate, join the project team's Trello
 - [ ] If appropriate, join the project team's Slack channels
 - [ ] If appropriate, add to SUDS NRM DEV
-- [ ] Learn about [our different repositories](https://github.com/18F/fs-open-forest/wiki/Repositories)
+- [ ] Learn about [our different repositories](https://github.com/USDAForestService)
 
 ## Additional tasks by organizational affiliation
 ### USFS Contractor
