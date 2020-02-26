@@ -75,7 +75,7 @@
 **June 2017** 
   - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
   - Colin conducted a discovery sprint to determine if Christmas trees could be sold under FLREA authorities. [Read 
-the results](https://github.com/USDAForestService/fs-online-permitting/wiki/FLREA-discovery-sprint-findings)
+the results](https://github.com/USDAForestService/fs-open-forest/wiki/FLREA-discovery-sprint-findings)
 
 **May 2017**
  - In order to make our solicitation documents plain language, our team took advantage of the 18F writing lab and had them review the various documents for the Christmas tree acquisition package.
