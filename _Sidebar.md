@@ -87,7 +87,7 @@
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 - [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
   - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
-- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Used-Issues-and-Templates)
+- [Special Uses Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Uses-Issues-and-Templates)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Uses-Email-Not-Received)
   - [Admin Access Not Granted](https://github.com/USDAForestService/fs-open-forest/wiki/Admin-Access-Problems)
   - [Choosing A Permit](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Choose-a-Permit)
