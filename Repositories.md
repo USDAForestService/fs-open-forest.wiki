@@ -72,7 +72,7 @@ Typically READMEs tell people what the project is about, what the project does, 
 
 ## Code-bearing repos
 * [Open Forest Special Use Middlelayer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api)
-* [US Forest Service Fork of the Web Design Standards](https://github.com/USDAForestService/fs-fork-uswds)
+* [US Forest Service Fork of the Web Design Standards](https://nciinc.github.io/fs-fork-uswds-site/)
 * [FS Cloud Migration DevOps repository](https://github.com/USDAForestService/fs-cloud-gov-migration)
 * [Private: FS Ops Repo](https://github.com/USDAForestService/fs-open-forest-ops)
 * [Archived: API schemas](https://github.com/USDAForestService/fs-permit-api-schemas)
