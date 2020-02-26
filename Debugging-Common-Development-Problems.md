@@ -16,7 +16,7 @@ If there is no available patch, look at the Snyk vulnerability report an ensure 
 If not, consider removing the dependency.
 
 ## Viewing log errors
-1. Log into the Kibana instance hosted on [cloud.gov](logs.fr.cloud.gov).
+1. Log into the Kibana instance hosted on [cloud.gov](https://login.fr.cloud.gov/login).
 2. If you know that the application error comes from a particular service (app) within Open Forest, you can filter by that application, by clicking on `Add a filter` and then in the `Fields` dropdown selecting `@cf.app`. 
 3. For the `Operators` dropdown select `is`.
 4. For the `Values` type in the app name most likely `fs-intake-api` (the production server). This will either be:
