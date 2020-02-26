@@ -18,11 +18,11 @@ A note about these "user stories." Some would call these user stories epics beca
 - [Authorities and business process for Christmas tree permits](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
 
 ## ePermit development practices
-- [Our minimum definition of done for stories](https://github.com/USDAForestService/bpa-fs-xmas-trees/blob/master/docs/QASP.md#40-performance-requirements-summary)
-- [Project architecture](https://github.com/USDAForestService/fs-online-permitting/wiki/Ongoing-site-architecture), including where the Christmas tree module will be
-- [Repository](https://github.com/USDAForestService/fs-intake-module). This repository contains the code base for the current intake module as well as the forthcoming Christmas tree module.
-- [Project Gitflow](https://github.com/USDAForestService/fs-online-permitting/wiki/Project-Gitflow) (especially important because two teams are working on forks of the same repo)
-- [Agile practices](https://github.com/USDAForestService/fs-online-permitting/wiki/Agile-principles) we require from each team
+- [Our minimum definition of done for stories](https://github.com/USDAForestService/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work)
+- [Project architecture](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture), including where the Christmas tree module will be
+- [Repository](https://github.com/USDAForestService/fs-open-forest-platform). This repository contains the code base for the current intake module as well as the forthcoming Christmas tree module.
+- [Project Gitflow](https://github.com/USDAForestService/fs-open-forest/wiki/Project-Gitflow) (especially important because two teams are working on forks of the same repo)
+- [Agile practices](https://github.com/USDAForestService/fs-open-forest/wiki/Agile-principles) we require from each team
 
 ## TTS design and research expectations
 - [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
