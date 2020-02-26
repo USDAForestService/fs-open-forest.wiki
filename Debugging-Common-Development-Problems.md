@@ -49,6 +49,7 @@ Is it operational? Are there issues?
     - [ ] Go into FS-Open-Forest-Platform-API in New Relic
     - [ ] See if there is an error type that is particularly high. FYI, Known issues include IE, authorization errors
 - [ ] Check that the deployment on master worked by looking at the CircleCi Badge[README](https://github.com/USDAForestService/fs-open-forest-platform)  (scroll down below the folders)
+
 ![image](https://user-images.githubusercontent.com/5840989/48586016-8f658d80-e8fc-11e8-8f05-cc7d0a08ebaa.png)
     - [ ] [Check the last Pull requests into master](https://github.com/18F/fs-open-forest-platform/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aclosed+base%3Amaster) to see if issues started at the same time as the issue
 
