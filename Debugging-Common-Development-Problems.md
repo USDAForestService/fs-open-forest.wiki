@@ -35,7 +35,7 @@ If not, consider removing the dependency.
 ## Christmas Tree on-call monitoring response steps
 - [ ] Check [cloud.gov](https://cloudgov.statuspage.io/#) status for issues
 Is it operational? Are there issues?
-https://cloudgov.statuspage.io/# (and subscribe for updates)
+(and subscribe for updates)
 - [ ] Check usda-forest-service org in cloud.gov
     - [ ] Go to the [dasboard](https://dashboard.fr.cloud.gov/#/)
     - [ ] Select “usda-forest-service”
