@@ -10,4 +10,4 @@ This support manual has been designed to ensure a consistent and streamlined app
 ### [Tools, Accounts and Platforms](https://github.com/USDAForestService/fs-open-forest/wiki/Tools,-Accounts-&-Platforms)
 ### [Response and Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
 ### [Navigating Open Forest](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
-### [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues)
+### [Common Issues](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
