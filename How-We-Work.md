@@ -79,7 +79,7 @@ Stories progress through these columns:
 
 # Project Gitflow and Release Management
 
-* The main repository will be the [18F/fs-open-forest-platform](https://github.com/USDAForestService/fs-open-forest-platform).
+* The main repository will be the [USDAForestService/fs-open-forest-platform](https://github.com/USDAForestService/fs-open-forest-platform).
 
 * The production deployment branch branch will be `USDAForestService/master`.
 
