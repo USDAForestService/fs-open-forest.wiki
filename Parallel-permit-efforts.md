@@ -2,7 +2,7 @@
 
 ![](https://github.com/USDAForestServiceF/fs-online-permitting/blob/master/imgs/timeline-apr-2018.png)
 
-## Please also see timelines specific to [Special Use Permits](https://github.com/USDAForestService/fs-online-permitting/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/USDAForestService/fs-online-permitting/wiki/Christmas-tree-permits).
+## Please also see timelines specific to [Special Use Permits](https://github.com/USDAForestService/fs-open-forest/wiki/Special-use-permits) and [Christmas Tree Permits](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permits).
 
 **June 2019**
 * 18F transitioned off the team
