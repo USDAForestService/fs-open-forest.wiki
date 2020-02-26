@@ -68,7 +68,7 @@ Is it operational? Are there issues?
 - [ ] View the log errors:
     - [ ] Log into [Kibana](https://logs.fr.cloud.gov/app/kibana)
     - [ ] Go to this [link](https://logs.fr.cloud.gov/goto/9984d70cde5b2f118727b387274dadbd) only once you are logged in 
-- [ ] If nothing is resolved open a new issue in the [Platform repo](https://github.com/18F/fs-open-forest-platform/issues/new)
+- [ ] If nothing is resolved open a new issue in the [Platform repo](https://github.com/USDAForestService/fs-open-forest-platform/issues/new)
 
 
 
