@@ -54,7 +54,7 @@
 * Continued work on Intake module including connect the Intake module to the Logic layer API, adding success page to the temp/outfitter guide application, and conducting user testing
 
 **June 2017**
-  - Wrapped up work with NCI on the [logic layer API](https://github.com/USDAForestService/fs-middlelayer-api) and implemented token-based authentication with NRM SUDS API
+  - Wrapped up work with NCI on the [logic layer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api) and implemented token-based authentication with NRM SUDS API
   - Recruited additional outfitters and guides for user research
   - Held discussions with NRM to integrate with Cloud.gov services
   - Flexion is still working on the [intake module](https://fs-intake-staging.app.cloud.gov/#/)
