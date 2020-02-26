@@ -54,7 +54,7 @@ Is it operational? Are there issues?
   
   - [ ] [Check the last Pull requests into master](https://github.com/USDAForestService/fs-open-forest-platform/pulls) to see if issues started at the same time as the issue
 
-    - [ ] [Check the last few deployments in circleCI](https://circleci.com/gh/18F/workflows/fs-open-forest-platform/tree/master)
+    - [ ] [Check the last few deployments in circleCI](https://circleci.com/gh/USDAForestService/fs-open-forest-platform/tree/master)
         - [ ] If red, click onto the “master / build-deploy”. Do not do anything if it says “master / nightly”
 ![image](https://user-images.githubusercontent.com/5840989/48585954-50cfd300-e8fc-11e8-84ae-45f1147ac82d.png)
 
