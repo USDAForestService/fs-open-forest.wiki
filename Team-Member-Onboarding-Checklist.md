@@ -67,7 +67,6 @@
 ### Design person
 - [ ] Review our design guidelines
    - [ ] [Design methods that TTS encourages (where appropriate)](https://methods.18f.gov/)
-   - [ ] [What we look for in usability tests](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/usability-test-quality-heuristics.pdf)
    - [ ] [Privacy guidelines for design research](https://www.gsa.gov/portal/getMediaData?mediaId=167954), particularly section 2, 4, 5 and 6
    - [ ] [18F Content Guide with content style expectations](https://content-guide.18f.gov/)
 - [ ] Take a look at our [Forest Service fork of the US Web Design System](https://nciinc.github.io/fs-fork-uswds-site/)
