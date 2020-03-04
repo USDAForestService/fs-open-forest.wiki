@@ -74,12 +74,4 @@ Typically READMEs tell people what the project is about, what the project does, 
 * [Open Forest Special Use Middlelayer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api)
 * [US Forest Service Fork of the Web Design Standards](https://nciinc.github.io/fs-fork-uswds-site/)
 * [FS Cloud Migration DevOps repository](https://github.com/USDAForestService/fs-cloud-gov-migration)
-* [Private: FS Ops Repo](https://github.com/USDAForestService/fs-open-forest-ops)
-* [Archived: API schemas](https://github.com/18F/fs-permit-api-schemas)
-* [Archived: Original Open Forest Prototype](https://github.com/18F/forest-service-prototype)
 
-## Acquisitions
-* [1. Middlelayer API - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-api)
-* [2. Special Use Application Intake - Agile BPA Task Order](https://github.com/18F/bpa-fs-epermit-intake)
-* [3. Christmas Tree Permit - Agile BPA Task Order](https://github.com/18F/bpa-fs-xmas-trees)
-* [4. ePermit scale up procurement - Request for Information](https://github.com/18F/its70-fs-epermit-scale-up)
