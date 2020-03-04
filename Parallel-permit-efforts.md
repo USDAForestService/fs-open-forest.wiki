@@ -71,7 +71,7 @@
 
 **February 2018**
 * Conducted additional research on naming options, and compiled a set of final options
-* Published an [RFI](https://github.com/18F/its70-fs-epermit-scale-up) for the Special Uses Scale-Up module
+* Published an RFI for the Special Uses Scale-Up module
 * Published [demo video](https://youtu.be/dDVN2pL9xFs)
 * Recommended long-term program staffing strategies
 * Forked the US Web Design System and adapted for ePermit standards
@@ -129,7 +129,7 @@
 **April 2017**
 
  - On Monday April 17th, the product owner, Aaron Burk and the executive sponsor, Brian Schwind flew to DC and we held stakeholder meetings with various members of the Forest Service leadership. The meetings covered  a number of topics, including DevOps, considerations for scaling the ePermit system, a project retro, themes related to SUDS modernization, how to conduct user-centered design at scale, and TIM modernization, among other things.
- - Following these meetings, we provided FS executives with a number of due outs, including [policy recommendations](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/christmas-tree-permitting-options.pdf) based on the user research we’d conducted. Many of these materials can be found in our GH [docs folder](https://github.com/18F/fs-online-permitting/tree/master/docs).
+ - Following these meetings, we provided FS executives with a number of due outs, including policy recommendations based on the user research we’d conducted. Many of these materials can be found in our GH [docs folder](https://github.com/18F/fs-online-permitting/tree/master/docs).
 
 **March 2017**
  - We explored alternative hosting options including that in the Virutal Data Center (VDC) at the Forest Service Office of the Chief Information Officer (OCIO) . 
