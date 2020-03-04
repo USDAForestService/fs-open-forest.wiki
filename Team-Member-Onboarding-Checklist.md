@@ -27,7 +27,6 @@
 - [ ] Read the [wiki homepage](https://github.com/USDAForestService/fs-open-forest/wiki) and depending on your role, read more about the project
 - [ ]  Read about [how we work](https://github.com/USDAForestService/fs-open-forest/wiki/How-we-work)
 - [ ] [Learn about getting access to the (staging) site](https://github.com/USDAForestService/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
-- [ ] Ensure that you have a ticket created for appropriate levels of site access in the [Ops Repo](https://github.com/USDAForestService/fs-open-forest-ops)
 - [ ] Add [the Zenhub chrome extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd?hl=en-US) to view our [development board](https://github.com/USDAForestService/fs-open-forest-platform#boards?repos=88538878)
 - [ ] [Review our agile practices](https://github.com/USDAForestService/fs-open-forest/wiki/Agile-principles)
 - [ ] [Review our project roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
