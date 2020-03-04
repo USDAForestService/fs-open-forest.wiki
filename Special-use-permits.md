@@ -80,7 +80,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
  
  - Our user researcher introduced the Flexion team to the research participants we’d recruited, and shortly afterward the Flexion team started conducting [user research](https://github.com/flexion/fs-intake-module/wiki) on the beta.
  
- - For the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. 
+ - For the [middle layer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. 
  
  - Our team began working with the FS comms team to make sure ePermit is visually consistent with the rest of FS website.
  
