@@ -75,12 +75,12 @@
  - Colin provided Flexion with a list of questions to create a “wizard” for the beginning of the permitting experience.  
 
 **April 2017**
- - We awarded the [intake module](https://github.com/USDAForestService/fs-permit-platform) task order in the first week of April.
+ - We awarded the intake module task order in the first week of April.
 On April 5th, we awarded the intake module to Flexion, and we held the task order kickoff on 4/17. Flexion has started delivering code on the [application intake module](https://github.com/flexion/fs-intake-module). 
  
- - Our user researcher introduced the Flexion team to the research participants we’d recruited, and shortly afterward the Flexion team started conducting [user research](https://github.com/flexion/fs-intake-module/wiki) on the beta.You can see the work that Flexion has done so far [here](https://fs-intake-staging.app.cloud.gov/#/) and the beta it’s staged on at cloud.gov.
+ - Our user researcher introduced the Flexion team to the research participants we’d recruited, and shortly afterward the Flexion team started conducting [user research](https://github.com/flexion/fs-intake-module/wiki) on the beta.
  
- - For the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. The outcome of this test can be found [here](https://github.com/USDAForestService/fs-middlelayer-api/tree/master/docs). 
+ - For the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api), our developers ran a documentation test to see if folks outside the project could understand the necessary steps to run the API being built. 
  
  - Our team began working with the FS comms team to make sure ePermit is visually consistent with the rest of FS website.
  
