@@ -90,7 +90,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
  - At the beginning of March, we began evaluating written proposals from vendors and held oral interviews for the intake module. 
 
 **February 2017**
- - We awarded the [middle layer API](https://github.com/USDAForestService/fs-middlelayer-api) task order in the first week of February and began work on the middle layer API to allow data submitted through the future intake to be submitted to SUDS. 
+ - We awarded the [middle layer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api) task order in the first week of February and began work on the middle layer API to allow data submitted through the future intake to be submitted to SUDS. 
  - The [second module](https://github.com/USDAForestService/bpa-fs-epermit-intake) solicitation was posted publicly on February 15th.
 
 **January 2017**
