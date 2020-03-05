@@ -120,7 +120,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
 **August 2016**
 We held a two-day workshop in Everett, WA with the Mt. Baker-Snoqualmie Forest and regional forest staff to get a better understanding of their process and current pain points. 
   - The [workshop readout](https://github.com/18F/forest-service-prototype/blob/develop/docs/special-uses-read-out.pdf) details what we did, what we learned, and our next steps.
-  - Here is the [journey map](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/outfitters-journey-map.png) that came out of the workshop.
+  - Here is the journey map that came out of the workshop.
 
 
 
