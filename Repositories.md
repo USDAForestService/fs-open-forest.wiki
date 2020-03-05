@@ -42,25 +42,6 @@ Proposed work is reviewed and prioritized by the product owner. PRs need to be r
 
 Issues completed by PR can be moved into 'done' column on the Zen Hub board.
 
-## [fs-open-forest-ops](https://github.com/USDAForestService/fs-open-forest-ops)
-**Who it seves:**
-Technical personnel on the Open Forest delivery team responsible for ongoing software development and security operations on the Open Forest platform. 
-
-**Why we have it:** 
-So that staff and vendor engineers on the project can easily find the information on creating and deleting necessary accounts and infrastructure used to access the different applications and coding environments. 
-
-**What it contains:**
-Instructions for engineers with different roles and admin rights to access the various applications and coding environments. 
-
-**How it’s maintained:**
-The Open Forest engineers and Product Manager share responsibility for ensuring that this content stays up to date. Engineers and/or the PM updates the repo whenever there is a change in process and also audit the content quarterly to ensure that it reflects current practices. 
-
-**Criteria for adding content here:**
-* Content is specific to engineer access and authorization
-* Content would pose a security risk were it made public
-
-**Making changes and submitting a pull request (PR):**
-Team members can propose changes to the repo by creating a new branch and submitting a pull request. PRs need to be reviewed and approved by another engineer or the Product Manager. After approved, the reviewer can merge the PR into the Master branch. 
 
 ## What content goes in a README vs. a wiki 
 
