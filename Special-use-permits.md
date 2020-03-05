@@ -105,7 +105,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
 
 **November 2016** 
  - Our 18F and TTS staff further polished the prototype after the initial rounds of feedback from users. 
- - In November, we finalized the documents for our middle layer API procurement to build a technical connection to SUDS and began working with our contracting officers in order to get our [Request for Quotation posted](https://github.com/USDAForestService/bpa-fs-epermit-api) publicly. 
+ - In November, we finalized the documents for our middle layer API procurement to build a technical connection to SUDS and began working with our contracting officers in order to get our Request for Quotation posted publicly. 
  - We held additional outfitters and guide interviews to better understand the needs and expectations of the commercial permitting process (also using the prototype that we built). 
 
 **October 2016**
