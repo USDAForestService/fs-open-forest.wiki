@@ -73,7 +73,7 @@
 * Developed materials for the vendor in preparation for the kickoff of the Christmas tree module
 
 **June 2017** 
-  - Posted the [RFQ](https://github.com/18F/bpa-fs-xmas-trees) for the Christmas tree module
+  - Posted the RFQ for the Christmas tree module
   - Colin conducted a discovery sprint to determine if Christmas trees could be sold under FLREA authorities. [Read 
 the results](https://github.com/USDAForestService/fs-open-forest/wiki/FLREA-discovery-sprint-findings)
 
@@ -114,7 +114,7 @@ We then developed a proposed strategy of how to conduct a pilot Christmas Tree P
 **August 2016**
 After project kickoff, we hosted a two-day workshop in Ft. Collins, CO with the pilot forests: Shoshone National Forest, Mount Hood National Forest, Flathead National Forest, and Arapaho & Roosevelt National Forests. 
 
-   - This was to get a better understanding of the process in these forests and to listen to staff who are working directly with the public, which the [workshop readout](https://github.com/USDAForestService/forest-service-prototype/blob/develop/docs/christmas-tree-read-out.pdf) details further.
+   - This was to get a better understanding of the process in these forests and to listen to staff who are working directly with the public, which the [workshop readout](https://github.com/18F/forest-service-prototype/blob/master/docs/christmas-tree-read-out.pdf) details further.
 
 
 
