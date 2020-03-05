@@ -57,7 +57,7 @@
   - Wrapped up work with NCI on the [logic layer API](https://github.com/USDAForestService/fs-open-forest-middlelayer-api) and implemented token-based authentication with NRM SUDS API
   - Recruited additional outfitters and guides for user research
   - Held discussions with NRM to integrate with Cloud.gov services
-  - Flexion is still working on the [intake module](https://fs-intake-staging.app.cloud.gov/#/)
+  - Flexion is still working on the intake module
      - Their code can be found [here](https://github.com/18F/fs-permit-platform)
      - They’ve added the temporary outfitters and guide form
      - Updated the question wizard
