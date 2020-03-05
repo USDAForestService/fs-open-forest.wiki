@@ -89,9 +89,6 @@ A summary of the Cloud.gov roles is below, more information can be found in the 
 - `platform-staging`: open-forest-platform-frontend-staging, open-forest-platform-api-staging
 - `platform-dev`: open-forest-platform-frontend-dev, open-forest-platform-api-dev
 
-#### Current Roles
-[Google Sheet](https://docs.google.com/spreadsheets/d/18aK0OZKAmbGA6X1ySCI5nZI0d6NyjhpvU6LfE9RnGAI/edit?usp=sharing)
-
 ### Environments
 We maintain 3 environments for each application within Cloud.gov.
 
