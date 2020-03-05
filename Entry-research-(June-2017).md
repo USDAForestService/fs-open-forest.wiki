@@ -58,7 +58,6 @@ We observed what they did, asked follow-up questions and affinity mapped our obs
   - "Passes and Permits" pages on forest websites (https://www.fs.usda.gov/main/mbs/passes-permits)
   - "Event and Commercial Use" pages on forest websites for special use permits (https://www.fs.usda.gov/main/mbs/passes-permits)
   - "Recreation Passes" and "Other Permits" pages on forest service websites for Christmas tree permits (https://www.fs.usda.gov/main/mbs/passes-permits)
-  - Christmas tree permitting-specific pages on forest websites (https://www.fs.usda.gov/detail/mbs/passes-permits/forestproducts/?cid=fseprd500154)
   - National passes and permits page (https://www.fs.fed.us/visit/passes-permits)
  
 
