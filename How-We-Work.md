@@ -11,7 +11,7 @@ As a reminder, these are the principles that guide our work:
 
 We’ve divided our summary into three main sections — parallel permit efforts, special-use permits, and Christmas tree permits — to provide a clearer, high-level view of the work we completed for each thread.
 
-We hope that you find these updates useful; our intent is to highlight how our processes prioritize our users’ needs. We welcome your feedback on how future communication can be [improved.](https://goo.gl/forms/UUNoefP71rJkh3Vr2)  
+We hope that you find these updates useful; our intent is to highlight how our processes prioritize our users’ needs. We welcome your feedback on how future communication can be improved.
 
 # Agile Practices
 
