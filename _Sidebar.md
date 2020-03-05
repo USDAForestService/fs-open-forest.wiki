@@ -3,7 +3,6 @@
 <br>
 
 - [Executive Summary](https://github.com/USDAForestService/fs-open-forest/wiki)
-- [Short Term Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/Short-term-roadmap)
 </details>
 
 <details>
