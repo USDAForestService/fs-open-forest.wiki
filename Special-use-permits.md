@@ -84,7 +84,7 @@ On April 5th, we awarded the intake module to Flexion, and we held the task orde
  
  - Our team began working with the FS comms team to make sure ePermit is visually consistent with the rest of FS website.
  
- - Finally, with Flexion, we began our user research and [design reviews] (https://github.com/flexion/fs-intake-module#boards?repos=88649019).
+ - Finally, with Flexion, we began our user research and [design reviews](https://github.com/flexion/fs-intake-module#boards?repos=88649019).
  
 **March 2017**
  - At the beginning of March, we began evaluating written proposals from vendors and held oral interviews for the intake module. 
