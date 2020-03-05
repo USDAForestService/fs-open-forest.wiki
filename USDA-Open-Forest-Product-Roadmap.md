@@ -30,7 +30,7 @@
 | [Extend the Open Forest Platform and Applications](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-on-board-additional-forests)  | Not currently planned could be future consideration  |
 | [SUDS Redesign Integration](https://github.com/USDAForestService/fs-permit-platform/wiki/USDA-Open-Forest-Product-Roadmap#release-suds-redesign-integration) | Not currently planned could be future consideration  |
 
-###  [**Approved Open Forest Architecture**](https://github.com/USDAForestService/fs-online-permitting/wiki/Ongoing-site-architecture)
+###  [**Approved Open Forest Architecture**](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
 ***
 
 # **Release: Middle Layer API**
