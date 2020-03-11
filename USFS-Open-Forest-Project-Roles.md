@@ -4,7 +4,6 @@
 | Technical  Sponsor for National Forest System | Brian Schwind | Overall executive oversight of the project |
 | System Sponsor for ACIO | Zahid Chaudhry | Overall executive oversight of development team |
 | Product Manager | Aaron Burk  | Day to day project management of the platform |
-| Product Owner| Amber Sprinkle | Coordinates with forests and other USDA stakeholders, to ensure successful product rollout |
 | Scrum Master | Eric Carlson  | The project remains on-schedule and removing any project roadblocks |
 | Developer | Michael Laney  | Coding |
 | Developer  | Brian Davidson | Coding |
