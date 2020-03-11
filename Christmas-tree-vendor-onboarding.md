@@ -9,7 +9,6 @@
 
 ### User stories and other requirements
 A note about these "user stories." Some would call these user stories epics because many would be hard to complete in a sprint. We hope you'll start with stories and break them down further into stories achievable within a sprint.
-- [User stories for this module](https://github.com/18F/bpa-fs-xmas-trees/blob/master/docs/RFQ.md)
 
 ### Background
 - [Timeline of work on Christmas tree permitting up to this point](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permits)
