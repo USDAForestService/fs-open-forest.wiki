@@ -16,8 +16,6 @@
 
 - [ ] [Review our agile practices](https://github.com/USDAForestService/fs-open-forest/wiki/Agile-principles)
 
-- [ ] [Review our project roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-18F-Project-Roles)
-
 - [ ] Ensure can view and merge pull requests without help
 
 - [ ] Added to Open Forest Teams Channel (contact eric.carlson@usda.gov)
