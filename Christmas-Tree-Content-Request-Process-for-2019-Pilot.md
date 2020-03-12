@@ -4,4 +4,4 @@ From there, the Christmas Tree PO, will determine level of importance and whethe
 
 If so, they will create an [issue on the platform repository](https://github.com/USDAForestService/fs-open-forest-platform/issues/new).
 
-The Christmas Tree Product Owner will then prioritize the issue among other product issues, and will either create a pull request themselves, or wait until another member of the product team can make the changes [per these instructions](https://github.com/USDAForestService/fs-open-forest-platform/blob/dev/docs/christmas-trees/content/markdown-files.md).
+The Christmas Tree Product Owner will then prioritize the issue among other product issues, and will either create a pull request themselves, or wait until another member of the product team can make the changes per [these instructions](https://github.com/USDAForestService/fs-open-forest-platform/blob/dev/docs/christmas-trees/content/markdown-files.md).
