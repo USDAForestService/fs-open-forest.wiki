@@ -35,8 +35,6 @@ When the user is ready to buy a permit, they will need to click on the “Buy Pe
 
 After clicking on the "Buy Permit" button the user will be taken to the first page that allows them to put in the "Permit Holder" information. They will be asked how many Christmas trees they want to cut down, their name, and email address and they will be asked to check a box for acknowledgement that Open Forest will collect and store the information they entered.
 
-[PermitFormExample](https://code.fs.usda.gov/NFS/Open-Forest-Program/blob/master/imgs/permitFormExample.png)
-
 The next page will take the user to the Rules and Guidelines for their chosen forest listed out again. The user will have to acknowledge that they have read and agree to uphold these rules before they can move to the next step. There are rules on this page that are specific to the permit, and rules that are specific to Christmas tree cutting.
 
 The next step it to "Continue to Checkout", which will take the user out of Open Forest and into Pay.gov. It will ask the user how they want to pay and then prompt them to enter and confirm all their payment information. Once their payment is submitted, the user will be directed back to the Open Forest "Christmas tree permit order confirmation" page.
