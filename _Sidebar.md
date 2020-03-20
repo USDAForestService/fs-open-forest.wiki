@@ -58,7 +58,7 @@
 - [Entry points to ePermit (June 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/Entry-research-(June-2017))
 - [FLREA discovery sprint (July 2017)](https://github.com/USDAForestService/fs-open-forest/wiki/FLREA-discovery-sprint-findings)
 - [Law Enforcement Officer discovery sprint findings (December 2017)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/LEO%20discovery%20report_FINAL_12.21.17.pdf)
-- [Naming the Open Forest platform](https://github.com/USDAForestService/fs-open-forest/wiki/Naming-the-ePermits-platform)
+- [Naming the Open Forest platform](https://github.com/USDAForestService/fs-open-forest/wiki/Naming-the-Open-Forest-Platform)
 - [GitHub repo research brief](https://github.com/USDAForestService/fs-open-forest/wiki/GitHub-repo-research-brief---June-2019)
 - [Usability Testing - for Christmas Trees](https://github.com/USDAForestService/fs-open-forest-platform/tree/dev/docs/christmas-trees/usability-testing)
 - [Usability Testing - Special Uses (Non-Commercial and Outfitters modules)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
