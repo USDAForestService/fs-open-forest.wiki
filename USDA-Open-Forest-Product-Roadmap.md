@@ -116,7 +116,8 @@
 ## **Key Activities**
 * Completion of minimum viable product
 * On-board pilot users for testing
-## Status: [**Complete**](https://github.com/USDAForestService/fs-permit-platform/pulls#reports?report=release&release=5b5a5745ad2362721e25edce)
+## Status: **Complete**
+
 # **Release: Add 8 Christmas Tree Pilot Forests in Region 6**
 ***
 ## **Goals**
