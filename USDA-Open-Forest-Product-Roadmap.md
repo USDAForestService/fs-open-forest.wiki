@@ -27,7 +27,7 @@
 | [MBS NF Special Uses in Production](#mbs-nf-special-uses-in-production)  | Complete  |
 | [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | In Progress  |
 | [Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)](#prototype-the-forest-scale-up-experience-includes-integration-of-gifford-pinchot-permits)  | Not currently planned could be future consideration  |
-| [Extend the Open Forest Platform and Applications](#extend-the-open-forest-platform-and-applications)  | Not currently planned could be future consideration  |
+| [Extend the Open Forest Platform and Applications](#release-extend-the-open-forest-platform-and-applications)  | Not currently planned could be future consideration  |
 | [SUDS Redesign Integration](#release-suds-redesign-integration) | Not currently planned could be future consideration  |
 
 ###  [**Approved Open Forest Architecture**](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
