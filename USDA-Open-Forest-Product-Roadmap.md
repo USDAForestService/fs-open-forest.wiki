@@ -22,7 +22,8 @@
 | [Christmas Tree Module](#release-christmas-tree-module)  | Complete  |
 | [MBS NF Special Uses in Beta](#release-mbs-nf-special-uses-in-beta)  | [ Complete ](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a569dad2362721e25eda8)  |
 | [Christmas Trees in Pilot](#release-christmas-trees-in-pilot)  | [ Complete ](https://github.com/USDAForestService/fs-permit-platform#reports?report=release&release=5b5a5745ad2362721e25edce)  |
-| Add 9 additional Christmas Tree Pilots Forests in Region 6   | **Complete**
+| [Add 8 additional Christmas Tree Pilots Forests in Region 6](#release-add-8-christmas-tree-pilot-forests-in-region-6)
+   | **Complete**
 | [Establish Special Use Permit Authentication](#release-mbs-nf-special-uses-in-production)  | Complete  |
 | [MBS NF Special Uses in Production](#mbs-nf-special-uses-in-production)  | Complete  |
 | [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | In Progress  |
