@@ -5,7 +5,7 @@
 | System Sponsor for ACIO | Zahid Chaudhry | Overall executive oversight of development team |
 | Product Manager | Aaron Burk  | Day to day project management of the platform |
 | Scrum Master | Eric Carlson  | The project remains on-schedule and removing any project roadblocks |
-| Product Owner | Vacant | |
+| Product Owner | Vacant |Plan Sprints, Manage and prioritize the backlog, approe work |
 | Developer | Michael Laney  | Coding |
 | Developer  | Brian Davidson | Coding |
 | Assistant Information Security Officer | Jonathan Lerner   | The platform retains an ATO |
