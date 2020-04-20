@@ -11,5 +11,3 @@ The Open Forest Product Manager facilitates an annual gap analysis to ensure tha
 * Prioritize scenarios with the lowest scores.
 * For each priority scenario, write down the tasks that the team needs to complete in order to ensure that they can meet the success criteria. 
 * Develop a plan for completing these tasks. 
-
-You can find a template for this activity here.  
