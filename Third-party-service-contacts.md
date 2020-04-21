@@ -64,7 +64,7 @@ Forest Service contacts who’ve helped in the past:
 * Slack: @smahmud
 
 
-# USDA eAuth
+# USDA ICAM/eAuth
 **Shadat Mahmud**
 * shadat.mahmud@usda.gov
 * Slack: @smahmud
@@ -78,6 +78,10 @@ Forest Service contacts who’ve helped in the past:
 
 **Mark Rosbrook**
 * mark.rosbrook@usda.gov
+
+**eAuth Service Desk**
+* POC: Erica Hoppe
+* SM.OCIO.ICAM.Services@usda.gov
 
 # USDA Network (i.e. SUDS Database Connectivity)
 **Matt Reiss**
