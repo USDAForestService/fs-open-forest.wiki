@@ -6,11 +6,13 @@ Open Forest is integrated with a number of third-party services. Here's who you 
 ## Cloud.gov
 * Email cloud-gov-support@gsa.gov. Cloud.gov provides support during business hours for U.S. East and West Coasts. They don’t guarantee support outside those hours. 
 
-# Snyk
-* Snyk does not have a customer support phone number or email, but you can head to snyk.io and live chat with someone or submit a help ticket here: https://support.snyk.io/hc/en-us/requests/new
+# SonarQube
+**Abdul Qureshi**
+* abdul.qureshi@usda.gov
 
-# CircleCI 
-* https://support.circleci.com/hc/en-us
+# Jenkins 
+**Abdul Qureshi**
+* abdul.qureshi@usda.gov
 
 # Pay.gov
 Forest Service contacts who’ve helped in the past: 
