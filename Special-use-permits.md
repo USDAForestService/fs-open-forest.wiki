@@ -1,5 +1,6 @@
 **December 2019**
 * Successful implementation of Non Commercial Group use and Temporary Outfitter Guide at the Mt. Baker Snoqualmie
+
 **November 2019**
 * Approval to use Login.gov received from USDA
 
