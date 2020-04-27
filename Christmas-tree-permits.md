@@ -1,5 +1,5 @@
 **January**
-* The Open Forest on-line Christmas Tree pilot was successfully implemented on thirteen National Forests in 2019. 
+* The Open Forest on-line Christmas Tree pilot was successfully implemented on thirteen National Forests in 2019. See the following for summary report. docs/2019 Christmas Season Retrospective Open Forest.pdf
 
 **November 2019**
 * Nine additional Forests all in the Pacific Northwest Region (Region 6) were added to the Open Forest on-line Christmas tree pilot effort
