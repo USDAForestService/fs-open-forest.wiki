@@ -1,3 +1,6 @@
+**November 2019**
+* Nine additional Forests all in the Pacific Northwest Region (Region 6) were added to the Open Forest On-line Christmas tree pilot effort
+
 **June 2019**
 * Research on customer feedback tooling
 * Began planning for the next phase of the pilot to scale to all forests in Region 6
