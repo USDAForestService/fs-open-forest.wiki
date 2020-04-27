@@ -1,3 +1,6 @@
+**November 2019**
+* Approval to use Login.gov received from USDA
+
 **June 2019**
 * Usability testing with special use applicants
 
