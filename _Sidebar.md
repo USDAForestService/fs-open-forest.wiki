@@ -48,7 +48,7 @@
 - [Stakeholder engagement planning](https://github.com/USDAForestService/fs-open-forest/wiki/Stakeholder-engagement-planning)
 - [18F//FS Transition Plan](https://github.com/USDAForestService/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
 </details>
-
+- [Proposed Open Forest Scale-up]
 
 <details>
 <summary><strong>User Research</strong></summary>
