@@ -6,7 +6,7 @@ Completed Milestones: 1) Middle Layer API that handles communication between the
 
 Planned Milestones: 4) Put Special Use permits module into production with single pilot forest; 5) Put Christmas Tree permits module into production with four pilot forests; 6) Special Uses scale-up - build out infrastructure to support onboarding of additional forests
 
-This [Modules deck](https://github.com/USDAForestService/fs-online-permitting/blob/master/docs/modules.pdf) includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
+This [Modules deck](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/modules.pdf) includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
 
 ## Dimensions of Scaling
 ![Dimensions of Scaling: More features modules; More forests; More permit types](https://user-images.githubusercontent.com/8389648/35126530-ac890b12-fc62-11e7-9015-c03758d25197.png)
