@@ -4,7 +4,7 @@ Breaking the system into modules (described as Milestones in the graphics below)
 
 Completed Milestones: 1) Middle Layer API that handles communication between the development site and Forest Service backend systems; 2) Intake module for Special Use permits - design and development for single-forest pilot; 3) Christmas Tree module - design and development for four-forest pilot
 
-Planned Milestones: 4) Put Special Use permits module into production with single pilot forest; 5) Put Christmas Tree permits module into production with four pilot forests; 6) Special Uses scale-up - build out infrastructure to support onboarding of additional forests
+![Planned Milestones: 4) Put Special Use permits module into production with single pilot forest; 5) Put Christmas Tree permits module into production with four pilot forests; 6) Special Uses scale-up - build out infrastructure to support onboarding of additional forests](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/planned-milestones.png)
 
 This [Modules deck](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/modules.pdf) includes a set of possible modules to follow the planned milestones. The Forest Service will consider the best strategy for additional scaling, weighing the distinct benefits, costs, and dependencies represented by each dimension of scaling.
 
