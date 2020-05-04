@@ -73,8 +73,7 @@ Stories progress through these columns:
 * What’s it for?: Identifying the sprint in which the team has committed to completing the task
 * Who adds it?: Scrum Master or Product Owner
 * When?: During sprint planning 
-### Product owner approved - Consider adding this as a label? 
-### MBS and MBS in production - Define and/or consider deleting? 
+
 
 
 # Project Gitflow and Release Management
