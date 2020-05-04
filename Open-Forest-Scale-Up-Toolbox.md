@@ -1,1 +1,0 @@
-** The Open Forest Pilot has created  opportunity for USFS Programs to begin scaling-up On-line permitting**
