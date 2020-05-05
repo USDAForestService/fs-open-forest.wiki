@@ -45,8 +45,8 @@
 - [Special use permits](https://github.com/USDAForestService/fs-open-forest/wiki/Special-use-permits)
 - [Christmas tree permits](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permits)
   - [Christmas tree vendor onboarding](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-vendor-onboarding)
-- [Stakeholder engagement planning](https://github.com/USDAForestService/fs-open-forest/wiki/Stakeholder-engagement-planning)
 - [Open Forest in The News](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-in-The-News)
+- [Stakeholder engagement planning](https://github.com/USDAForestService/fs-open-forest/wiki/Stakeholder-engagement-planning)
 - [18F//FS Transition Plan](https://github.com/USDAForestService/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
 </details>
 
