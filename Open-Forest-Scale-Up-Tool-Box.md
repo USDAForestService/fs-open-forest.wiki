@@ -16,7 +16,7 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 
 # Investment Level/Open Forest System
 - [Open Forest Implementation Charter Framework](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/10.11.19%20Open%20Forest%20Implementation%20Framework_updated_4_17_20.pdf)
-- [Roadmap to permit product report example](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForest_ProductRoadmapReport_v2.pptx)
+- [Roadmap to permit product report example](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForest_ProductRoadmapReport_v2.pdf)
 
 # Permit type/workflow
 - [Proposed Open Foret Scale-up Survey](https://qtrial2018q1az1.az1.qualtrics.com/jfe/preview/SV_0HZtxoZI8iC7zKd?Q_CHL=preview)
