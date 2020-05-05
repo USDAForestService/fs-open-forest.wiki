@@ -12,4 +12,5 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 # Investment Level/Open Forest System
 
 # Permit type/workflow
+[Forest Survey to determine readiness for scale-up](ePermits Forest survey_Brief_5_14_18_ver2.docx)
 
