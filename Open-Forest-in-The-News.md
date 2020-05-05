@@ -7,6 +7,6 @@ Open Forest has been featured as an exemplary effort in relation to implementing
 - [Federal Times](https://www.federaltimes.com/it-networks/2018/11/21/forest-service-launches-online-christmas-tree-permit-tool/)
 - [Chi Hacknight](https://chihacknight.org/events/2019/04/23/18f-tts)
 - [Panel at OSCON 2019](https://conferences.oreilly.com/oscon/oscon-or-2019/public/schedule/detail/76121)
-- [KNDO Yakima news](https://www.nbcrightnow.com/news/christmas-tree-permits-now-available-for-the-umatilla-national-forest/article_42b565a6-0a65-11ea-ae2d-97aeb67e671f.html
-)
-
+- [KNDO Yakima news](https://www.nbcrightnow.com/news/christmas-tree-permits-now-available-for-the-umatilla-national-forest/article_42b565a6-0a65-11ea-ae2d-97aeb67e671f.html)
+- [Hermiston Herald](https://www.hermistonherald.com/news/state/umatilla-national-forest-will-offer-permits-for-trees-online/article_8d1e0fa8-04df-5021-9855-7a306999cbb3.html)[Mail Tribune Online](https://mailtribune.com/outdoors/christmas-tree-permits-online)
+- [Mail Tribune Online](https://mailtribune.com/outdoors/christmas-tree-permits-online)
