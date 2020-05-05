@@ -1,6 +1,6 @@
 # Enterprise/USFS-Wide
 
-# Investmnet Level
+# Investment Level
 
 # Permit type/workflow
 
