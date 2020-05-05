@@ -1,9 +1,9 @@
-# All the content here
+This page is for all instances of Open Forest that have appeared in the news or at events.
 
-- 18F blog - One agency’s investments in open source mean others benefit
-- 18F blog - Forest Service: Six months in, checking our assumptions
-- 18F blog - Buying Christmas tree permits online with Open Forest
-- FedScoop
-- Federal Times
+- [18F blog - One agency’s investments in open source mean others benefit](https://18f.gsa.gov/2017/03/15/one-agencys-investments-open-source-mean-others-benefit/)
+- [18F blog - Forest Service: Six months in, checking our assumptions](https://18f.gsa.gov/2017/09/08/forest-service-six-month-check/)
+- [18F blog - Buying Christmas tree permits online with Open Forest](https://18f.gsa.gov/2019/02/12/open-forest-launch-post/)
+- [FedScoop](https://www.fedscoop.com/u-s-forest-service-18f-christmas-tree-website/)
+- [Federal Times](https://www.federaltimes.com/it-networks/2018/11/21/forest-service-launches-online-christmas-tree-permit-tool/)
 - [Chi Hacknight](https://chihacknight.org/events/2019/04/23/18f-tts)
-- Panel at OSCON 2019
+- [Panel at OSCON 2019](https://conferences.oreilly.com/oscon/oscon-or-2019/public/schedule/detail/76121)
