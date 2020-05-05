@@ -9,7 +9,10 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 
 # Enterprise/USFS-Wide
 
-- [Aaron's link example](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/2019%20Christmas%20Season%20Retrospective%20Open%20Forest.pdf)
+- [Capability Planning Aligning Business with Outcomes](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/NFS_CapabilityPlanning_V5.pptx)
+- [Identifying Capability Gaps](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestCapabilityGaps.pptx)
+- [Business Capabilities and Delivering Value](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestPlanning_April2019v1.pptx)
+
 
 # Investment Level/Open Forest System
 - [Open Forest Implementation Charter Framework](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/10.11.19%20Open%20Forest%20Implementation%20Framework_updated_4_17_20.pdf)
