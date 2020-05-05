@@ -23,3 +23,4 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 - [Open Forest Pilot Scale-up Survey (Special-Use and Christmas Tree)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%20proposed%20scale%20up%20survey.pdf)
 
 # Staffing
+- [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.docx)
