@@ -49,7 +49,12 @@
 - [18F//FS Transition Plan](https://github.com/USDAForestService/fs-open-forest/wiki/18F----Forest-Service:-Open-Forest-Transition-Plan)
 </details>
 
+<details>
+<summary><strong>Open Forest Scale Up Tool Box</strong></summary>
+<br>
+
 - [Open Forest Scale Up Tool Box](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-Scale-Up-Tool-Box)
+</details>
 
 <details>
 <summary><strong>User Research</strong></summary>
