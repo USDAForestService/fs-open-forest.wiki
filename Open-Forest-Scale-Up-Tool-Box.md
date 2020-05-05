@@ -9,9 +9,9 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 
 # Enterprise/USFS-Wide
 
-- [Capability Planning Aligning Business with Outcomes](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/NFS_CapabilityPlanning_V5.pptx)
-- [Identifying Capability Gaps](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestCapabilityGaps.pptx)
-- [Business Capabilities and Delivering Value](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestPlanning_April2019v1.pptx)
+- [Capability Planning Aligning Business with Outcomes](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/NFS_CapabilityPlanning_V5.pdf)
+- [Identifying Capability Gaps](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestCapabilityGaps.pdf)
+- [Business Capabilities and Delivering Value](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForestPlanning_April2019v1.pdf)
 
 
 # Investment Level/Open Forest System
