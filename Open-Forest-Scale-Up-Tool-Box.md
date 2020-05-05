@@ -1,4 +1,5 @@
 Open Forest is a pilot effort that was initiated by Forest Service National Forest System Leadership.  As the pilot has progressed and expanded there have been discussions related to how Open Forest might be implemented at an enterprise or USFS wide scale.  As a result of these discussions there have been several proposals at many different levels. The documents linked below are from a variety of sources that have been involved in those discussions.  The authors range fromm the Open Forest Team, GSA's 18F who is a key federal partner in developing he pilot, and the USFS Chief information office Enterprise Architecture Team.  
+![](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/scaling_openforest.jpg)
 
 The intent of the tool box is provide executive and program management level staff information they may find useful in a scale-up effort.  The Enterprise/USFS-Wide information is most suitable for senior executive level, Investment Level/Open Forest System is best suited for senior executive and program manager level staff, and Permit type/workflow information is best suited for program management staff.
 
