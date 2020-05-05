@@ -19,8 +19,8 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 - [Roadmap to permit product report example](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/OpenForest_ProductRoadmapReport_v2.pdf)
 
 # Permit type/workflow
-- [Proposed Open Foret Scale-up Survey](https://qtrial2018q1az1.az1.qualtrics.com/jfe/preview/SV_0HZtxoZI8iC7zKd?Q_CHL=preview)
-- [Open Forest Pilot Scale-up Survey (Special-Use and Christmas Tree)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%20proposed%20scale%20up%20survey.pdf)
+- [Proposed Open Foret Scale-up Survey Sample](https://qtrial2018q1az1.az1.qualtrics.com/jfe/preview/SV_0HZtxoZI8iC7zKd?Q_CHL=preview)
+- [Open Forest Pilot Scale-up Survey Document (Special-Use and Christmas Tree)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%20proposed%20scale%20up%20survey.pdf)
 - [Example of Epics/ high level user stories for future special contract/development](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Potential%20User%20stories.pdf)
 
 # Staffing
