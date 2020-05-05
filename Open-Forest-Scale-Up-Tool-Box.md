@@ -26,4 +26,4 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 # Staffing
 - [Product Manager](https://agile-labor-categories.18f.gov/positions/product-manager/)
 - [Product Owner](https://18f.gsa.gov/partnership-principles/#partnering-with-an-empowered-product-owner)
-- [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.docx)
+- [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.pdf)
