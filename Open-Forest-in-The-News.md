@@ -1,4 +1,4 @@
-This page is for all instances of Open Forest that have appeared in the news or at events.
+Open Forest has been featured and exemplary effort in relation implementing best practices of the USDA Centers of excellence and the Federal Digital Strategy.  The links below highlight those efforts.
 
 - [18F blog - One agency’s investments in open source mean others benefit](https://18f.gsa.gov/2017/03/15/one-agencys-investments-open-source-mean-others-benefit/)
 - [18F blog - Forest Service: Six months in, checking our assumptions](https://18f.gsa.gov/2017/09/08/forest-service-six-month-check/)
