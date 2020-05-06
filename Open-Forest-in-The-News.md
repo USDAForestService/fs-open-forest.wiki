@@ -11,3 +11,4 @@ Open Forest has been featured as a stand-out example of the USDA's Centers of Ex
 - [Hermiston Herald](https://www.hermistonherald.com/news/state/umatilla-national-forest-will-offer-permits-for-trees-online/article_8d1e0fa8-04df-5021-9855-7a306999cbb3.html)
 - [Mail Tribune Online](https://mailtribune.com/outdoors/christmas-tree-permits-online)
 - [Loveland Reporter-Herald](https://www.reporterherald.com/2019/11/05/online-permits-available-for-christmas-trees-from-the-arapaho-and-roosevelt-national-forests/)
+[ Trending on Twitter](https://twitter.com/SocialSoup/status/1138136449461739520)
