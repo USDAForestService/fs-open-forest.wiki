@@ -5,9 +5,9 @@
 | System Sponsor for ACIO | Zahid Chaudhry | Overall oversight of development team |
 | Investment Manager | Aaron Burk  | Management of governance and USDA IT Investment processes   |
 | Project Manager | Aaron Burk  | Day to day project management of the platform |
-| Product Manager | Vacant  | Oversee setting product vision and strategy  |
+| Product Manager | **Vacant**  | Oversee setting product vision and strategy  |
+| Product Owner | **Vacant** |Plan Sprints, Manage and prioritize the backlog, approve work |
 | Scrum Master | Eric Carlson  | The project remains on-schedule and removing any project roadblocks |
-| Product Owner | Vacant |Plan Sprints, Manage and prioritize the backlog, approve work |
 | Developer | Michael Laney  | Coding |
 | Developer  | Brian Davidson | Coding |
 | Assistant Information Security Officer | Jonathan Lerner   | The platform retains an ATO |
