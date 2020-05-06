@@ -24,6 +24,7 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 - [Example of Epics/ high level user stories for future special contract/development](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Potential%20User%20stories.pdf)
 
 # Staffing
+The staffing section provides a description of the roles that are often filled by the business/program area or customer who is engaging with a solution provider to provide a product/solution. 
 - [Product Manager](https://agile-labor-categories.18f.gov/positions/product-manager/)
 - [Product Owner](https://18f.gsa.gov/partnership-principles/#partnering-with-an-empowered-product-owner)
 - [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.pdf)
