@@ -22,6 +22,7 @@ The documents are meant to be tools or  a guide for leaders to determine and eva
 - [Proposed Open Foret Scale-up Survey Sample](https://qtrial2018q1az1.az1.qualtrics.com/jfe/preview/SV_0HZtxoZI8iC7zKd?Q_CHL=preview)
 - [Open Forest Pilot Scale-up Survey Document (Special-Use and Christmas Tree)](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%20proposed%20scale%20up%20survey.pdf)
 - [Example of Epics/ high level user stories for future special contract/development](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Potential%20User%20stories.pdf)
+- [2019 Christmas Tree Communication Plan](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/2019%20Christmas%20Tree%20Communication%20Plan.pdf) [2019 Christmas tree communication email](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%202019%20Pilot%20-%20Communication%20Plan_email.pdf) [2019 Christmas tree communication image](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open_Forest_Christmas_Tree_permits_comminication.png)
 
 # Staffing
 The staffing section provides a description of the roles that are often filled by the business/program area or customer who is engaging with a solution provider to provide a product/solution. 
