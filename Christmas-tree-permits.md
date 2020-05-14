@@ -1,4 +1,6 @@
 **January**
+* The on-line Christmas tree pilot is concluded using the Open Forest system and future sales are planned for the Recreation.gov system.
+**January**
 * The Open Forest on-line Christmas Tree pilot was successfully implemented on thirteen National Forests in 2019 the details can be found in the [summary](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/2019%20Christmas%20Season%20Retrospective%20Open%20Forest.pdf). 
 
 **November 2019**
