@@ -17,15 +17,15 @@
 
 | Release Name  |     Status  |
 | ------------- | ------------------ |
-| [Middle Layer API](#release-middle-layer-api)  | Complete  |
+| [Middle Layer API](#release-middle-layer-api)  | Complete/Active  |
 | [Special Uses Intake Module](#release-special-uses-intake-module)  | Complete  |
 | [Christmas Tree Module](#release-christmas-tree-module)  | Complete  |
 | [MBS NF Special Uses in Beta](#release-mbs-nf-special-uses-in-beta)  | Complete  |
-| [Christmas Trees in Pilot](#release-christmas-trees-in-pilot)  | Complete |
+| [Christmas Trees in Pilot](#release-christmas-trees-in-pilot)  | Complete/No Longer Active |
 | [Add 8 additional Christmas Tree Pilots Forests in Region 6](#release-add-8-christmas-tree-pilot-forests-in-region-6) | Complete |
-| [Establish Special Use Permit Authentication](#establish-special-use-permit-authentication)  | Complete  |
-| [MBS NF Special Uses in Production](#release-mbs-nf-special-uses-in-production)  | Complete  |
-| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | In Progress  |
+| [Establish Special Use Permit Authentication](#establish-special-use-permit-authentication)  | Complete/Active  |
+| [MBS NF Special Uses in Production](#release-mbs-nf-special-uses-in-production)  | Complete/Active  |
+| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | Complete  |
 | [Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)](#prototype-the-forest-scale-up-experience-includes-integration-of-gifford-pinchot-permits)  | Not currently planned could be future consideration  |
 | [Extend the Open Forest Platform and Applications](#release-extend-the-open-forest-platform-and-applications)  | Not currently planned could be future consideration  |
 | [SUDS Redesign Integration](#release-suds-redesign-integration) | Not currently planned could be future consideration  |
