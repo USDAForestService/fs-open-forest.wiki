@@ -25,7 +25,7 @@
 | [Add 8 additional Christmas Tree Pilots Forests in Region 6](#release-add-8-christmas-tree-pilot-forests-in-region-6) | Complete |
 | [Establish Special Use Permit Authentication](#establish-special-use-permit-authentication)  | Complete/Active  |
 | [MBS NF Special Uses in Production](#release-mbs-nf-special-uses-in-production)  | Complete/Active  |
-| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | Complete/No longer in Active  |
+| [Establish Platform capabilities for Christmas Tree to support Forest Service Wide Implementation](#establish-platform-capabilities-for-christmas-tree-to-support-forest-service-wide-implementation)  | Complete/No Longer in Active  |
 | [Prototype the Forest Scale-up Experience (includes integration of Gifford Pinchot Permits)](#prototype-the-forest-scale-up-experience-includes-integration-of-gifford-pinchot-permits)  | Not currently planned could be future consideration  |
 | [Extend the Open Forest Platform and Applications](#release-extend-the-open-forest-platform-and-applications)  | Not currently planned could be future consideration  |
 | [SUDS Redesign Integration](#release-suds-redesign-integration) | Not currently planned could be future consideration  |
