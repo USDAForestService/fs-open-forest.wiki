@@ -1,6 +1,7 @@
 **May 2020**
 * The on-line Christmas tree pilot is concluded using the Open Forest system and future sales are planned for the Recreation.gov system. 
-* [Christmas trees sales information for entire pilot 2018 and 2019 season in an excel format click on "View raw" to download](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Christmas_Trees_Permits_Report%20Open%20Forest%202018%20and%202019.xlsx) 
+* [Christmas trees sales information for entire pilot 2018 and 2019 season in an excel format click on "View raw" to download](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Christmas_Trees_Permits_Report%20Open%20Forest%202018%20and%202019.xlsx)
+* [Christmas trees sales information for entire pilot 2018 and 2019 season in a comma separated (.csv) format](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Christmas_Trees_Permits_Report%202018%20%20and%202019%20CSV.csv) 
 
 
 **January 2020**
