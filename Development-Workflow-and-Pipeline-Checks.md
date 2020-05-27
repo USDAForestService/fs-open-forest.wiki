@@ -6,6 +6,7 @@
 
 ![Failed Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/failed_deployment_pipeline.jpg)
 
+
 ![Successful Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/successful_deployment_pipeline.jpg)
 
 * Internal workflow as depicted both failed and successful above:
