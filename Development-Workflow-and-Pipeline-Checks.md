@@ -4,11 +4,11 @@
 
 * Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
 
-![Failed Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/failed_deployment_pipeline.jpg)
+![Failed Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/failed_tests.png)
 
 ***
 
-![Successful Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/successful_deployment_pipeline.jpg)
+![Successful Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/successful_tests.png)
 
 * Internal workflow as depicted both failed and successful above:
   *  Create a feature branch off the dev branch
