@@ -31,6 +31,6 @@
 * Tests that run:
   * **Pa11y:** 508 accessibility compliance testing to WCAG2AA standards. 
   * **esLint:** Checks all code for pre-defined formatting.
-  * **Sonarqube:** Javascript package vulnerability testing.
+  * **Sonarqube:** Vulnerability testing.
   * **Unit-Testing:** Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
   * **End to End Testing:** Building and testing the entire application and suite of tests against itself. 
