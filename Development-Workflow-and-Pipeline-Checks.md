@@ -27,8 +27,8 @@
 * Complete A-Z Build Time from push: 15-20min 
 
 * Tests that run:
-  * **Pa11y**: 508 accessibility compliance testing to WCAG2AA standards. 
-  * esLint: Checks all code for pre-defined formatting.
-  * Sonarqube: Javascript package vulnerability testing.
-  * Unit-Testing: Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
-  * End to End Testing: Building and testing the entire application and suite of tests against itself. 
+  * **Pa11y:** 508 accessibility compliance testing to WCAG2AA standards. 
+  * **esLint:** Checks all code for pre-defined formatting.
+  * **Sonarqube:** Javascript package vulnerability testing.
+  * **Unit-Testing:** Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
+  * **End to End Testing:** Building and testing the entire application and suite of tests against itself. 
