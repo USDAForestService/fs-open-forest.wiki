@@ -1,5 +1,7 @@
 ## Development Workflow
 
+* Technology stack: Node.js, Angular 7, PostgreSQL, Docker
+
 * ### Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
 
 ![Development Workflow](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development_workflow.png)
