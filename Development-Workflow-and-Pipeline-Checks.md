@@ -26,6 +26,8 @@
 
 * Complete A-Z Build Time from push: 15-20min 
 
+* If any of these tests fail, the request gets kicked back.
+
 * Tests that run:
   * **Pa11y:** 508 accessibility compliance testing to WCAG2AA standards. 
   * **esLint:** Checks all code for pre-defined formatting.
