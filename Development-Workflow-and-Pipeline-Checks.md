@@ -1,12 +1,12 @@
 ## Development Workflow
 
-* ### Technology stack: Node.js, Angular 7, PostgreSQL, Docker
+* Technology stack: Node.js, Angular 7, PostgreSQL, Docker
 
-* ### Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
+* Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
 
 ![Development Workflow](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development_workflow.png)
 
-* ### Internal workflow:
+* Internal workflow:
   *  Create a feature branch off the dev branch
   *  Commit changes to feature branch
   *  If tests pass: Create a “pull request” (pr) targeting the dev branch
@@ -16,7 +16,7 @@
 
 ## Deployment Pipeline Overview
 
-* ### High level view of the deployment pipeline:
+* High level view of the deployment pipeline:
   * Provides a view into a specific deployment, how long a deployment took and what tests passed/failed. 
   * Gives you drill down capabilities into logs for each test to assist with remediating issues and dependencies.
 
@@ -24,9 +24,9 @@
 
 ## Deployment Pipeline Checks
 
-* ### Complete A-Z Build Time from push: 15-20min 
+* Complete A-Z Build Time from push: 15-20min 
 
-* ### Tests that run:
+* Tests that run:
   * Pa11y: 508 accessibility compliance testing to WCAG2AA standards. 
   * esLint: Checks all code for pre-defined formatting.
   * Sonarqube: Javascript package vulnerability testing.
