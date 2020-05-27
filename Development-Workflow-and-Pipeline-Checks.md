@@ -1,4 +1,4 @@
-# Development Workflow
+## Development Workflow
 
 * ### Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
 
@@ -9,3 +9,10 @@
   *  Merge PR after it has been peer reviewed
   *  Run existing tests, plus build tasks and tests
   *  Delete feature branch after Jenkins builds and Deploys the application
+
+## Deployment Pipeline Overview
+
+* ### High level view of the deployment pipeline:
+  * Provides a view into a specific deployment, how long a deployment took and what tests passed/failed. 
+  * Gives you drill down capabilities into logs for each test to assist with remediating issues and dependencies.
+
