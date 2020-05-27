@@ -4,9 +4,11 @@
 
 * Three long running branches “master”  “dev” and “staging” with a transient number of feature branches
 
-![Development Workflow](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development_workflow.png)
+![Failed Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/failed_deployment_pipeline.jpg)
 
-* Internal workflow:
+![Successful Deployment Pipeline](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/successful_deployment_pipeline.jpg)
+
+* Internal workflow as depicted both failed and successful above:
   *  Create a feature branch off the dev branch
   *  Commit changes to feature branch
   *  If tests pass: Create a “pull request” (pr) targeting the dev branch
@@ -20,7 +22,7 @@
   * Provides a view into a specific deployment, how long a deployment took and what tests passed/failed. 
   * Gives you drill down capabilities into logs for each test to assist with remediating issues and dependencies.
 
-![Deployment Pipeline Overview](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development_overview.png)
+![Deployment Pipeline Overview](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development_overview_crop.png)
 
 ## Deployment Pipeline Checks
 
