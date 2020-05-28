@@ -24,7 +24,7 @@
   * Provides a view into a specific deployment, how long a deployment took and what tests passed/failed. 
   * Gives you drill down capabilities into logs for each test to assist with remediating issues and dependencies.
 
-![Deployment Pipeline Overview](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/development%20overview.png)
+![Deployment Pipeline Overview](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/develop_overview.png)
 
 ## Deployment Pipeline Checks
 
