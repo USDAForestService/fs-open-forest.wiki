@@ -34,6 +34,8 @@
 
 * Tests that run:
   * **Pa11y:** 508 accessibility compliance testing to WCAG2AA standards. 
+    * Pa11y is a command line tool that uses HTML CodeSniffer in PhantomJS that reports common errors found in both human and machine readable formats.
+    * Documentation for Pa11y can be found [here](https://github.com/pa11y/pa11y)
   * **esLint:** Checks all code for pre-defined formatting.
   * **Sonarqube:** Vulnerability testing.
   * **Unit-Testing:** Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
