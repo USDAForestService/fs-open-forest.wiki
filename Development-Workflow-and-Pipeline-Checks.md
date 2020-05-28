@@ -42,5 +42,8 @@
     * Learn more about esLint [here](https://eslint.org/)
 
   * **Sonarqube:** Vulnerability testing.
+    * Sonarqube is an open source platform that does continuous automatic code reviews to detect bugs and vulnerabilities on 20+ programming languages.
+    * Documentation for Sonarqube can be found [here](https://docs.sonarqube.org/latest/)
+
   * **Unit-Testing:** Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
   * **End to End Testing:** Building and testing the entire application and suite of tests against itself. 
