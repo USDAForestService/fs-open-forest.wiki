@@ -46,4 +46,6 @@
     * Documentation for Sonarqube can be found [here](https://docs.sonarqube.org/latest/)
 
   * **Unit-Testing:** Every Angular component has an accompanying Unit test built to ensure all code is functioning the way it should.
+    * To learn more about Angular Unit Testing, check [here](https://docs.angularjs.org/guide/unit-testing)
+
   * **End to End Testing:** Building and testing the entire application and suite of tests against itself. 
