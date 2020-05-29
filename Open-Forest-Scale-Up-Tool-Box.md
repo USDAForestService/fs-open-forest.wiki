@@ -31,3 +31,4 @@ The staffing section provides a description of the roles that are often filled b
 - [Product Owner](https://18f.gsa.gov/partnership-principles/#partnering-with-an-empowered-product-owner)
 - [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.pdf)
 - [Current Open Forest Team and Roles including engineering/development staff](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
+- [GSA's 18F Path analysis (requirements) services](https://18f.gsa.gov/how-we-work/)
