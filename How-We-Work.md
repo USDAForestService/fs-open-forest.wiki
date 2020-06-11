@@ -54,6 +54,7 @@ Stories progress through these columns:
 | Ready  | Items that are committed to for the current sprint.  | Sprint planning session
 | Blocked  | Things only get moved here from the ready or in progress columns.  | During a sprint planning session or sprint
 | In Progress  | Tasks someone is actively working on.  | Anytime during a sprint, any team member takes on a card from the ready column
+| Validation  | Task is peer reviewed by another member of the team, prior to PO.  | After a task is thought to be completed
 | Awaiting Acceptance  | When product owner reviews work in staging to ensure user need has been met.  | After a card is done, but not yet reviewed by the product owner
 | Ready for Master  | Product owner moves card from review to this column to signify approval and that the work is ready to go live.  | After the product owner approves
 | Done  | Developer moves card after the code has been committed to master  | After code has been committed to master
