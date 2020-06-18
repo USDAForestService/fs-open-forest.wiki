@@ -32,3 +32,4 @@ The staffing section provides a description of the roles that are often filled b
 - [Sample Human Centered Design User Experience Contract](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Sample_HCD_UX_Contract.pdf)
 - [Current Open Forest Team and Roles including engineering/development staff](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
 - [GSA's 18F Path analysis (requirements) services](https://18f.gsa.gov/how-we-work/)
+[The Importance of Product Management in Government](https://medium.com/the-u-s-digital-service/the-importance-of-product-management-in-government-b59933d01874)
