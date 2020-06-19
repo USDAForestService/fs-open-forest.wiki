@@ -126,6 +126,7 @@
 - [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
 </details>
 
+</details>
 <details>
 <summary><strong>Product Management Information</strong></summary>
 <br>
