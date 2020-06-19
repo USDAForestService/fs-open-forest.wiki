@@ -15,4 +15,4 @@ The Open Forest effort has strong foundations Product Management. As awareness b
 - [Aha! Product Overview Strategy First](https://www.aha.io/product/overview#tour-nav)
 - [Aha! Introduction to Product Management](https://www.aha.io/roadmapping/guide/product-management)
 - [What People Don’t Tell You About Product Management](https://medium.com/better-humans/what-people-dont-tell-you-about-product-management-b87bc11b1865)
-
+- [Reflections from a designer turned product manager: 6 unexpected differences](https://uxdesign.cc/reflections-from-a-designer-turned-product-manager-6-unexpected-differences-23b81a20388c)
