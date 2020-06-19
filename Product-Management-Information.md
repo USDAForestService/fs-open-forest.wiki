@@ -1,4 +1,8 @@
-The Open Forest effort has strong foundations in product management. As awareness built around the concepts of product management and product ownership there has been interest in gaining an understanding about what is product management.  THe information here is provides insight from many sources for those who would like to learn more!!  There is also a link to the Open Forest Toolbox which provides further related to how an organization can consider implementing Product Management and Agile principles.
+The Open Forest effort has strong foundations in product management. As awareness built around the concepts of product management and product ownership there has been interest in gaining an understanding about what is product management.  The information here provides insight from many sources for those who would like to learn more.  There is also a link to the Open Forest Toolbox which provides further related to how an organization can consider implementing Product Management and Agile principles.
+
+Many people are familiar with the concept of project management but less familiar with product management.  The figure below may provide some context and overview of the differences moving forward.  
+
+![Figure 1 Product Management vs Product Management](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/Product%20Management%20vs%20Project%20Management.JPG)
 
 # Public Sector
 - [Federal U.S. Digital Service The Importance of Product Management in Government](https://medium.com/the-u-s-digital-service/the-importance-of-product-management-in-government-b59933d01874)
