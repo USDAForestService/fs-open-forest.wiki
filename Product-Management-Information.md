@@ -10,6 +10,7 @@ The Open Forest effort has strong foundations in product management. As awarenes
 
 
 # Private Sector
+- [What is a Product Manager](https://www.productplan.com/what-is-product-management/)
 - [Scaled Agile Product Management and Owner Roles](https://www.scaledagileframework.com/product-owner/)
 - [Scaled Agile Product and Solution Management](https://www.scaledagileframework.com/product-and-solution-management/)
 - [Aha! Product Overview Strategy First](https://www.aha.io/product/overview#tour-nav)
