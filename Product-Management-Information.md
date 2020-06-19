@@ -2,7 +2,8 @@ The Open Forest effort has strong foundations Product Management. As awareness b
 
 - [Federal Product Manager Job Description](https://join.tts.gsa.gov/join/product-manager/ )
 - [Federal 18F Product Guide](https://product-guide.18f.gov/product-management-at-18f/)
-- [Federal 18F Building Product Management Capacity](https://18f.gsa.gov/2019/08/22/building-product-management-capacity-in-government-part-1/)
+- [Federal 18F Building Product Management Capacity Part 1](https://18f.gsa.gov/2019/08/22/building-product-management-capacity-in-government-part-1/)
+- [Federal 18F Building product management capacity in government part 2](https://18f.gsa.gov/2019/11/19/building-product-management-capacity-in-government-part-2/)
 - [Scaled Agile Product Management and Owner Roles](https://www.scaledagileframework.com/product-owner/)
 - [Aha! Product Overview Strategy First](https://www.aha.io/product/overview#tour-nav)
 - [Aha! Introduction to Product Management](https://www.aha.io/roadmapping/guide/product-management)
