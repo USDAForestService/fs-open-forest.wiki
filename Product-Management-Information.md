@@ -1,6 +1,4 @@
-The Open Forest effort has strong foundations in product management. As awareness built around the concepts of product management and product ownership there has been interest in gaining an understanding about what is product management.  The information here provides insight from many sources for those who would like to learn more.  
-
-Many people are familiar with the concept of project management but less familiar with product management.  The figure below helps provide context.  
+The Open Forest effort has strong foundations in product management. As awareness built around the concepts of product management and product ownership there has been interest in gaining an understanding about what is product management.  The information here provides insight from multiple sources for those who would like to learn more.  Many are familiar with the concept of project management but less familiar with product management.  The figure below helps provide context as you learn more!  
 
 ![Figure 1 Product Management vs Product Management](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/Product%20Management%20vs%20Project%20Management.JPG)
 # Public Sector
