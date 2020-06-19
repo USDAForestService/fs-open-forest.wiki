@@ -125,4 +125,7 @@
 - [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
 - [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
 </details>
-</details>
+
+<details>
+<summary><strong>Product Management Information</strong></summary>
+<br>
