@@ -130,3 +130,5 @@
 <details>
 <summary><strong>Product Management Information</strong></summary>
 <br>
+
+- [Product Management Information](https://github.com/USDAForestService/fs-open-forest/wiki/Product-Management-Information)
