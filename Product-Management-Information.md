@@ -8,6 +8,7 @@ The Open Forest effort has strong foundations in product management. As awarenes
 - [Federal 18F Building Product Management Capacity Part 1](https://18f.gsa.gov/2019/08/22/building-product-management-capacity-in-government-part-1/)
 - [Federal 18F Building product management capacity in government part 2](https://18f.gsa.gov/2019/11/19/building-product-management-capacity-in-government-part-2/)
 - [Federal Open Forest Product Vision and Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
+- [Federal 18F Discovery Research Forest Service Christmas Tree](https://18f.gsa.gov/2017/06/22/why-discovery-research-matters-for-modular-procurement/)
 
 # Private Sector
 - [What is a Product Manager](https://www.productplan.com/what-is-product-management/)
@@ -17,5 +18,6 @@ The Open Forest effort has strong foundations in product management. As awarenes
 - [Aha! Introduction to Product Management](https://www.aha.io/roadmapping/guide/product-management)
 - [What People Don’t Tell You About Product Management](https://medium.com/better-humans/what-people-dont-tell-you-about-product-management-b87bc11b1865)
 - [Reflections from a designer turned product manager: 6 unexpected differences](https://uxdesign.cc/reflections-from-a-designer-turned-product-manager-6-unexpected-differences-23b81a20388c)
+- [6 Guiding Principles for Effective Product Discovery](https://www.producttalk.org/2018/08/effective-product-discovery/)
 
 If this information is useful and you would like to learn about how to implement product management in your organization check out the [Open Forest Scale-up Toolbox](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-Scale-Up-Tool-Box). There is  information related to how an organization can consider implementing product management and agile principles.
