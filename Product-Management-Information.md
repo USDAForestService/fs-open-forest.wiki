@@ -7,7 +7,7 @@ The Open Forest effort has strong foundations in product management. As awarenes
 - [Federal 18F Product Guide](https://product-guide.18f.gov/product-management-at-18f/)
 - [Federal 18F Building Product Management Capacity Part 1](https://18f.gsa.gov/2019/08/22/building-product-management-capacity-in-government-part-1/)
 - [Federal 18F Building product management capacity in government part 2](https://18f.gsa.gov/2019/11/19/building-product-management-capacity-in-government-part-2/)
-- [Federal Open Forest Product Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
+- [Federal Open Forest Product Vision and Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
 
 # Private Sector
 - [What is a Product Manager](https://www.productplan.com/what-is-product-management/)
