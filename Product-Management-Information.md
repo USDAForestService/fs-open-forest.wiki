@@ -2,6 +2,7 @@ The Open Forest effort has strong foundations in product management. As awarenes
 
 ![Figure 1 Product Management vs Product Management](https://github.com/USDAForestService/fs-open-forest/blob/master/imgs/Product%20Management%20vs%20Project%20Management.JPG)
 # Public Sector
+- [Federal Digital.gov  Resource for many Product Management Topics](https://digital.gov/topics/product-management/)
 - [Federal U.S. Digital Service The Importance of Product Management in Government](https://medium.com/the-u-s-digital-service/the-importance-of-product-management-in-government-b59933d01874) |
 - [Federal Product Manager Job Description](https://join.tts.gsa.gov/join/product-manager/ ) |
 - [Federal 18F Product Guide](https://product-guide.18f.gov/product-management-at-18f/)
