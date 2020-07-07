@@ -20,5 +20,6 @@ The Open Forest effort has strong foundations in product management. As awarenes
 - [Reflections from a designer turned product manager: 6 unexpected differences](https://uxdesign.cc/reflections-from-a-designer-turned-product-manager-6-unexpected-differences-23b81a20388c)
 - [6 Guiding Principles for Effective Product Discovery](https://www.producttalk.org/2018/08/effective-product-discovery/)
 - [PURSUIT: Framework for your next great product idea ](https://uxdesign.cc/pursuit-a-product-framework-for-product-y-folks-9575244fe9d2)
+- [Let's talk about Product Management](https://news.greylock.com/let-s-talk-about-product-management-d7bc5606e0c4)
 
 If this information is useful and you would like to learn about how to implement product management in your organization check out the [Open Forest Scale-up Toolbox](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-Scale-Up-Tool-Box). There is  information related to how an organization can consider implementing product management and agile principles.
