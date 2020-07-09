@@ -1,6 +1,6 @@
 **July 2020**
 
-[Christmas Tree Permits move to Recreation.gov](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/ChristmasTreePermit_LetterFromChiefsOffice_20200706.pdf)
+* [Christmas Tree Permits move to Recreation.gov](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/ChristmasTreePermit_LetterFromChiefsOffice_20200706.pdf)
 
 **May 2020**
 * The on-line Christmas tree pilot is concluded using the Open Forest system and future sales are planned for the Recreation.gov system. 
