@@ -49,3 +49,4 @@
     * To learn more about Angular Unit Testing, check [here](https://docs.angularjs.org/guide/unit-testing)
 
   * **End to End Testing:** Building and testing the entire application and suite of tests against itself. 
+    * To learn more about End to End Testing, check [here](https://docs.angularjs.org/guide/e2e-testing)
