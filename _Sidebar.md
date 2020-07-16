@@ -30,7 +30,7 @@
 - [Ongoing site architecture](https://github.com/USDAForestService/fs-open-forest/wiki/Ongoing-site-architecture)
 - [Project repositories](https://github.com/USDAForestService/fs-open-forest/wiki/Repositories)
 - [Getting access to the site](https://github.com/USDAForestService/fs-open-forest/wiki/Getting-access-to-our-staging-or-our-master-site)
-- [Development Workflow and Pipeline Checks](https://github.com/USDAForestService/fs-open-forest/wiki/Development-Workflow-and-Pipeline-Checks)
+- [Development Workflow and Pipeline Checks](https://github.com/USDAForestService/fs-open-forest/wiki/DevSecOps-Implemented)
 - [Debugging common development Problems](https://github.com/USDAForestService/fs-open-forest/wiki/Debugging-Common-Development-Problems)
 - [Third party service contacts](https://github.com/USDAForestService/fs-open-forest/wiki/Third-party-service-contacts)
 - [Definitions of Done](https://github.com/USDAForestService/fs-open-forest/wiki/Minimum-definition-of-done-for-product-work-and-program-work) 
