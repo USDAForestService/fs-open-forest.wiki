@@ -4,8 +4,8 @@
 | Technical  Sponsor for National Forest System | Brian Schwind | Overall oversight of the project |
 | System Sponsor for ACIO | Zahid Chaudhry | Overall oversight of development team |
 | Investment Manager | Aaron Burk  | Management of governance and USDA IT Investment processes   |
-| Project Manager | Beth Boddiger | Day to day project management of the platform |
-| Program Manager | Eric Carlson  | Oversee setting product vision and strategy  |
+| Project Manager | Eric Carlson | Day to day project management of the platform |
+| Program Manager | Beth Boddiger  | Oversee setting product vision and strategy  |
 | Product Owner | Christopher Starling |Plan Sprints, Manage and prioritize the backlog, approve work |
 | Scrum Master | Eric Carlson  | The project remains on-schedule and removing any project roadblocks |
 | Developer | Michael Laney  | Coding |
