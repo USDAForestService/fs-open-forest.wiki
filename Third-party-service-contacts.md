@@ -61,6 +61,26 @@ Forest Service contacts who’ve helped in the past:
 **Mark Awad**
 * mawad03@fs.fed.us
 
+# NRM TIM
+**Ming Wei**
+* ming.wei@usda.gov
+
+**Shadat Mahmud** (OF)
+* shadat.mahmud@usda.gov
+
+**Matt Reiss** (OF)
+* matthew.reiss@usda.gov
+
+# FPFS
+**Percey Lazarous**
+* percy.lazarous@usda.gov
+
+**Shadat Mahmud** (OF)
+* shadat.mahmud@usda.gov
+
+**Matt Reiss** (OF)
+* matthew.reiss@usda.gov
+
 # USDA SMTP Service
 **Tim Arnold**
 * tim.arnold@usda.gov
