@@ -13,6 +13,7 @@
 - [Onboarding Checklist](https://github.com/USDAForestService/fs-open-forest/wiki/Team-Member-Onboarding-Checklist)
 - [Roles](https://github.com/USDAForestService/fs-open-forest/wiki/USFS-Open-Forest-Project-Roles)
 - [Agile Principles](https://github.com/USDAForestService/fs-open-forest/wiki/Agile-principles)
+- [Skill area heuristics](https://github.com/USDAForestService/fs-open-forest/wiki/Skill-area-heuristics)
 - [Open Forest design system](https://github.com/USDAForestService/fs-open-forest/wiki/Open-Forest-design-system)
 - [Updating Christmas tree content](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2019-Pilot)
 - [Pilot customer response process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Christmas-Tree-Email-Response-Protocol)
