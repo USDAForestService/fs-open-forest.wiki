@@ -115,16 +115,16 @@
 
 - [Intro](https://github.com/USDAForestService/fs-open-forest/wiki/Support-Guide-for-Frontline-Staff)
 - [Why isn't something working?](https://github.com/USDAForestService/fs-open-forest/wiki/Why-isn%E2%80%99t-something-working%3F)
-- [Where do I go to cut my tree?](https://github.com/USDAForestService/fs-open-forest/wiki/Where-do-I-go-to-cut-my-tree%3F)
+- [Where do I go to gather my firewood?](https://github.com/USDAForestService/fs-open-forest/wiki/Where-Do-I-Go-to-Gather-my-Firewood%3F)
 - [I cannot print my permit.](https://github.com/USDAForestService/fs-open-forest/wiki/I-cannot-print-my-permit.)
 - [I don’t understand how to navigate through Open Forest, or how to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don%E2%80%99t-understand-how-to-navigate-through-Open-Forest,-or-how-to-purchase-my-permit-online.)
-- [I do not know how to cut down a Christmas tree.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don't-know-how-to-cut-down-a-Christmas-tree.)
-- [I don’t want to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don%E2%80%99t-want-to-purchase-my-permit-online.)
+- [I do not know how to gather firewood.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don't-know-how-to-gather-firewood)
+- [I don’t want to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don't-want-to-purchase-my-permit-online)
 - [I am not sure about the process to purchase online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-am-not-sure-about-the-process-to-purchase-online.)
 - [Pay.gov looks different, is this a real site?](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-looks-different,-is-this-a-real-site%3F)
 - [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
 - [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
-- [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest)
+- [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest-(Firewood))
 </details>
 
 </details>
