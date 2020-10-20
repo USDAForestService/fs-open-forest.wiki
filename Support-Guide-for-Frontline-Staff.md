@@ -18,6 +18,6 @@ If at any point a customer has questions that are beyond the scope of this guide
 ### [I don’t want to purchase my permit online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-don%E2%80%99t-want-to-purchase-my-permit-online.)
 ### [I am not sure about the process to purchase online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-am-not-sure-about-the-process-to-purchase-online.)
 ### [Pay.gov looks different, is this a real site?](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-looks-different,-is-this-a-real-site%3F)
-_### [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)_
-_### [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)_
+### _[What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)_
+### _[I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)_
 ### [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest-(Firewood))
