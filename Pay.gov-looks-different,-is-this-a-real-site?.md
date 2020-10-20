@@ -1,6 +1,6 @@
 Pay.gov is an official government website where payments are processed for a myriad of different things including Christmas tree permits.
 
-The Open Forest system was designed to be integrated with pay.gov rather than spend time and resourced to create a new system by which payments can be made to the Forest Service.
+The Open Forest system was designed to be integrated with pay.gov rather than spend time and resourced to create a new system by which payments can be made to the Forest Service. You can assure the customer that it is indeed a secure government website used to safely process the payment for your permit.
 
 Once directed to pay.gov, this URL will appear in the address bar: https://www.pay.gov/tcsonline/payment
 
