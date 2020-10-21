@@ -24,12 +24,12 @@
   * Send updates/communications to team members through Microsoft Teams, email and other communication tools
   * Provide communications specifically for after hours and weekend support activities to ensure key stakeholders are aware as required
 
-## Annual Christmas Tree Season Support:
+## Firewood Support:
 * Backend support described as above
 * Proactive application and environment monitoring
   * Escalate issues to senior level to remediate outages or environment issues
   * Intake and track all customer related requests/issues to completion
-  * Act on issues as outlined in the Open Forest/Christmas Tree handbook/manual _hyperlink when created_
+  * Act on issues as outlined in the Open Forest/Firewood handbook/manual
 
 ## Special Uses Support:
 * Backend support as described above
