@@ -99,7 +99,6 @@
   - [Admin Access Not Granted](https://github.com/USDAForestService/fs-open-forest/wiki/Admin-Access-Problems)
   - [Choosing A Permit](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Choose-a-Permit)
 - [Firewood Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Firewood-Issues-and-Templates)
-  - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
   - [How to Gather](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Gather-(Template))
   - [Where to Gather](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Gather-(Template))
   - [Navigation](https://github.com/USDAForestService/fs-open-forest/wiki/Navigation-(Template))
@@ -123,7 +122,6 @@
 - [I am not sure about the process to purchase online.](https://github.com/USDAForestService/fs-open-forest/wiki/I-am-not-sure-about-the-process-to-purchase-online.)
 - [Pay.gov looks different, is this a real site?](https://github.com/USDAForestService/fs-open-forest/wiki/Pay.gov-looks-different,-is-this-a-real-site%3F)
 - [What am I supposed to do with my permit once it is printed?](https://github.com/USDAForestService/fs-open-forest/wiki/What-am-I-supposed-to-do-with-my-permit-once-it-is-printed%3F)
-- [I bought a permit but received no email.](https://github.com/USDAForestService/fs-open-forest/wiki/I-bought-a-permit-but-received-no-email.)
 - [I want to share my experience using Open Forest.](https://github.com/USDAForestService/fs-open-forest/wiki/I-want-to-share-my-experience-using-Open-Forest-(Firewood))
 </details>
 
