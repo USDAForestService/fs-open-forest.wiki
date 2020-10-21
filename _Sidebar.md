@@ -98,7 +98,7 @@
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/Special-Uses-Email-Not-Received)
   - [Admin Access Not Granted](https://github.com/USDAForestService/fs-open-forest/wiki/Admin-Access-Problems)
   - [Choosing A Permit](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Choose-a-Permit)
-- [Christmas Tree Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Issues-and-Templates)
+- [Firewood Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Firewood-Issues-and-Templates)
   - [No Email Received](https://github.com/USDAForestService/fs-open-forest/wiki/No-Email-Received-(Templates))
   - [How to Gather](https://github.com/USDAForestService/fs-open-forest/wiki/How-to-Gather-(Template))
   - [Where to Gather](https://github.com/USDAForestService/fs-open-forest/wiki/Where-to-Gather-(Template))
