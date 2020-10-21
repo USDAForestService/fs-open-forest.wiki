@@ -90,7 +90,7 @@
   - [Customer Service and Support](https://github.com/USDAForestService/fs-open-forest/wiki/Customer-Service-and-Support)
 - [Tools/Accounts/Platforms](https://github.com/USDAForestService/fs-open-forest/wiki/Tools,-Accounts-&-Platforms)
 - [Response/Process](https://github.com/USDAForestService/fs-open-forest/wiki/Response-and-Process)
-- [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Website)
+- [Navigating Website](https://github.com/USDAForestService/fs-open-forest/wiki/Navigating-the-Open-Forest-Website)
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
 - [Common Issues and Templates](https://github.com/USDAForestService/fs-open-forest/wiki/Common-Issues-and-Templates)
   - [Problems Accessing Site Through Internet Explorer (IE)](https://github.com/USDAForestService/fs-open-forest/wiki/Problems-Accessing-site-through-Internet-Explorer-(IE))
