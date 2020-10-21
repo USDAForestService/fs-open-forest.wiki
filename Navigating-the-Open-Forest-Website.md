@@ -62,6 +62,7 @@ At the bottom of each of these pages, there will also be an "Apply" button to ta
 After clicking on either the "Sign in to apply" or the "Apply" button for either application, the user will be prompted to sign in to their login.gov account. If they do not have an account, they will be asked to make one to complete the permit application.
 
 **Noncommercial Group Use Application**
+
 Once they are signed in to their login.gov account, the user will be prompted to enter first, their applicant details such as name, address, phone number and email address. 
 
 They will then need to enter the information about their event such as the name of it, whether it is for an organization, the amount of participants, description of proposed activities, the date and how long the event will be running. 
@@ -73,6 +74,7 @@ After completing the application, the user will be taken to the application conf
 The email address is listed again to remind users that information about their application has also been emailed to them. The contact information for the Special Use administrator is listed on the page.
 
 **Temporary Outfitting and Guides**
+
 Once they are signed in to their login.gov account, the user will be prompted to enter first, their applicant details such as name, address, phone number and email address. They are also asked who they are as the applicant aka as an individual or as part of an organization. 
 
 They are then asked for a description of their proposed activity which includes the dates and times, number of trips, party size, services being offered and a description of the client base or audience. They are also asked to check additional equipment or people needed. Applicants are also asked to describe their clean up and restoration, location of routes and if they have any maps included.
