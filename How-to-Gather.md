@@ -24,23 +24,23 @@ Happy firewood gathering!
 
 ***
 
-***Chattahoochee-Oconee:
+###Chattahoochee-Oconee:
 https://openforest.fs.usda.gov/firewood/forests/conf#cutting-instructions
 
-***Flathead:
+###Flathead:
 https://openforest.fs.usda.gov/firewood/forests/flathead#cutting-instructions
 
-***George Washington & Jefferson:
+###George Washington & Jefferson:
 https://openforest.fs.usda.gov/firewood/forests/gwj#cutting-instructions
 
-***Grand Mesa Uncompahgre and Gunnison:
+###Grand Mesa Uncompahgre and Gunnison:
 https://openforest.fs.usda.gov/firewood/forests/gmug#cutting-instructions
 
-***Hiawatha:
+###Hiawatha:
 https://openforest.fs.usda.gov/firewood/forests/hiawatha#cutting-instructions
 
-***Idaho Panhandle:
+###Idaho Panhandle:
 https://openforest.fs.usda.gov/firewood/forests/ipnf#cutting-instructions
 
-***Shoshone:
+###Shoshone:
 https://openforest.fs.usda.gov/firewood/forests/shoshone#cutting-instructions
