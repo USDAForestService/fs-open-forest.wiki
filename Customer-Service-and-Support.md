@@ -29,7 +29,7 @@
 * Proactive application and environment monitoring
   * Escalate issues to senior level to remediate outages or environment issues
   * Intake and track all customer related requests/issues to completion
-  * Act on issues as outlined in the Open Forest/Firewood handbook/manual
+  * Act on issues as outlined in the [Open Forest/Firewood handbook/manual](https://github.com/USDAForestService/fs-open-forest/wiki/Firewood-Issues-and-Templates)
 
 ## Special Uses Support:
 * Backend support as described above
