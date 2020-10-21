@@ -13,9 +13,9 @@ Here's a shortlist of the tools/platforms we use on a daily basis. Be sure to sa
   - Google Authenicator is an easy to use two-factor authentication app. You can find and download it on your phone's app store. 
 
 ## Open Forest
-- [Production Environment](https://openforest.fs.usda.gov/christmas-trees/forests)
+- [Production Environment](https://openforest.fs.usda.gov)
   - This is the end-version of the platform, used by the public.
-- [Staging Environment](https://open-forest-staging.app.cloud.gov/christmas-trees/forests)
+- [Staging Environment](https://open-forest-staging.app.cloud.gov)
   - This version is used by administrators and developers as a place to use and test new features without affecting the end-product.
-- [Development Environment](https://open-forest-dev.app.cloud.gov/christmas-trees/forests)
+- [Development Environment](https://open-forest-dev.app.cloud.gov)
   - This version is primarily used by developers to build and test the newest and most un-proven features of the app.
