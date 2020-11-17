@@ -35,7 +35,7 @@ Objective is to identify a repeatable research process that the Open Forest team
 * Hypothesis-driven design work sessions should be ideally conducted on the onset of introductory issues/stories/epics with the team leads, PO, and UX Designer.
 
 ## Synthesis of research
-* Research plans and usability or discovery findings should all be documented on the wiki for future team access and then linked to the respective story/issue (under the User Research section.). 
+* Research plans and usability or discovery findings should all be documented on the wiki for future team access and then linked to the respective story/issue at the ending of the sprint (posted the User Research section). 
 * New issues should only be created on the product board from patterns and themes identified, and not just observed one offs, unless there is a known requirement gap, or the PO prioritizes it. 
 * Research stories in Zenhub, should include a link to the original issue/story and to provide a reader context.
 * Designers may create a separate repository to store and track research ideas and learnings for their tracking.
