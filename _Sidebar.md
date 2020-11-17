@@ -18,7 +18,7 @@
 - [Updating Christmas tree content](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-Tree-Content-Request-Process-for-2019-Pilot)
 - [Pilot customer response process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Christmas-Tree-Email-Response-Protocol)
 - [POSS to FLREA Tracking](https://github.com/USDAForestService/fs-open-forest/wiki/Christmas-tree-permitting-authorities-and-business-process)
-- [2019 Open Forest/Special Uses Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/2019-Open-Forest-Special-Uses-Sprint-Research-Process)
+- [Sprint Research Process](https://github.com/USDAForestService/fs-open-forest/wiki/Sprint-Research-Process)
  - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
  - [Manual accessibility testing process](https://github.com/USDAForestService/fs-open-forest/wiki/Manual-accessibility-testing-process)
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
