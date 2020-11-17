@@ -19,7 +19,7 @@ Objective is to identify a repeatable research process that the Open Forest team
 
 ## Test participants
 * Comprised of internal forest service staff and external general public site visitors and known outfitters and guides.  
-* Sourcing for participants will be done in coordination with the PO and UX Designer (or [pull from list of participants pool]())
+* Sourcing for participants will be done in coordination with the PO and UX Designer (or pull from a pool list of participants)
 * Participants are scheduled 1 week in advance of the testing session date and reminded one day prior to the upcoming session by UX Designer
 * Ideally you would like to have 5 participants for a research or usability study to help identify patterns of pain points, needs, and usability issues.
 * In the event 5 participants can’t be recruited in a timely manner for a study, UX Designers and PO will need to determine how to proceed with the limited feedback to continue the product work.
