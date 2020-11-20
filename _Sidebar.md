@@ -75,6 +75,7 @@
 - [Research Plan - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Research-Plan:-Special-use-permits%E2%80%99-evaluation-content-(June-2019))
 - [Usability Testing - Special Use permits evaluation content (June 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-%E2%80%94-Special-Use-permits-evaluation-content-(June-2019))
 - [Research Plan - Manage User Access (Fall/Winter 2019)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Research-Plan-%E2%80%93-Manage-User-Access-to-the-Admin-Feature)
+- [Usability Testing Firewood Load Tag (September 2029)](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing---Firewood-Load-Tag-(September-2029))
 </details>
 
 <details>
