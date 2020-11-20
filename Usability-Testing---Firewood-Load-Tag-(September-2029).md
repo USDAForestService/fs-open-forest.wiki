@@ -1,4 +1,4 @@
-The Open Forest team has developed a load tag design that should facilitate LEOs in validating recently harvested firewood loads carried by vehicles. This design needs to be evaluated to determine if it satisfies the needs of the forest's LEOs.​
+The Open Forest team has developed a [load tag design](https://github.com/USDAForestService/USFS-timber-permitting/issues/181) that should facilitate LEOs in validating recently harvested firewood loads carried by vehicles. This design needs to be evaluated to determine if it satisfies the needs of the forest's LEOs.​
 
 ## Research Details
 
