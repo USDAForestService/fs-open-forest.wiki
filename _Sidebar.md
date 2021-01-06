@@ -22,7 +22,7 @@
  - [Annual gap analysis process](https://github.com/USDAForestService/fs-open-forest/wiki/Annual-gap-analysis-process)
  - [Manual accessibility testing process](https://github.com/USDAForestService/fs-open-forest/wiki/Manual-accessibility-testing-process)
 - [Feedback Tool](https://github.com/USDAForestService/fs-open-forest/wiki/Feedback-Tool)
-- [Contracting and Task order Information] https://18f.gsa.gov/what-we-deliver/forest-service/ 
+- [Contracting and Task order Information](https://18f.gsa.gov/what-we-deliver/forest-service/) 
 </details>
 
 <details>
