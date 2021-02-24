@@ -231,7 +231,7 @@
 * Automated workflows
 ## **Key Activities**
 * To be determined
-## Status: [Firewood permitting currently in development](https://github.com/USDAForestService/USFS-timber-permitting/wiki)
+## Status: [Firewood permitting currently suspended and being considered for transition to Recreation.gov](https://github.com/USDAForestService/USFS-timber-permitting/wiki)
 
 # **Release: SUDS Redesign Integration**
 ***
