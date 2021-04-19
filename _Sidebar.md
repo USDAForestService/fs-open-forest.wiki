@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><strong>Ongoing Updates and past efforts</strong></summary>
+<summary><strong> Past efforts</strong></summary>
 <br>
 
 - [Product Roadmap](https://github.com/USDAForestService/fs-open-forest/wiki/USDA-Open-Forest-Product-Roadmap)
