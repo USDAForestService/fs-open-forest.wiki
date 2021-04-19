@@ -1,3 +1,6 @@
+**April 2021**
+* Open Forest Pilot Complete and no longer in service
+
 **December 2019**
 * Successful implementation of Non Commercial Group use and Temporary Outfitter Guide at the Mt. Baker Snoqualmie
 
