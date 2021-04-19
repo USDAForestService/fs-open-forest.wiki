@@ -1,5 +1,5 @@
 **April 2021**
-* [Open Forest Pilot Complete no longer in service link to closeout document](docs/Open Forest FInal Closeout 3_2_21 .pdf)
+* [Open Forest Pilot Complete no longer in service link to closeout document](https://github.com/USDAForestService/fs-open-forest/blob/master/docs/Open%20Forest%20FInal%20Closeout%203_2_21%20.pdf)
 
 **December 2019**
 * Successful implementation of Non Commercial Group use and Temporary Outfitter Guide at the Mt. Baker Snoqualmie
